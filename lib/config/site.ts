@@ -1,0 +1,262 @@
+export const SITE_CONFIG = {
+  name: 'CopyTara',
+  parentBrand: 'PDFTara',
+  parentUrl: 'https://pdftara.com',
+  domain: 'www.copytara.pdftara.com',
+  url: 'https://www.copytara.pdftara.com',
+  tagline: 'Copy. Create. Express.',
+  description:
+    'Free online tools to copy emojis, symbols, stylish text, gaming names, aesthetic characters and create social bios.',
+  contactEmail: 'hello@copytara.pdftara.com',
+  privacyEmail: 'privacy@copytara.pdftara.com',
+} as const;
+
+export type ToolSlug =
+  | 'heart-symbols'
+  | 'emojis'
+  | 'aesthetic-symbols'
+  | 'fancy-text'
+  | 'gaming-nicknames'
+  | 'kaomoji'
+  | 'invisible-text'
+  | 'arrows-signs'
+  | 'unicode-symbols'
+  | 'keyboard-symbols'
+  | 'case-converter'
+  | 'instagram-bio-maker'
+  | 'discord-name-generator'
+  | 'roblox-nickname-generator'
+  | 'car-speed-test'
+  | 'greeting-card-maker'
+  | 'speaker-cleaner'
+  | 'ai-privacy-scrubber'
+  | 'discord-timestamp-generator'
+  | 'linkedin-x-formatter'
+  | 'email-signature-generator'
+  | 'mic-webcam-tester'
+  | 'dead-pixel-screen-test'
+  | 'keyboard-tester';
+
+export type StaticPageSlug =
+  | 'about'
+  | 'contact'
+  | 'privacy-policy'
+  | 'terms'
+  | 'disclaimer'
+  | 'accessibility'
+  | 'favorites'
+  | 'recently-used'
+  | 'tools'
+  | 'search'
+  | 'faq'
+  | 'cookies-policy';
+
+export type AnySlug = ToolSlug | StaticPageSlug;
+
+export interface ToolMeta {
+  slug: ToolSlug;
+  category: 'symbols' | 'text' | 'generators' | 'utilities';
+  iconName: string;
+  featured: boolean;
+  samplePreview: string;
+}
+
+export const TOOLS_REGISTRY: ToolMeta[] = [
+  {
+    slug: 'emojis',
+    category: 'symbols',
+    iconName: 'Smile',
+    featured: true,
+    samplePreview: '✨ 🔥 🫶 🚀',
+  },
+  {
+    slug: 'heart-symbols',
+    category: 'symbols',
+    iconName: 'Heart',
+    featured: true,
+    samplePreview: '♡ ♥ ❤ ❥ ღ',
+  },
+  {
+    slug: 'aesthetic-symbols',
+    category: 'symbols',
+    iconName: 'Sparkles',
+    featured: true,
+    samplePreview: '⋆｡°✩ ✧ ✿ ❀',
+  },
+  {
+    slug: 'keyboard-symbols',
+    category: 'symbols',
+    iconName: 'Keyboard',
+    featured: true,
+    samplePreview: '— ° ™ ® © £',
+  },
+  {
+    slug: 'fancy-text',
+    category: 'text',
+    iconName: 'Type',
+    featured: true,
+    samplePreview: '𝓒𝓸𝓹𝔂 𝐓𝐞𝐱𝐭 𝔖𝔱𝔶𝔩𝔢',
+  },
+  {
+    slug: 'case-converter',
+    category: 'text',
+    iconName: 'CaseSensitive',
+    featured: true,
+    samplePreview: 'Aa → AA / Title Case',
+  },
+  {
+    slug: 'gaming-nicknames',
+    category: 'generators',
+    iconName: 'Gamepad2',
+    featured: true,
+    samplePreview: '꧁༒Vortex༒꧂',
+  },
+  {
+    slug: 'kaomoji',
+    category: 'symbols',
+    iconName: 'Cat',
+    featured: true,
+    samplePreview: '(づ｡◕‿‿◕｡)づ',
+  },
+  {
+    slug: 'invisible-text',
+    category: 'utilities',
+    iconName: 'EyeOff',
+    featured: true,
+    samplePreview: '[ ㅤ ] U+3164',
+  },
+  {
+    slug: 'arrows-signs',
+    category: 'symbols',
+    iconName: 'ArrowRight',
+    featured: false,
+    samplePreview: '➔ ➤ ↳ ↺ ✓',
+  },
+  {
+    slug: 'unicode-symbols',
+    category: 'symbols',
+    iconName: 'Hash',
+    featured: false,
+    samplePreview: '⌘ ∞ ∑ ♛ ♫',
+  },
+  {
+    slug: 'instagram-bio-maker',
+    category: 'generators',
+    iconName: 'UserCheck',
+    featured: true,
+    samplePreview: '✦ Creator · NYC ✦',
+  },
+  {
+    slug: 'greeting-card-maker',
+    category: 'generators',
+    iconName: 'Gift',
+    featured: true,
+    samplePreview: '✉ Tap to Open',
+  },
+  {
+    slug: 'discord-name-generator',
+    category: 'generators',
+    iconName: 'MessageSquare',
+    featured: false,
+    samplePreview: '★彡 𝐧𝐨𝐯𝐚 彡★',
+  },
+  {
+    slug: 'roblox-nickname-generator',
+    category: 'generators',
+    iconName: 'Box',
+    featured: false,
+    samplePreview: 'PixelBlox_X',
+  },
+  {
+    slug: 'car-speed-test',
+    category: 'utilities',
+    iconName: 'Gauge',
+    featured: true,
+    samplePreview: '0–100 KM/H Sim',
+  },
+  {
+    slug: 'speaker-cleaner',
+    category: 'utilities',
+    iconName: 'Volume2',
+    featured: true,
+    samplePreview: '165Hz · Water Eject',
+  },
+  {
+    slug: 'ai-privacy-scrubber',
+    category: 'utilities',
+    iconName: 'ShieldCheck',
+    featured: true,
+    samplePreview: '[EMAIL_1] · PII Mask',
+  },
+  {
+    slug: 'discord-timestamp-generator',
+    category: 'generators',
+    iconName: 'Clock',
+    featured: true,
+    samplePreview: '<t:1798761600:R>',
+  },
+  {
+    slug: 'linkedin-x-formatter',
+    category: 'text',
+    iconName: 'Share2',
+    featured: true,
+    samplePreview: '𝐁𝐨𝐥𝐝 · 210c Fold',
+  },
+  {
+    slug: 'email-signature-generator',
+    category: 'generators',
+    iconName: 'Mail',
+    featured: true,
+    samplePreview: 'Gmail · Outlook HTML',
+  },
+  {
+    slug: 'mic-webcam-tester',
+    category: 'utilities',
+    iconName: 'Mic',
+    featured: true,
+    samplePreview: 'HD Cam · Live dB',
+  },
+  {
+    slug: 'dead-pixel-screen-test',
+    category: 'utilities',
+    iconName: 'MonitorCheck',
+    featured: true,
+    samplePreview: 'RGB · Backlight Bleed',
+  },
+  {
+    slug: 'keyboard-tester',
+    category: 'utilities',
+    iconName: 'Keyboard',
+    featured: true,
+    samplePreview: 'NKRO · Key Chatter',
+  },
+];
+
+export const ALL_VALID_SLUGS: AnySlug[] = [
+  ...TOOLS_REGISTRY.map((t) => t.slug),
+  'about',
+  'contact',
+  'privacy-policy',
+  'terms',
+  'disclaimer',
+  'accessibility',
+  'favorites',
+  'recently-used',
+  'tools',
+  'search',
+  'faq',
+  'cookies-policy',
+];
+
+export const INDEXABLE_SLUGS: AnySlug[] = [
+  ...TOOLS_REGISTRY.map((t) => t.slug),
+  'about',
+  'contact',
+  'privacy-policy',
+  'terms',
+  'disclaimer',
+  'accessibility',
+  'tools',
+  'faq',
+  'cookies-policy',
+];

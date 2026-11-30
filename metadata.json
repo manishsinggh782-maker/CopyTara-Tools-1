@@ -1,0 +1,6 @@
+{
+  "name": "CopyTara",
+  "description": "Free online tools to copy emojis, symbols, stylish text, gaming names, aesthetic characters and create social bios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
