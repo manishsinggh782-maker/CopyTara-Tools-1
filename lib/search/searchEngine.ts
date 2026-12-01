@@ -99,6 +99,11 @@ const TOOL_TITLES: Record<ToolSlug, { title: string; subtitle: string; keywords:
     subtitle: 'Test stuck keys, Windows/Mac keys, NKRO rollover & mechanical switch double-click chatter online',
     keywords: ['keyboard tester', 'key test', 'nkro test', 'keyboard ghosting', 'key chatter test', 'mechanical keyboard test', 'mac keyboard tester', 'stuck key checker'],
   },
+  'word-puzzle-games': {
+    title: 'Word Puzzle Games Suite',
+    subtitle: 'Play Wordle, Dordle, Quordle, Hangman & Word Scramble with stats and daily challenges',
+    keywords: ['wordle', 'dordle', 'quordle', 'hangman', 'word scramble', 'word games', 'puzzle', 'vocabulary'],
+  },
 };
 
 const SYNONYMS: Record<string, string[]> = {

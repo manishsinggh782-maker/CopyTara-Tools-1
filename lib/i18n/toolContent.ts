@@ -1630,6 +1630,54 @@ const EN_CONTENT: Record<ToolSlug, ToolPageContent> = {
     ],
     relatedSlugs: ['dead-pixel-screen-test', 'mic-webcam-tester', 'keyboard-symbols', 'car-speed-test'],
   },
+  'word-puzzle-games': {
+    seoTitle: 'Word Puzzle Games Online (Free) – Wordle, Quordle & Hangman – CopyTara',
+    seoDescription:
+      'Play 5 free word puzzle games online: Wordle Unlimited, Dordle, Quordle, Hangman, and Word Scramble with local stats, daily challenges, hints, and sound effects.',
+    h1: 'Word Puzzle Games Suite',
+    shortDesc:
+      'Play 5 premium word puzzle games including Wordle, Dordle, Quordle, Hangman, and Word Scramble with streaks and achievements.',
+    about:
+      'Challenge your vocabulary and puzzle-solving skills with the CopyTara Word Puzzle Games suite—featuring 5 fully playable modern word games in one distraction-free interface: Wordle Unlimited, Dordle (2 words simultaneously), Quordle (4 words simultaneously), Hangman, and Word Scramble. Designed with a gorgeous dark gaming theme, smooth animations, sound effects, and zero server uploads, this suite runs 100% in your browser.\n\nEnjoy daily challenge modes, adjustable Easy, Medium, and Hard difficulty levels, hint systems, streaks, achievements, and an advanced statistics dashboard that tracks your win percentage, average guesses, and player level locally via LocalStorage.',
+    howToUse: [
+      'Select your favorite word puzzle game from the hub: Wordle, Dordle, Quordle, Hangman, or Word Scramble.',
+      'Use the on-screen QWERTY keyboard or your physical keyboard to make guesses and solve the hidden words.',
+      'Watch key color feedback update in real-time: Green for correct positions, Yellow for present letters, and Gray for absent letters.',
+      'Track your current streak, XP, and unlockable badges in the Statistics and Achievements dashboard.',
+      'Switch on Daily Challenge mode or Timed mode for extra competition.',
+    ],
+    features: [
+      '5 fully playable games: Wordle Unlimited, Dordle, Quordle, Hangman, and Word Scramble',
+      'Interactive physical keyboard and touch-friendly on-screen QWERTY keyboard with live color feedback',
+      'Daily challenge mode with date-based seeded puzzles for all players',
+      'Adjustable Easy, Medium, and Hard difficulty levels plus limited hint system',
+      'Web Audio API sound effects toggle for chimes, correct keys, and error buzzes',
+      'Comprehensive stats dashboard tracking wins, losses, win %, streaks, XP, and player level',
+      '100% free browser gameplay with local LocalStorage persistence and shareable emoji grids',
+    ],
+    benefits: [
+      'Provides endless replayability with unlimited puzzles and daily challenges across 5 distinct game modes.',
+      'Sharpen vocabulary and spelling skills with zero ads, registrations, or paywalls.',
+      'Saves your progress, statistics, and badges privately on your own device.',
+    ],
+    helpfulInfo:
+      'All puzzles are validated locally against curated word dictionaries in your browser. Share your daily results with friends using the one-click emoji grid copier.',
+    faqs: [
+      {
+        question: 'Are these word puzzle games free to play without an account?',
+        answer: 'Yes! All 5 games are 100% free with unlimited plays and daily challenges, requiring no login or account.',
+      },
+      {
+        question: 'How does the Daily Challenge mode work?',
+        answer: 'Daily Challenge mode generates a synchronized daily puzzle based on the current calendar date so all players worldwide solve the same word each day.',
+      },
+      {
+        question: 'Can I play using my physical keyboard?',
+        answer: 'Yes, both physical keyboard typing and touch screen taps on the on-screen keyboard are fully supported.',
+      },
+    ],
+    relatedSlugs: ['emojis', 'fancy-text', 'case-converter', 'gaming-nicknames'],
+  },
 };
 
 // Localized overrides for key headings & SEO metadata in Hindi, Spanish, Portuguese, and Indonesian

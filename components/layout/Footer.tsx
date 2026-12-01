@@ -56,6 +56,19 @@ export function Footer({ lang, useLangPrefix = false }: FooterProps) {
                 100% Client-Side Privacy. Your clipboard data, audio tests, and text never touch a remote server.
               </p>
             </div>
+            <div className="mt-3 flex items-center gap-2.5 rounded-xl border border-indigo-500/25 bg-indigo-500/5 px-3 py-2.5 dark:border-indigo-500/30 dark:bg-indigo-950/30">
+              <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-indigo-600 text-[10px] font-bold tracking-wider text-white shadow-xs">
+                GDPR
+              </div>
+              <div>
+                <div className="flex items-center gap-1 text-xs font-semibold text-indigo-700 dark:text-indigo-400">
+                  <span>GDPR & CCPA Compliant</span>
+                </div>
+                <p className="text-[10px] text-zinc-500 dark:text-zinc-400">
+                  Strict Data Privacy & Local Browser Processing.
+                </p>
+              </div>
+            </div>
             <p className="mt-3 text-xs font-medium text-zinc-400 dark:text-zinc-500">
               {SITE_CONFIG.tagline}
             </p>

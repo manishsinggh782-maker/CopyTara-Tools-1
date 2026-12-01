@@ -35,7 +35,8 @@ export type ToolSlug =
   | 'email-signature-generator'
   | 'mic-webcam-tester'
   | 'dead-pixel-screen-test'
-  | 'keyboard-tester';
+  | 'keyboard-tester'
+  | 'word-puzzle-games';
 
 export type StaticPageSlug =
   | 'about'
@@ -110,6 +111,13 @@ export const TOOLS_REGISTRY: ToolMeta[] = [
     iconName: 'Gamepad2',
     featured: true,
     samplePreview: '꧁༒Vortex༒꧂',
+  },
+  {
+    slug: 'word-puzzle-games',
+    category: 'generators',
+    iconName: 'Puzzle',
+    featured: true,
+    samplePreview: 'Wordle · Quordle · Hangman',
   },
   {
     slug: 'kaomoji',

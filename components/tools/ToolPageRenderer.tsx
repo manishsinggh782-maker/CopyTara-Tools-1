@@ -26,6 +26,7 @@ import { EmailSignatureTool } from './EmailSignatureTool';
 import { MicWebcamTesterTool } from './MicWebcamTesterTool';
 import { DeadPixelTestTool } from './DeadPixelTestTool';
 import { KeyboardTesterTool } from './KeyboardTesterTool';
+import { WordPuzzleGamesTool } from './WordPuzzleGamesTool';
 
 interface ToolPageRendererProps {
   slug: ToolSlug;
@@ -88,6 +89,8 @@ export function ToolPageRenderer({
         return <DeadPixelTestTool />;
       case 'keyboard-tester':
         return <KeyboardTesterTool />;
+      case 'word-puzzle-games':
+        return <WordPuzzleGamesTool lang={lang} />;
     }
   };
 
