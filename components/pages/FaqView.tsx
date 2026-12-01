@@ -17,7 +17,6 @@ import {
 } from 'lucide-react';
 import { SITE_CONFIG } from '@/lib/config/site';
 import { Language, getLocalizedHref } from '@/lib/i18n/languages';
-import { UI_TRANSLATIONS } from '@/lib/i18n/translations';
 import { JsonLd } from '@/components/common/JsonLd';
 
 interface FaqItem {
@@ -170,7 +169,6 @@ export function FaqView({
   lang: Language;
   useLangPrefix?: boolean;
 }) {
-  const t = UI_TRANSLATIONS[lang];
   const href = (slug: string = '') => getLocalizedHref(lang, slug, useLangPrefix);
   const canonicalPath = getLocalizedHref(lang, 'faq', lang !== 'en');
 

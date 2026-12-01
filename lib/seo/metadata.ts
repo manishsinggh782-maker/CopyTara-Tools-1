@@ -208,6 +208,16 @@ const STATIC_META_BY_LANG: Partial<
       title: 'Buscar en CopyTara – Emojis, Símbolos y Herramientas',
       description: 'Busca emojis, símbolos, kaomoji y herramientas al instante.',
     },
+    faq: {
+      title: 'Preguntas Frecuentes (FAQ) – Ayuda y Soporte CopyTara',
+      description: 'Respuestas a todas tus dudas sobre CopyTara: privacidad sin carga al servidor, fuentes Unicode, limpiador de altavoces 165Hz y 24 herramientas gratis.',
+      keywords: ['copytara faq', 'preguntas frecuentes', 'privacidad sin servidor'],
+    },
+    'cookies-policy': {
+      title: 'Política de Cookies y Almacenamiento Local – CopyTara',
+      description: 'Descubre cómo CopyTara usa LocalStorage sin cookies de rastreo. Inspecciona y borra tus datos locales en cualquier momento.',
+      keywords: ['politica de cookies copytara', 'privacidad localstorage'],
+    },
   },
   pt: {
     about: {
@@ -261,6 +271,16 @@ const STATIC_META_BY_LANG: Partial<
     search: {
       title: 'Buscar na CopyTara – Emojis, Símbolos e Ferramentas',
       description: 'Pesquise emojis, símbolos, kaomoji e ferramentas na CopyTara.',
+    },
+    faq: {
+      title: 'Perguntas Frequentes (FAQ) – Ajuda e Suporte CopyTara',
+      description: 'Respostas sobre a CopyTara: privacidade sem envio ao servidor, fontes Unicode, ejetor de água 165Hz e 24 ferramentas gratuitas.',
+      keywords: ['copytara faq', 'perguntas frequentes', 'privacidade local'],
+    },
+    'cookies-policy': {
+      title: 'Política de Cookies e Armazenamento Local – CopyTara',
+      description: 'Saiba como a CopyTara usa LocalStorage no navegador sem cookies invasivos. Gerencie e limpe seus dados a qualquer momento.',
+      keywords: ['politica de cookies copytara', 'privacidade localstorage'],
     },
   },
   id: {
@@ -316,6 +336,16 @@ const STATIC_META_BY_LANG: Partial<
       title: 'Cari di CopyTara – Emoji, Simbol & Alat',
       description: 'Temukan ribuan emoji, simbol, kaomoji, dan alat di CopyTara.',
     },
+    faq: {
+      title: 'Tanya Jawab (FAQ) – Bantuan & Dukungan CopyTara',
+      description: 'Jawaban lengkap seputar CopyTara: privasi tanpa unggah server, font Unicode, pembersih speaker 165Hz, dan 24 alat gratis.',
+      keywords: ['copytara faq', 'pertanyaan umum', 'privasi tanpa server'],
+    },
+    'cookies-policy': {
+      title: 'Kebijakan Cookie & Penyimpanan Lokal – CopyTara',
+      description: 'Pelajari cara CopyTara menggunakan LocalStorage browser tanpa cookie pelacakan. Hapus data lokal Anda kapan saja.',
+      keywords: ['kebijakan cookie copytara', 'privasi localstorage'],
+    },
   },
   ja: {
     about: {
@@ -364,6 +394,16 @@ const STATIC_META_BY_LANG: Partial<
     search: {
       title: 'CopyTaraで検索 – 絵文字・記号・ツール',
       description: '何千もの絵文字、記号、顔文字、ツールを瞬時に検索。',
+    },
+    faq: {
+      title: 'よくある質問（FAQ）– CopyTara ヘルプ＆サポート',
+      description: 'CopyTaraに関するよくある質問：サーバー送信なしの完全プライバシー、Unicodeフォント、165Hzスピーカー水抜き、24の無料ツール。',
+      keywords: ['CopyTara FAQ', 'よくある質問', 'ブラウザ完結プライバシー'],
+    },
+    'cookies-policy': {
+      title: 'クッキーとローカルストレージポリシー – CopyTara',
+      description: 'CopyTaraのLocalStorage利用とトラッキングクッキー不使用の方針について。保存データはいつでも消去可能です。',
+      keywords: ['クッキーポリシー', 'LocalStorageプライバシー'],
     },
   },
   zh: {
@@ -414,6 +454,16 @@ const STATIC_META_BY_LANG: Partial<
       title: '在 CopyTara 中搜索 – 表情、符号与工具',
       description: '在 CopyTara 中即时搜索成千上万的表情符号、符号、颜文字与工具。',
     },
+    faq: {
+      title: '常见问题解答（FAQ）– CopyTara 帮助中心',
+      description: '关于 CopyTara 的常见问题解答：零服务器上传隐私架构、Unicode 字体、165Hz 扬声器排水与 24 款免费工具。',
+      keywords: ['CopyTara FAQ', '常见问题', '零服务器上传隐私'],
+    },
+    'cookies-policy': {
+      title: 'Cookie 与本地存储政策 – CopyTara',
+      description: '了解 CopyTara 如何使用浏览器 LocalStorage 并坚持零追踪 Cookie 原则，可随时清理本地数据。',
+      keywords: ['Cookie政策', '本地存储隐私'],
+    },
   },
   fr: {
     about: {
@@ -462,6 +512,16 @@ const STATIC_META_BY_LANG: Partial<
     search: {
       title: 'Rechercher sur CopyTara – Émojis, Symboles & Outils',
       description: 'Recherchez des milliers d’émojis, symboles, kaomojis et outils instantanément.',
+    },
+    faq: {
+      title: 'Foire Aux Questions (FAQ) – Aide CopyTara',
+      description: 'Toutes les réponses sur CopyTara : confidentialité sans envoi serveur, polices Unicode, nettoyeur haut-parleur 165Hz et 24 outils gratuits.',
+      keywords: ['copytara faq', 'foire aux questions', 'confidentialite locale'],
+    },
+    'cookies-policy': {
+      title: 'Politique des Cookies & Stockage Local – CopyTara',
+      description: 'Découvrez comment CopyTara utilise LocalStorage sans cookies de suivi. Gérez et effacez vos données locales à tout moment.',
+      keywords: ['politique cookies copytara', 'confidentialite localstorage'],
     },
   },
   de: {
@@ -512,6 +572,16 @@ const STATIC_META_BY_LANG: Partial<
       title: 'CopyTara durchsuchen – Emojis, Symbole & Tools',
       description: 'Durchsuchen Sie sofort Tausende von Emojis, Symbolen, Kaomojis und Tools.',
     },
+    faq: {
+      title: 'Häufig gestellte Fragen (FAQ) – CopyTara Hilfe',
+      description: 'Antworten zu CopyTara: 100% lokaler Datenschutz ohne Server-Upload, Unicode-Schriften, 165Hz Lautsprecher-Reiniger und 24 kostenlose Tools.',
+      keywords: ['copytara faq', 'häufige fragen', 'lokaler datenschutz'],
+    },
+    'cookies-policy': {
+      title: 'Cookie- & Local-Storage-Richtlinie – CopyTara',
+      description: 'Erfahren Sie, wie CopyTara Browser-LocalStorage ohne Tracking-Cookies nutzt und wie Sie gespeicherte Daten jederzeit löschen.',
+      keywords: ['cookie richtlinie copytara', 'localstorage datenschutz'],
+    },
   },
   ar: {
     about: {
@@ -560,6 +630,16 @@ const STATIC_META_BY_LANG: Partial<
     search: {
       title: 'بحث في CopyTara – الرموز التعبيرية والأدوات',
       description: 'ابحث في الآلاف من الرموز التعبيرية والرموز وأحرف يونيكود والأدوات.',
+    },
+    faq: {
+      title: 'الأسئلة الشائعة (FAQ) – مركز مساعدة CopyTara',
+      description: 'إجابات لجميع الأسئلة حول CopyTara: خصوصية عدم الرفع للخادم، خطوط يونيكود، منظف السماعات 165 هرتز، و24 أداة مجانية.',
+      keywords: ['الأسئلة الشائعة copytara', 'مساعدة copytara', 'خصوصية المتصفح'],
+    },
+    'cookies-policy': {
+      title: 'سياسة ملفات تعريف الارتباط والتخزين المحلي – CopyTara',
+      description: 'تعرف على كيفية استخدام CopyTara للتخزين المحلي بدون ملفات تتبع، مع إمكانية مسح بياناتك في أي وقت.',
+      keywords: ['سياسة الكوكيز copytara', 'خصوصية التخزين المحلي'],
     },
   },
   it: {
@@ -610,6 +690,16 @@ const STATIC_META_BY_LANG: Partial<
       title: 'Cerca su CopyTara – Emoji, Simboli e Strumenti',
       description: 'Cerca tra migliaia di emoji, simboli, caratteri Unicode e strumenti.',
     },
+    faq: {
+      title: 'Domande Frequenti (FAQ) – Supporto CopyTara',
+      description: 'Risposte alle domande frequenti su CopyTara: privacy senza caricamento su server, font Unicode, pulitore altoparlanti 165Hz e 24 strumenti gratuiti.',
+      keywords: ['copytara faq', 'domande frequenti', 'privacy senza server'],
+    },
+    'cookies-policy': {
+      title: 'Informativa sui Cookie e Archiviazione Locale – CopyTara',
+      description: 'Scopri come CopyTara utilizza LocalStorage nel browser senza cookie di tracciamento. Cancella i tuoi dati locali in qualsiasi momento.',
+      keywords: ['informativa cookie copytara', 'privacy localstorage'],
+    },
   },
   ru: {
     about: {
@@ -658,6 +748,16 @@ const STATIC_META_BY_LANG: Partial<
     search: {
       title: 'Поиск по CopyTara – Эмодзи, Символы и Инструменты',
       description: 'Ищите тысячи эмодзи, символов, знаков Unicode и инструментов.',
+    },
+    faq: {
+      title: 'Частые вопросы (FAQ) – Помощь CopyTara',
+      description: 'Ответы на популярные вопросы о CopyTara: 100% локальная обработка без загрузки на сервер, шрифты Unicode, очистка динамика 165 Гц и 24 инструмента.',
+      keywords: ['copytara faq', 'частые вопросы', 'приватность без сервера'],
+    },
+    'cookies-policy': {
+      title: 'Политика файлов cookie и локального хранилища – CopyTara',
+      description: 'Узнайте, как CopyTara использует браузерное LocalStorage без отслеживающих cookie. Очистите локальные данные в любой момент.',
+      keywords: ['политика cookie copytara', 'приватность localstorage'],
     },
   },
 };
