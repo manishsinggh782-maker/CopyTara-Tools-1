@@ -1678,6 +1678,72 @@ const EN_CONTENT: Record<ToolSlug, ToolPageContent> = {
     ],
     relatedSlugs: ['emojis', 'fancy-text', 'case-converter', 'gaming-nicknames'],
   },
+  'digital-coloring-book': {
+    seoTitle: 'Free Online Coloring Book (42 Pages & Photo Converter) – CopyTara',
+    seoDescription:
+      'Color 42 free printable templates (animals, mandalas, space, kawaii) or convert photos to coloring pages. Features 120+ colors, watercolor brush, inside-lines lock & PDF.',
+    h1: 'Digital Coloring Book – Free Online Coloring Studio',
+    shortDesc:
+      'Color 42 original printable templates or convert any uploaded photo into crisp black-and-white outlines with 120+ colors, pro brushes, and inside-lines protection.',
+    about:
+      'Create vibrant artwork right inside your browser with the CopyTara Digital Coloring Book Studio—no accounts, downloads, or external uploads required. Start immediately with 42 original black-and-white vector coloring templates across Animals, Vehicles & Space, Fantasy, Nature, Mindfulness Mandalas, and Special & Kawaii themes, or upload your own JPG, PNG, or WEBP picture to transform photos into printable coloring pages locally on your device.\n\nColor freely using your mouse, stylus, or finger with Marker, Watercolor, Crayon, or Neon Glow brushes—and turn on Inside Lines Guard to automatically keep freehand strokes neatly inside shape borders. Switch on 2x/4x/8x Mandala Symmetry for mesmerizing radial art, pick colors anywhere with the Eyedropper, or use Tap Fill Paint Bucket to fill regions in one tap. Choose from 120+ curated swatches (including inclusive Skin & Portrait tones, Pastels, Nature, and Vibrant palettes) plus 10 paper backgrounds, save locally in IndexedDB, print A4 sheets, or export PNG, JPG, WebP, and A4 PDF files.',
+    howToUse: [
+      'Pick one of the 42 built-in coloring templates (Animals, Mandalas, Space Rocket, Kawaii Treats, Fantasy) OR click Upload Your Own Image to import a JPG, PNG, or WEBP photo.',
+      'For uploaded photos, crop, rotate, resize, and fine-tune conversion style (Simple, Detailed, or Kids Coloring) with outline thickness and background cleanup sliders.',
+      'Color with Tap Fill (Paint Bucket) in one click, or switch to Hand Brush (Marker, Watercolor, Crayon, or Neon Glow) with optional Stay-Inside-Lines Guard and 2x/4x/8x Mandala Symmetry.',
+      'Browse the 120-swatch Color Studio (Vibrant, Pastel, Skin Tones, Nature, Pop & Ink), use the canvas Eyedropper or custom color wheel, and adjust paper tones or brush size.',
+      'Save locally to My Saved Artwork (IndexedDB), open Print Sheet for A4 printing, share via Web Share, or download PNG, Transparent PNG, JPG, WebP, or printable A4 PDF.',
+    ],
+    features: [
+      '42 original crawlable vector SVG templates across Animals, Vehicles & Space, Fantasy, Nature, Mindfulness Mandalas, and Kawaii Food',
+      'Local browser-only Photo-to-Coloring-Page converter with Crop, Rotate, Simple/Detailed/Kids presets, and live before-and-after preview',
+      'Smart Inside-Lines Guard: clips freehand mouse & touch brush strokes neatly inside shape outlines so color never spills accidentally',
+      '4 artistic brush engines (Marker, Watercolor, Crayon, Neon Glow), 2x/4x/8x Mandala Symmetry drawing, Eraser, and instant Canvas Eyedropper',
+      '120+ curated swatches organized across Vibrant, Pastel, Inclusive Skin Tones, Nature & Ocean, and Pop/Metallic palettes + 10 paper backgrounds',
+      'High-resolution PNG (white or transparent), JPG, WebP, and client-side A4 Portrait/Landscape PDF downloads + native Print Sheet',
+      'IndexedDB browser-local artwork storage with open, rename, and delete management plus keyboard shortcuts (B, F, E, I, Ctrl+Z/Y)',
+    ],
+    benefits: [
+      '100% private browser processing: uploaded family photos and portraits never leave your device or touch any external server.',
+      'Friendly for international users of all ages—from kids learning with Inside-Lines Guard and inclusive skin tones to adults unwinding with 8x Mandala Symmetry.',
+      'Download or print crisp A4 coloring pages anytime with zero watermarks, zero sign-ups, and zero subscriptions.',
+    ],
+    helpfulInfo:
+      'Turn on Inside Lines: ON in the toolbar whenever you want smooth finger or mouse coloring that never crosses borders, or try 8x Mandala Symmetry with the Neon Glow brush on Lotus Mandala for stunning glowing art. Saved projects remain stored privately inside your browser IndexedDB storage.',
+    faqs: [
+      {
+        question: 'Are my uploaded photos sent to a server when converting to a coloring page?',
+        answer:
+          'No. All cropping, rotating, edge detection, line smoothing, coloring, and PDF generation run 100% locally in your browser using HTML5 Canvas. Your images never leave your device.',
+      },
+      {
+        question: 'Can I color by hand using my mouse, finger, or stylus as well as tap-to-fill?',
+        answer:
+          'Yes! Switch anytime between Hand Brush (smooth mouse/touch drawing that stays underneath black outlines), Eraser, and Tap Fill Paint Bucket.',
+      },
+      {
+        question: 'What image formats and file sizes can I upload?',
+        answer:
+          'You can upload JPG, JPEG, PNG, and WEBP images up to 15 MB from your desktop computer or mobile gallery.',
+      },
+      {
+        question: 'How do I print or download my coloring page as a PDF?',
+        answer:
+          'Click Print in the editor toolbar to open the A4 Portrait/Landscape print sheet, or click Download to save a high-resolution PNG (white or transparent background), JPG, or printable A4 PDF.',
+      },
+      {
+        question: 'Where is my saved coloring artwork stored?',
+        answer:
+          'Your saved coloring progress and custom outlines are stored privately inside your browser IndexedDB database under My Saved Artwork, where you can reopen, rename, or delete them anytime.',
+      },
+      {
+        question: 'Why does a busy photo sometimes produce extra background lines?',
+        answer:
+          'Algorithmic browser edge detection traces contrast changes across the photo. Choose the Simple Coloring or Kids Coloring preset, crop closer to your subject, and raise Background Cleanup or Noise Reduction for cleaner coloring regions.',
+      },
+    ],
+    relatedSlugs: ['greeting-card-maker', 'emojis', 'aesthetic-symbols', 'word-puzzle-games'],
+  },
 };
 
 // Localized overrides for key headings & SEO metadata in Hindi, Spanish, Portuguese, and Indonesian
@@ -1850,6 +1916,14 @@ const LOCALIZED_META: Partial<
       shortDesc:
         'हर बटन टेस्ट करें, Windows/Mac लेआउट स्विच करें, NKRO और मैकेनिकल की चैटर चेक करें।',
     },
+    'digital-coloring-book': {
+      seoTitle: 'ऑनलाइन कलरिंग बुक – फोटो से कलरिंग पेज बनाएं (फ्री) – CopyTara',
+      seoDescription:
+        '24 रेडी टेम्पलेट्स या अपनी फोटो अपलोड करके ब्राउज़र में कलरिंग पेज बनाएं। हाथ और माउस से कलर करें, प्रिंट करें और PNG/PDF डाउनलोड करें।',
+      h1: 'डिजिटल कलरिंग बुक – मुफ्त ऑनलाइन कलरिंग स्टूडियो',
+      shortDesc:
+        '24 टेम्पलेट्स रंगें या अपनी फोटो को कलरिंग पेज में बदलें। माउस और टच ब्रश से कलर करें और PDF/PNG डाउनलोड करें।',
+    },
   },
   es: {
     'heart-symbols': {
@@ -2013,6 +2087,14 @@ const LOCALIZED_META: Partial<
       h1: 'Probador de Teclado, NKRO y Ghosting',
       shortDesc:
         'Prueba teclas atascadas, diseño Windows/Mac, antighosting NKRO y fallos de doble pulsación.',
+    },
+    'digital-coloring-book': {
+      seoTitle: 'Libro de Colorear Online Gratis – Convierte Fotos y Pinta – CopyTara',
+      seoDescription:
+        'Colorea 24 plantillas gratis o convierte tus fotos en páginas para colorear en el navegador. Pinta con pincel o relleno y descarga PNG, JPG o PDF A4.',
+      h1: 'Libro de Colorear Digital – Estudio Creativo Online Gratis',
+      shortDesc:
+        'Colorea 24 diseños SVG o transforma tus fotos en láminas para pintar a mano, imprimir o descargar en PDF.',
     },
   },
   pt: {
@@ -2178,6 +2260,14 @@ const LOCALIZED_META: Partial<
       shortDesc:
         'Verifique teclas travadas, layout Windows/Mac, antighosting NKRO e falhas de duplo clique.',
     },
+    'digital-coloring-book': {
+      seoTitle: 'Livro de Colorir Online Grátis – Converta Fotos e Pinte – CopyTara',
+      seoDescription:
+        'Pinte 24 desenhos prontos ou transforme suas fotos em páginas para colorir no navegador. Use pincel manual ou balde de tinta e baixe PNG, JPG ou PDF A4.',
+      h1: 'Livro de Colorir Digital – Estúdio de Pintura Grátis',
+      shortDesc:
+        'Colora 24 modelos grátis ou converta fotos enviadas em desenhos para pintar à mão, imprimir e baixar em PDF.',
+    },
   },
   id: {
     'heart-symbols': {
@@ -2342,6 +2432,14 @@ const LOCALIZED_META: Partial<
       shortDesc:
         'Cek tombol macet, tata letak Windows/Mac, jumlah NKRO simultan & deteksi key chatter di browser.',
     },
+    'digital-coloring-book': {
+      seoTitle: 'Buku Mewarnai Online Gratis – Ubah Foto Jadi Gambar – CopyTara',
+      seoDescription:
+        'Warnai 24 template gratis atau ubah foto sendiri menjadi halaman mewarnai langsung di browser. Warnai pakai kuas tangan atau tap fill, lalu unduh PNG/PDF.',
+      h1: 'Buku Mewarnai Digital – Studio Mewarnai Online Gratis',
+      shortDesc:
+        'Warnai 24 template siap pakai atau ubah foto jadi sketsa hitam-putih, cetak A4, dan ekspor PNG/JPG/PDF.',
+    },
   },
   it: {
     'heart-symbols': {
@@ -2487,6 +2585,12 @@ const LOCALIZED_META: Partial<
       seoDescription: 'Prova tutti i tasti online, cambia layout Windows/Mac, verifica NKRO simultaneo e rileva doppi clic meccanici.',
       h1: 'Test Tastiera, NKRO e Ghosting',
       shortDesc: 'Verifica tasti bloccati, layout Windows/Mac, antighosting NKRO e difetti di doppio tocco.',
+    },
+    'digital-coloring-book': {
+      seoTitle: 'Libro da Colorare Online Gratis – Trasforma Foto e Disegni – CopyTara',
+      seoDescription: 'Colora 24 disegni pronti o trasforma le tue foto in pagine da colorare nel browser. Dipingi a mano con pennello o secchiello e scarica PDF A4 o PNG.',
+      h1: 'Libro da Colorare Digitale – Studio Creativo Gratis',
+      shortDesc: 'Colora 24 modelli originali o converti foto in disegni in bianco e nero da stampare o scaricare.',
     },
   },
   ru: {
@@ -2634,6 +2738,12 @@ const LOCALIZED_META: Partial<
       h1: 'Тест клавиш, NKRO и дребезга клавиатуры',
       shortDesc: 'Поиск залипших клавиш, проверка одновременных нажатий NKRO и двойного нажатия (<35 мс).',
     },
+    'digital-coloring-book': {
+      seoTitle: 'Онлайн-раскраска бесплатно – Раскраски из фото и шаблоны – CopyTara',
+      seoDescription: 'Раскрашивайте 24 шаблона или превращайте свои фото в контурные раскраски в браузере. Рисуйте кистью или заливкой, печатайте и скачивайте PNG/PDF.',
+      h1: 'Цифровая книга-раскраска – Бесплатная студия онлайн',
+      shortDesc: '24 готовые векторные раскраски и локальный конвертер фото в ч/б контуры для рисования и печати.',
+    },
   },
   ar: {
     'heart-symbols': {
@@ -2779,6 +2889,12 @@ const LOCALIZED_META: Partial<
       seoDescription: 'افحص كل مفتاح في لوحة المفاتيح، بدّل تخطيط Windows/Mac، وقس الضغط المتزامن ونقر التكرار.',
       h1: 'اختبار أزرار لوحة المفاتيح والضغط المتزامن (NKRO)',
       shortDesc: 'كشف الأزرار المعطلة، دعم الضغط المتزامن، واكتشاف النقر المزدوج غير المقصود في المتصفح.',
+    },
+    'digital-coloring-book': {
+      seoTitle: 'كتاب التلوين الرقمي مجاناً – حوّل صورك لصفحات تلوين – CopyTara',
+      seoDescription: 'لوّن 24 قالباً جاهزاً أو حوّل صورك إلى رسومات للتلوين في المتصفح. ارسم بالفرشاة يدوياً أو املأ الألوان وصدّر ملف PNG أو PDF للطباعة.',
+      h1: 'كتاب التلوين الرقمي – استوديو التلوين المجاني',
+      shortDesc: 'لوّن 24 قالباً أصلياً أو حوّل أي صورة إلى رسمة بالأبيض والأسود للتلوين والطباعة بدون تسجيل.',
     },
   },
   ja: {
@@ -2926,6 +3042,12 @@ const LOCALIZED_META: Partial<
       h1: 'キーボード 動作＆NKROテスター',
       shortDesc: '反応しないキー、同時押し対応、チャタリングの有無をブラウザで検査。',
     },
+    'digital-coloring-book': {
+      seoTitle: '無料オンライン塗り絵スタジオ – 写真から塗り絵を作成 – CopyTara',
+      seoDescription: '24種類の無料テンプレートや手持ちの写真をブラウザ上で塗り絵に変換。ブラシ手描きやバケツ塗りつぶし、A4印刷・PNG/PDF保存に対応。',
+      h1: 'デジタル塗り絵ブック – 無料オンラインスタジオ',
+      shortDesc: '24種類のテンプレートとローカル写真変換で、マウス・タッチ手描き塗り絵やPDF印刷が楽しめます。',
+    },
   },
   zh: {
     'heart-symbols': {
@@ -3071,6 +3193,12 @@ const LOCALIZED_META: Partial<
       seoDescription: '在线检测键盘所有按键、切换Win/Mac布局、测试全键无冲并检测机械双击故障。',
       h1: '在线键盘测试与全键无冲检测器',
       shortDesc: '精准检测卡键、同时按下数量及小于35毫秒的杂音双击故障。',
+    },
+    'digital-coloring-book': {
+      seoTitle: '免费在线数字填色书 – 照片转线稿涂色工作室 – CopyTara',
+      seoDescription: '在线涂色24款原创模板或将个人照片纯本地转为黑白填色线稿，支持鼠标触屏画笔手绘、点击填充及A4 PDF/PNG导出。',
+      h1: '数字填色书 – 免费在线涂色工作室',
+      shortDesc: '畅玩24款线稿模板或将照片转为可涂色线稿，支持手绘画笔、油漆桶填充与高清PDF打印。',
     },
   },
   fr: {
@@ -3218,6 +3346,12 @@ const LOCALIZED_META: Partial<
       h1: 'Testeur de clavier et anti-ghosting',
       shortDesc: 'Détection des touches bloquées, des frappes simultanées NKRO et des rebonds de touche.',
     },
+    'digital-coloring-book': {
+      seoTitle: 'Livre de coloriage en ligne gratuit – Photos en coloriages – CopyTara',
+      seoDescription: 'Coloriez 24 modèles gratuits ou transformez vos photos en coloriages directement dans votre navigateur. Pinceau manuel, pot de peinture et export PNG/PDF A4.',
+      h1: 'Livre de coloriage numérique – Studio en ligne gratuit',
+      shortDesc: 'Coloriez 24 dessins originaux ou convertissez vos photos en contours noirs à imprimer ou peindre à la main.',
+    },
   },
   de: {
     'heart-symbols': {
@@ -3363,6 +3497,12 @@ const LOCALIZED_META: Partial<
       seoDescription: 'Tastenfunktion testen, Windows/Mac-Layout umschalten, NKRO messen und Tastenprellen aufspüren.',
       h1: 'Tastatur-Tester & NKRO-Prüfung',
       shortDesc: 'Hängende Tasten finden, gleichzeitige Anschläge prüfen und Doppelklicks erkennen.',
+    },
+    'digital-coloring-book': {
+      seoTitle: 'Digitales Malbuch Online Kostenlos – Fotos in Ausmalbilder – CopyTara',
+      seoDescription: 'Male 24 kostenlose Vorlagen aus oder verwandle eigene Fotos lokal im Browser in Ausmalbilder. Mit Pinsel & Füllwerkzeug malen und als PNG/A4-PDF speichern.',
+      h1: 'Digitales Malbuch – Kostenloses Online-Malstudio',
+      shortDesc: '24 druckfertige Ausmalvorlagen und lokale Foto-zu-Malvorlage-Konvertierung mit Pinsel, Druck & PDF-Export.',
     },
   },
 };

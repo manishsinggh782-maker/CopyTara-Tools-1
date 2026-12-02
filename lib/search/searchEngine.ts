@@ -104,6 +104,11 @@ const TOOL_TITLES: Record<ToolSlug, { title: string; subtitle: string; keywords:
     subtitle: 'Play Wordle, Dordle, Quordle, Hangman & Word Scramble with stats and daily challenges',
     keywords: ['wordle', 'dordle', 'quordle', 'hangman', 'word scramble', 'word games', 'puzzle', 'vocabulary'],
   },
+  'digital-coloring-book': {
+    title: 'Digital Coloring Book – Free Online Coloring Studio',
+    subtitle: 'Color 42 printable SVG templates (animals, mandalas, space, kawaii) or convert uploaded photos with 120+ colors & smart inside-lines brush',
+    keywords: ['digital coloring book', 'online coloring page', 'mandala coloring', 'kawaii coloring pages', 'photo to coloring page', 'free coloring studio', 'stay inside lines coloring', 'printable coloring pdf'],
+  },
 };
 
 const SYNONYMS: Record<string, string[]> = {

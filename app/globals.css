@@ -69,3 +69,24 @@
 html.dark :focus-visible {
   outline-color: #818cf8;
 }
+
+@media print {
+  @page {
+    margin: 10mm;
+  }
+  body * {
+    visibility: hidden;
+  }
+  #coloring-print-sheet,
+  #coloring-print-sheet * {
+    visibility: visible !important;
+  }
+  #coloring-print-sheet {
+    position: fixed !important;
+    inset: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    background: #ffffff !important;
+  }
+}

@@ -23,6 +23,8 @@ import {
   Mail,
   Mic,
   MonitorCheck,
+  Palette,
+  Puzzle,
 } from 'lucide-react';
 
 export function ToolIcon({
@@ -79,6 +81,10 @@ export function ToolIcon({
       return <Mic className={className} aria-hidden="true" />;
     case 'MonitorCheck':
       return <MonitorCheck className={className} aria-hidden="true" />;
+    case 'Palette':
+      return <Palette className={className} aria-hidden="true" />;
+    case 'Puzzle':
+      return <Puzzle className={className} aria-hidden="true" />;
     default:
       return <Sparkles className={className} aria-hidden="true" />;
   }

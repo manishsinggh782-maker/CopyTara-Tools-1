@@ -27,6 +27,8 @@ import { MicWebcamTesterTool } from './MicWebcamTesterTool';
 import { DeadPixelTestTool } from './DeadPixelTestTool';
 import { KeyboardTesterTool } from './KeyboardTesterTool';
 import { WordPuzzleGamesTool } from './WordPuzzleGamesTool';
+import { ColoringStudio } from './coloring/ColoringStudio';
+import { ColoringTemplatesSeoBlock } from './coloring/ColoringTemplatesSeoBlock';
 
 interface ToolPageRendererProps {
   slug: ToolSlug;
@@ -91,6 +93,13 @@ export function ToolPageRenderer({
         return <KeyboardTesterTool />;
       case 'word-puzzle-games':
         return <WordPuzzleGamesTool lang={lang} />;
+      case 'digital-coloring-book':
+        return (
+          <>
+            <ColoringStudio lang={lang} />
+            <ColoringTemplatesSeoBlock />
+          </>
+        );
     }
   };
 

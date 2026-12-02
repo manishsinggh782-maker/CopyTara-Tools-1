@@ -36,7 +36,8 @@ export type ToolSlug =
   | 'mic-webcam-tester'
   | 'dead-pixel-screen-test'
   | 'keyboard-tester'
-  | 'word-puzzle-games';
+  | 'word-puzzle-games'
+  | 'digital-coloring-book';
 
 export type StaticPageSlug =
   | 'about'
@@ -118,6 +119,13 @@ export const TOOLS_REGISTRY: ToolMeta[] = [
     iconName: 'Puzzle',
     featured: true,
     samplePreview: 'Wordle · Quordle · Hangman',
+  },
+  {
+    slug: 'digital-coloring-book',
+    category: 'generators',
+    iconName: 'Palette',
+    featured: true,
+    samplePreview: '24 SVG · Photo → Art',
   },
   {
     slug: 'kaomoji',

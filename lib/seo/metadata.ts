@@ -939,6 +939,15 @@ const TOOL_KEYWORDS_BY_LANG: Partial<Record<Language, Partial<Record<ToolSlug, s
     'mic-webcam-tester': ['webcam and mic tester online', 'pre call zoom camera test', 'microphone test live db', 'google meet mic check', 'microsoft teams camera test', 'free webcam resolution check'],
     'dead-pixel-screen-test': ['dead pixel test online', 'backlight bleed test', 'ips glow checker', 'monitor refresh rate hz test', 'stuck pixel screen test', 'laptop display check'],
     'keyboard-tester': ['online keyboard tester', 'keyboard ghosting nkro test', 'mechanical key chatter test', 'mac keyboard key checker', 'test stuck laptop keys online'],
+    'digital-coloring-book': [
+      'free online coloring studio no login',
+      'stay inside lines online coloring app',
+      'mandala symmetry coloring online free',
+      'convert photo to coloring page in browser',
+      'printable svg coloring sheets a4 pdf',
+      'cute kawaii and space coloring pages online',
+      '120 color palette digital coloring book',
+    ],
   },
   hi: {
     'heart-symbols': ['हार्ट सिंबल कॉपी पेस्ट', 'दिल का इमोजी', 'सफेद काला टूटा दिल सिंबल', 'heart symbols copy paste'],
@@ -965,6 +974,12 @@ const TOOL_KEYWORDS_BY_LANG: Partial<Record<Language, Partial<Record<ToolSlug, s
     'mic-webcam-tester': ['माइक और वेबकैम टेस्टर', 'ज़ूम कैमरा माइक चेक', 'ऑनलाइन माइक टेस्ट', 'mic webcam tester'],
     'dead-pixel-screen-test': ['डेड पिक्सल स्क्रीन टेस्ट', 'मॉनिटर रिफ्रेश रेट टेस्ट', 'बैकलाइट ब्लीड टेस्ट', 'dead pixel test'],
     'keyboard-tester': ['कीबोर्ड टेस्टर ऑनलाइन', 'एनकेआरओ घोस्टिंग टेस्ट', 'की चैटर चेक', 'keyboard tester online'],
+    'digital-coloring-book': [
+      'फोटो को कलरिंग पेज बनाएं',
+      'मुफ्त ऑनलाइन कलरिंग बुक हिंदी',
+      'हाथ से ड्रॉ और कलर करने वाला टूल',
+      'बच्चों के लिए प्रिंट कलरिंग पीडीएफ',
+    ],
   },
   es: {
     'heart-symbols': ['simbolos de corazon copiar y pegar', 'corazones aesthetic', 'corazon negro blanco roto', 'heart symbols'],
@@ -991,6 +1006,12 @@ const TOOL_KEYWORDS_BY_LANG: Partial<Record<Language, Partial<Record<ToolSlug, s
     'mic-webcam-tester': ['probar microfono y camara online', 'test webcam zoom meet gratis'],
     'dead-pixel-screen-test': ['test pixeles muertos pantalla', 'comprobar fugas luz monitor hz'],
     'keyboard-tester': ['probador de teclado online', 'test teclas atascadas nkro ghosting'],
+    'digital-coloring-book': [
+      'libro para colorear online gratis sin registro',
+      'convertir foto en dibujo para colorear',
+      'colorear con pincel y relleno gratis',
+      'descargar paginas para colorear a4 pdf',
+    ],
   },
   pt: {
     'heart-symbols': ['simbolos de coracao copiar e colar', 'coracoes aesthetic', 'coracao preto branco partido', 'heart symbols'],
@@ -1017,6 +1038,12 @@ const TOOL_KEYWORDS_BY_LANG: Partial<Record<Language, Partial<Record<ToolSlug, s
     'mic-webcam-tester': ['testar microfone e webcam online', 'teste camera zoom meet gratis'],
     'dead-pixel-screen-test': ['teste pixel morto tela monitor', 'teste vazamento luz hz'],
     'keyboard-tester': ['testador de teclado online', 'teste teclas presas nkro ghosting'],
+    'digital-coloring-book': [
+      'livro de colorir online gratis sem cadastro',
+      'converter foto em desenho para colorir',
+      'pintar desenho online com pincel',
+      'baixar pagina para colorir a4 pdf',
+    ],
   },
   id: {
     'heart-symbols': ['simbol hati salin dan tempel', 'simbol cinta estetik', 'hati hitam putih patah', 'heart symbols'],
@@ -1043,6 +1070,12 @@ const TOOL_KEYWORDS_BY_LANG: Partial<Record<Language, Partial<Record<ToolSlug, s
     'mic-webcam-tester': ['tes mikrofon dan webcam online', 'cek kamera zoom google meet'],
     'dead-pixel-screen-test': ['tes dead pixel layar monitor', 'cek backlight bleed refresh rate hz'],
     'keyboard-tester': ['tes keyboard online', 'cek tombol macet nkro ghosting'],
+    'digital-coloring-book': [
+      'buku mewarnai online gratis tanpa daftar',
+      'ubah foto menjadi gambar mewarnai',
+      'menggambar dan mewarnai pakai kuas online',
+      'cetak halaman mewarnai a4 pdf',
+    ],
   },
 };
 
