@@ -1168,6 +1168,8 @@ export function buildSlugMetadata(
     (l) => LANGUAGE_META[l].ogLocale
   );
 
+  const isUtility = slug === 'search' || slug === 'favorites' || slug === 'recently-used';
+
   return {
     title,
     description,
@@ -1200,10 +1202,10 @@ export function buildSlugMetadata(
       images: ['/og-image.jpg'],
     },
     robots: {
-      index: true,
+      index: !isUtility,
       follow: true,
       googleBot: {
-        index: true,
+        index: !isUtility,
         follow: true,
         'max-image-preview': 'large',
         'max-snippet': -1,
