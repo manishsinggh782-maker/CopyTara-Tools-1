@@ -1744,6 +1744,67 @@ const EN_CONTENT: Record<ToolSlug, ToolPageContent> = {
     ],
     relatedSlugs: ['greeting-card-maker', 'emojis', 'aesthetic-symbols', 'word-puzzle-games'],
   },
+  'teacher-worksheet-maker': {
+    seoTitle: 'Free Printable Worksheet Generator (Math, Tracing & Puzzles PDF) – CopyTara',
+    seoDescription:
+      'Generate custom printable worksheets in A4 & US Letter PDF with answer keys: Math drills, analog clocks, custom name tracing, cursive, Hindi practice & word search.',
+    h1: 'Teacher Print & Worksheet Studio – Free Printable Generator',
+    shortDesc:
+      'Create custom A4 & US Letter printable math sheets, dotted name tracing, cursive writing, Hindi अभ्यास, word search grids, kids sudoku, and mazes with answer keys.',
+    about:
+      'CopyTara Teacher Print & Worksheet Studio empowers teachers, tutors, and homeschooling parents to design crisp, classroom-ready worksheets right inside the browser—with zero logins, zero watermarks, and instant answer keys.\n\nChoose from five specialized generators: Math Worksheets Pro (Addition, Subtraction, Multiplication, Division, Missing Numbers, Visual Fractions, Times Tables, and Analog Clock reading), Custom Name & Handwriting Tracing (4-line, 3-line, Cursive, Numbers, and Hindi Swar/Vyanjan dotted guides), English & Phonics Builders, Hindi Practice Sheets (स्वर, व्यंजन, मात्रा अभ्यास, शब्द मिलान, विलोम शब्द), and Printable Logic Puzzles (Word Search grids, 4×4/6×6 Kids Sudoku, solvable Mazes, and Number Pyramids). Switch seamlessly between A4 (Global) and US Letter paper sizes, customize your school or teacher header, preview answer keys live, and export single sheets or randomized 3-to-10-page multi-page PDF packs with matching answer keys.',
+    howToUse: [
+      'Pick a generator tab (Math, Name & Tracing, English & Vocab, Hindi Practice, or Puzzle Maker) or load one of the 12 starter templates.',
+      'Adjust difficulty, question count, or type custom names, spelling words, or themed vocabulary lists.',
+      'Select Global A4 or US Letter paper size, Portrait or Landscape orientation, border frame, and optional School/Teacher Name.',
+      'Click Preview Answer Key to inspect solutions live, click Regenerate Set for fresh randomized numbers/grids, or Save to keep in your browser library.',
+      'Click Print for clean border-free browser printing, PNG for a crisp sheet image, Download PDF, or build a 3–10 page randomized PDF homework packet in one click.',
+    ],
+    features: [
+      'Math Worksheets Pro: Stacked or horizontal arithmetic, Missing Number algebra, Visual Fraction pies, Times Tables, and SVG Analog Clocks with instant Answer Keys',
+      'Custom Name & Handwriting Tracing: Type any child name, words, cursive script, or Hindi Swar/Vyanjan onto 4-line, 3-line, or box-grid dotted practice sheets',
+      'English & Vocabulary Builder: Missing Vowels, Word Scramble, Rhyming Match, Sight-Word Sentences, and custom teacher spelling lists',
+      'Hindi Practice Worksheets (हिंदी कार्यपत्रक): स्वर, व्यंजन, मात्रा अभ्यास (अक्षर जोड़), शब्द मिलान, and विलोम शब्द with answer keys',
+      'Printable Puzzle Studio: Auto-generated Word Search grids (space, animals, science, custom words), valid 4×4 & 6×6 Kids Sudoku, solvable DFS Mazes, and Number Pyramids',
+      'Global A4 & US Letter Support (Portrait/Landscape) + Multi-Page Homework Packet PDF Exporter with optional Teacher Answer Keys',
+      '100% private browser-local generation and localStorage Saved Library with zero watermarks or account prompts',
+    ],
+    benefits: [
+      'Save hours of weekly lesson prep by generating fresh, randomized homework packets with matching answer keys in seconds.',
+      'Built for international classrooms and homeschoolers: supports both A4 (India/Europe/Asia) and US Letter (North America) paper geometry cleanly.',
+      'Works completely offline inside your browser—custom student names and class word lists never touch an external server.',
+    ],
+    helpfulInfo:
+      'Use the Multi-Page Worksheet Pack builder at the bottom of the left controls to generate 3, 5, 8, or 10 distinct randomized practice pages plus matching Teacher Answer Keys inside a single downloadable PDF.',
+    faqs: [
+      {
+        question: 'Can I create custom name tracing sheets for my child or students?',
+        answer:
+          'Yes! Open the Name & Tracing tab, select Custom Name / Words, type one or more student names, and choose 4-Line or 3-Line dotted ruling. Your custom printable tracing page updates live.',
+      },
+      {
+        question: 'Does the generator create matching Teacher Answer Keys automatically?',
+        answer:
+          'Yes. Every Math, English, Hindi, and Puzzle worksheet (including Word Search highlights, Sudoku digits, and red Maze solution paths) includes a live Preview Answer Key toggle and optional Answer Key pages in PDF exports.',
+      },
+      {
+        question: 'Are both A4 and US Letter paper sizes supported?',
+        answer:
+          'Yes. Switch anytime between A4 (global standard) and US Letter (North America), in both Portrait and Landscape orientations, inside Paper & Header Settings.',
+      },
+      {
+        question: 'How does the Multi-Page Worksheet Pack PDF export work?',
+        answer:
+          'Select 3, 5, 8, or 10 pages in the Multi-Page Worksheet Pack panel and click Download Pack. The studio generates distinct randomized problem sets and appends their matching Answer Key pages into one clean PDF right in your browser.',
+      },
+      {
+        question: 'Are student names or custom school headers uploaded to any server?',
+        answer:
+          'No. All worksheet generation, canvas rendering, localStorage saving, and PDF creation run 100% locally inside your web browser.',
+      },
+    ],
+    relatedSlugs: ['digital-coloring-book', 'word-puzzle-games', 'case-converter', 'greeting-card-maker'],
+  },
 };
 
 // Localized overrides for key headings & SEO metadata in Hindi, Spanish, Portuguese, and Indonesian
@@ -1924,6 +1985,14 @@ const LOCALIZED_META: Partial<
       shortDesc:
         '24 टेम्पलेट्स रंगें या अपनी फोटो को कलरिंग पेज में बदलें। माउस और टच ब्रश से कलर करें और PDF/PNG डाउनलोड करें।',
     },
+    'teacher-worksheet-maker': {
+      seoTitle: 'मुफ्त वर्कशीट जनरेटर – गणित, हिंदी, नाम ट्रेसिंग और पज़ल PDF – CopyTara',
+      seoDescription:
+        'शिक्षकों और अभिभावकों के लिए A4/Letter प्रिंटेबल वर्कशीट: गणित, घड़ी, कस्टम नाम ट्रेसिंग, हिंदी मात्रा अभ्यास, वर्ड सर्च और सुडोकू उत्तर कुंजी सहित डाउनलोड करें।',
+      h1: 'टीचर प्रिंट और वर्कशीट स्टूडियो – मुफ्त वर्कशीट मेकर',
+      shortDesc:
+        'गणित, बच्चों के नाम ट्रेसिंग, हिंदी स्वर-मात्रा अभ्यास और वर्ड सर्च/मेज़ की प्रिंटेबल A4 PDF वर्कशीट बनाएं।',
+    },
   },
   es: {
     'heart-symbols': {
@@ -2095,6 +2164,14 @@ const LOCALIZED_META: Partial<
       h1: 'Libro de Colorear Digital – Estudio Creativo Online Gratis',
       shortDesc:
         'Colorea 24 diseños SVG o transforma tus fotos en láminas para pintar a mano, imprimir o descargar en PDF.',
+    },
+    'teacher-worksheet-maker': {
+      seoTitle: 'Generador de Fichas Escolares PDF Gratis (Matemáticas y Caligrafía) – CopyTara',
+      seoDescription:
+        'Crea fichas imprimibles A4/Carta con respuestas: matemáticas, relojes, caligrafía de nombres personalizados, vocabulario, sopas de letras y laberintos.',
+      h1: 'Estudio de Fichas Imprimibles para Maestros y Familias',
+      shortDesc:
+        'Genera ejercicios de matemáticas, caligrafía con nombres, sopas de letras, sudoku y laberintos en PDF sin marcas.',
     },
   },
   pt: {
@@ -2268,6 +2345,14 @@ const LOCALIZED_META: Partial<
       shortDesc:
         'Colora 24 modelos grátis ou converta fotos enviadas em desenhos para pintar à mão, imprimir e baixar em PDF.',
     },
+    'teacher-worksheet-maker': {
+      seoTitle: 'Gerador de Atividades Escolares PDF Grátis (Matemática e Caligrafia) – CopyTara',
+      seoDescription:
+        'Crie folhas de atividades A4/Carta com gabarito: matemática, relógios, caligrafia com nome personalizado, caça-palavras, sudoku e labirintos.',
+      h1: 'Estúdio de Atividades Imprimíveis para Professores e Pais',
+      shortDesc:
+        'Gere exercícios de matemática, caligrafia pontilhada com nomes, caça-palavras e labirintos em PDF sem marca d’água.',
+    },
   },
   id: {
     'heart-symbols': {
@@ -2440,6 +2525,14 @@ const LOCALIZED_META: Partial<
       shortDesc:
         'Warnai 24 template siap pakai atau ubah foto jadi sketsa hitam-putih, cetak A4, dan ekspor PNG/JPG/PDF.',
     },
+    'teacher-worksheet-maker': {
+      seoTitle: 'Generator Lembar Kerja Siswa & Anak PDF Gratis (Matematika & Menulis) – CopyTara',
+      seoDescription:
+        'Buat soal matematika, membaca jam, latihan menebalkan nama anak, kosakata, cari kata, sudoku & labirin dalam PDF A4/Letter lengkap dengan kunci jawaban.',
+      h1: 'Studio Cetak Lembar Kerja Guru & Orang Tua Gratis',
+      shortDesc:
+        'Buat soal matematika, garis menebalkan nama anak, cari kata, dan teka-teki cetak A4 PDF tanpa watermark.',
+    },
   },
   it: {
     'heart-symbols': {
@@ -2591,6 +2684,12 @@ const LOCALIZED_META: Partial<
       seoDescription: 'Colora 24 disegni pronti o trasforma le tue foto in pagine da colorare nel browser. Dipingi a mano con pennello o secchiello e scarica PDF A4 o PNG.',
       h1: 'Libro da Colorare Digitale – Studio Creativo Gratis',
       shortDesc: 'Colora 24 modelli originali o converti foto in disegni in bianco e nero da stampare o scaricare.',
+    },
+    'teacher-worksheet-maker': {
+      seoTitle: 'Generatore Schede Didattiche PDF Gratis (Matematica e Pregrafismo) – CopyTara',
+      seoDescription: 'Crea schede stampabili A4/Letter con soluzioni: esercizi di matematica, orologi, pregrafismo con nomi personalizzati, crucipuzzle e labirinti.',
+      h1: 'Studio Schede Didattiche Stampabili per Insegnanti e Genitori',
+      shortDesc: 'Genera schede di matematica, pregrafismo tratteggiato, crucipuzzle e sudoku per bambini in PDF.',
     },
   },
   ru: {
@@ -2744,6 +2843,12 @@ const LOCALIZED_META: Partial<
       h1: 'Цифровая книга-раскраска – Бесплатная студия онлайн',
       shortDesc: '24 готовые векторные раскраски и локальный конвертер фото в ч/б контуры для рисования и печати.',
     },
+    'teacher-worksheet-maker': {
+      seoTitle: 'Генератор рабочих листов и прописей для печати PDF бесплатно – CopyTara',
+      seoDescription: 'Создавайте карточки по математике с ответами, прописи имён, поиск слов, судоку и лабиринты в формате A4 PDF без водяных знаков.',
+      h1: 'Студия печатных рабочих листов для учителей и родителей',
+      shortDesc: 'Примеры по математике, прописи по точкам, часики, поиск слов и лабиринты с ответами в PDF.',
+    },
   },
   ar: {
     'heart-symbols': {
@@ -2895,6 +3000,12 @@ const LOCALIZED_META: Partial<
       seoDescription: 'لوّن 24 قالباً جاهزاً أو حوّل صورك إلى رسومات للتلوين في المتصفح. ارسم بالفرشاة يدوياً أو املأ الألوان وصدّر ملف PNG أو PDF للطباعة.',
       h1: 'كتاب التلوين الرقمي – استوديو التلوين المجاني',
       shortDesc: 'لوّن 24 قالباً أصلياً أو حوّل أي صورة إلى رسمة بالأبيض والأسود للتلوين والطباعة بدون تسجيل.',
+    },
+    'teacher-worksheet-maker': {
+      seoTitle: 'صانع أوراق العمل التعليمية والتمارين PDF مجاناً للمعلمين – CopyTara',
+      seoDescription: 'أنشئ أوراق عمل للطباعة A4/Letter مع مفتاح الإجابات: تمارين رياضيات، قراءة الساعة، تتبع الأسماء، ألغاز البحث عن الكلمات ومتاهات.',
+      h1: 'استوديو طباعة أوراق العمل للمعلمين وأولياء الأمور',
+      shortDesc: 'أنشئ تمارين رياضيات، أوراق تتبع الخطوط، وسودوكو ومتاهات قابلة للطباعة بصيغة PDF مجاناً.',
     },
   },
   ja: {
@@ -3048,6 +3159,12 @@ const LOCALIZED_META: Partial<
       h1: 'デジタル塗り絵ブック – 無料オンラインスタジオ',
       shortDesc: '24種類のテンプレートとローカル写真変換で、マウス・タッチ手描き塗り絵やPDF印刷が楽しめます。',
     },
+    'teacher-worksheet-maker': {
+      seoTitle: '無料プリント教材・計算ドリル作成スタジオ (解答付きPDF) – CopyTara',
+      seoDescription: 'A4/レターサイズの算数計算、時計の読み方、なぞり書き練習、ワードサーチ、子供向け数独、迷路プリントを解答付きPDFで即時作成。',
+      h1: '先生・家庭学習向け プリント教材作成スタジオ',
+      shortDesc: '算数ドリル、名前なぞり書き、ワードサーチ、数独、迷路を解答付きA4 PDFで無料出力。',
+    },
   },
   zh: {
     'heart-symbols': {
@@ -3199,6 +3316,12 @@ const LOCALIZED_META: Partial<
       seoDescription: '在线涂色24款原创模板或将个人照片纯本地转为黑白填色线稿，支持鼠标触屏画笔手绘、点击填充及A4 PDF/PNG导出。',
       h1: '数字填色书 – 免费在线涂色工作室',
       shortDesc: '畅玩24款线稿模板或将照片转为可涂色线稿，支持手绘画笔、油漆桶填充与高清PDF打印。',
+    },
+    'teacher-worksheet-maker': {
+      seoTitle: '免费可打印作业纸生成器 – 数学、描红练字与益智谜题 PDF – CopyTara',
+      seoDescription: '一键生成 A4/信纸尺寸数学计算、认识时钟、自定义姓名描红、单词搜索、儿童数独和迷宫作业纸，附带老师参考答案 PDF。',
+      h1: '教师与家长可打印作业纸制作工作室',
+      shortDesc: '免费制作无水印数学练习、英文描红、单词搜索与数独迷宫作业纸并导出多页 PDF。',
     },
   },
   fr: {
@@ -3352,6 +3475,12 @@ const LOCALIZED_META: Partial<
       h1: 'Livre de coloriage numérique – Studio en ligne gratuit',
       shortDesc: 'Coloriez 24 dessins originaux ou convertissez vos photos en contours noirs à imprimer ou peindre à la main.',
     },
+    'teacher-worksheet-maker': {
+      seoTitle: 'Générateur de fiches scolaires à imprimer PDF (Maths & Écriture) – CopyTara',
+      seoDescription: 'Créez des fiches A4/Lettre avec corrigés : exercices de maths, lecture de l’heure, écriture de prénoms en pointillés, mots mêlés, sudoku et labyrinthes.',
+      h1: 'Studio de fiches pédagogiques à imprimer pour enseignants',
+      shortDesc: 'Générez des exercices de mathématiques, fiches d’écriture cursive et jeux éducatifs en PDF sans filigrane.',
+    },
   },
   de: {
     'heart-symbols': {
@@ -3503,6 +3632,12 @@ const LOCALIZED_META: Partial<
       seoDescription: 'Male 24 kostenlose Vorlagen aus oder verwandle eigene Fotos lokal im Browser in Ausmalbilder. Mit Pinsel & Füllwerkzeug malen und als PNG/A4-PDF speichern.',
       h1: 'Digitales Malbuch – Kostenloses Online-Malstudio',
       shortDesc: '24 druckfertige Ausmalvorlagen und lokale Foto-zu-Malvorlage-Konvertierung mit Pinsel, Druck & PDF-Export.',
+    },
+    'teacher-worksheet-maker': {
+      seoTitle: 'Kostenloser Arbeitsblatt-Generator PDF (Mathe, Schreibschrift & Rätsel) – CopyTara',
+      seoDescription: 'Erstellen Sie druckfertige A4/Letter-Arbeitsblätter mit Lösungsschlüssel: Matheaufgaben, Uhrzeiten, Namen-Nachspuren, Suchsel, Kinder-Sudoku und Labyrinthe.',
+      h1: 'Arbeitsblatt-Studio für Lehrkräfte, Nachhilfe & Eltern',
+      shortDesc: 'Mathe-Arbeitsblätter, individuelle Nachspur-Vorlagen, Suchsel und Labyrinthe als mehrseitiges PDF drucken.',
     },
   },
 };

@@ -29,6 +29,8 @@ import { KeyboardTesterTool } from './KeyboardTesterTool';
 import { WordPuzzleGamesTool } from './WordPuzzleGamesTool';
 import { ColoringStudio } from './coloring/ColoringStudio';
 import { ColoringTemplatesSeoBlock } from './coloring/ColoringTemplatesSeoBlock';
+import { WorksheetStudio } from './worksheet/WorksheetStudio';
+import { WorksheetSeoBlock } from './worksheet/WorksheetSeoBlock';
 
 interface ToolPageRendererProps {
   slug: ToolSlug;
@@ -98,6 +100,13 @@ export function ToolPageRenderer({
           <>
             <ColoringStudio lang={lang} />
             <ColoringTemplatesSeoBlock />
+          </>
+        );
+      case 'teacher-worksheet-maker':
+        return (
+          <>
+            <WorksheetStudio lang={lang} />
+            <WorksheetSeoBlock />
           </>
         );
     }

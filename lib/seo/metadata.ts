@@ -948,6 +948,15 @@ const TOOL_KEYWORDS_BY_LANG: Partial<Record<Language, Partial<Record<ToolSlug, s
       'cute kawaii and space coloring pages online',
       '120 color palette digital coloring book',
     ],
+    'teacher-worksheet-maker': [
+      'free math worksheet generator with answer key pdf',
+      'custom name tracing worksheet generator printable',
+      'cursive handwriting practice sheet generator a4',
+      'printable word search and maze maker for teachers',
+      'hindi varnamala matra practice worksheet pdf',
+      'kids 4x4 sudoku and analog clock worksheet generator',
+      'multi page printable homework packet pdf no watermark',
+    ],
   },
   hi: {
     'heart-symbols': ['हार्ट सिंबल कॉपी पेस्ट', 'दिल का इमोजी', 'सफेद काला टूटा दिल सिंबल', 'heart symbols copy paste'],
@@ -979,6 +988,12 @@ const TOOL_KEYWORDS_BY_LANG: Partial<Record<Language, Partial<Record<ToolSlug, s
       'मुफ्त ऑनलाइन कलरिंग बुक हिंदी',
       'हाथ से ड्रॉ और कलर करने वाला टूल',
       'बच्चों के लिए प्रिंट कलरिंग पीडीएफ',
+    ],
+    'teacher-worksheet-maker': [
+      'फ्री वर्कशीट मेकर हिंदी इंग्लिश मैथ्स',
+      'बच्चों के नाम ट्रेसिंग वर्कशीट पीडीएफ',
+      'हिंदी स्वर व्यंजन मात्रा अभ्यास वर्कशीट',
+      'गणित वर्कशीट उत्तर कुंजी सहित पीडीएफ',
     ],
   },
   es: {
@@ -1012,6 +1027,12 @@ const TOOL_KEYWORDS_BY_LANG: Partial<Record<Language, Partial<Record<ToolSlug, s
       'colorear con pincel y relleno gratis',
       'descargar paginas para colorear a4 pdf',
     ],
+    'teacher-worksheet-maker': [
+      'generador de fichas matematicas con respuestas pdf',
+      'generador caligrafia nombre personalizado imprimir',
+      'crear sopa de letras y laberintos escolares gratis',
+      'fichas educativas a4 y carta para maestros sin marca',
+    ],
   },
   pt: {
     'heart-symbols': ['simbolos de coracao copiar e colar', 'coracoes aesthetic', 'coracao preto branco partido', 'heart symbols'],
@@ -1044,6 +1065,12 @@ const TOOL_KEYWORDS_BY_LANG: Partial<Record<Language, Partial<Record<ToolSlug, s
       'pintar desenho online com pincel',
       'baixar pagina para colorir a4 pdf',
     ],
+    'teacher-worksheet-maker': [
+      'gerador de atividades matematica com gabarito pdf',
+      'gerador de caligrafia nome pontilhado imprimir',
+      'criar caca palavras e labirinto escolar gratis',
+      'folhas de exercicios professores a4 sem marca',
+    ],
   },
   id: {
     'heart-symbols': ['simbol hati salin dan tempel', 'simbol cinta estetik', 'hati hitam putih patah', 'heart symbols'],
@@ -1075,6 +1102,12 @@ const TOOL_KEYWORDS_BY_LANG: Partial<Record<Language, Partial<Record<ToolSlug, s
       'ubah foto menjadi gambar mewarnai',
       'menggambar dan mewarnai pakai kuas online',
       'cetak halaman mewarnai a4 pdf',
+    ],
+    'teacher-worksheet-maker': [
+      'generator lembar kerja matematika kunci jawaban pdf',
+      'buat lembar menebalkan nama anak huruf putus gratis',
+      'pembuat teka teki cari kata dan labirin sekolah',
+      'cetak soal latihan siswa a4 pdf tanpa watermark',
     ],
   },
 };

@@ -25,6 +25,7 @@ import {
   MonitorCheck,
   Palette,
   Puzzle,
+  GraduationCap,
 } from 'lucide-react';
 
 export function ToolIcon({
@@ -85,6 +86,8 @@ export function ToolIcon({
       return <Palette className={className} aria-hidden="true" />;
     case 'Puzzle':
       return <Puzzle className={className} aria-hidden="true" />;
+    case 'GraduationCap':
+      return <GraduationCap className={className} aria-hidden="true" />;
     default:
       return <Sparkles className={className} aria-hidden="true" />;
   }

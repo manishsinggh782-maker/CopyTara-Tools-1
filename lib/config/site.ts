@@ -37,7 +37,8 @@ export type ToolSlug =
   | 'dead-pixel-screen-test'
   | 'keyboard-tester'
   | 'word-puzzle-games'
-  | 'digital-coloring-book';
+  | 'digital-coloring-book'
+  | 'teacher-worksheet-maker';
 
 export type StaticPageSlug =
   | 'about'
@@ -125,7 +126,14 @@ export const TOOLS_REGISTRY: ToolMeta[] = [
     category: 'generators',
     iconName: 'Palette',
     featured: true,
-    samplePreview: '24 SVG · Photo → Art',
+    samplePreview: '42 SVG · Photo → Art',
+  },
+  {
+    slug: 'teacher-worksheet-maker',
+    category: 'generators',
+    iconName: 'GraduationCap',
+    featured: true,
+    samplePreview: 'Math · Tracing · PDF',
   },
   {
     slug: 'kaomoji',

@@ -109,6 +109,11 @@ const TOOL_TITLES: Record<ToolSlug, { title: string; subtitle: string; keywords:
     subtitle: 'Color 42 printable SVG templates (animals, mandalas, space, kawaii) or convert uploaded photos with 120+ colors & smart inside-lines brush',
     keywords: ['digital coloring book', 'online coloring page', 'mandala coloring', 'kawaii coloring pages', 'photo to coloring page', 'free coloring studio', 'stay inside lines coloring', 'printable coloring pdf'],
   },
+  'teacher-worksheet-maker': {
+    title: 'Teacher Print & Worksheet Studio (Math, Tracing, Hindi & Puzzles)',
+    subtitle: 'Create A4 & US Letter printable math worksheets, custom name tracing sheets, Hindi practice, word search, sudoku & mazes with instant answer keys',
+    keywords: ['teacher worksheet maker', 'math worksheet generator', 'custom name tracing', 'cursive handwriting worksheet', 'hindi matra worksheet', 'printable word search maker', 'kids sudoku', 'printable maze generator', 'a4 us letter pdf worksheet'],
+  },
 };
 
 const SYNONYMS: Record<string, string[]> = {
@@ -177,6 +182,10 @@ const SYNONYMS: Record<string, string[]> = {
   nkro: ['keyboard tester', 'ghosting'],
   ghosting: ['keyboard tester', 'nkro'],
   chatter: ['keyboard tester', 'double click'],
+  worksheet: ['teacher worksheet maker', 'math worksheet', 'tracing sheet', 'hindi worksheet'],
+  tracing: ['teacher worksheet maker', 'custom name tracing', 'cursive', 'hindi swar'],
+  sudoku: ['teacher worksheet maker', 'puzzle maker', 'kids sudoku'],
+  maze: ['teacher worksheet maker', 'printable maze', 'puzzle'],
 };
 
 let cachedIndex: SearchResultItem[] | null = null;
