@@ -6,6 +6,7 @@ import { Language, getLocalizedHref } from '@/lib/i18n/languages';
 import { UI_TRANSLATIONS } from '@/lib/i18n/translations';
 import { getToolContent } from '@/lib/i18n/toolContent';
 import { AdSlot } from '@/components/common/AdSlot';
+import { ADS_CONFIG } from '@/lib/config/ads';
 import { JsonLd } from '@/components/common/JsonLd';
 import { ToolIcon } from '@/components/common/ToolIcon';
 import { GREETING_OCCASION_PAGES, getLocalizedOccasionSeo } from '@/data/greetingOccasionPages';
@@ -141,8 +142,13 @@ export function ToolPageShell({
         </p>
       </header>
 
-      {/* Top Ad Slot on every tool page (cleanly separated from tool buttons) */}
-      <AdSlot placement={`tool-${slug}-top`} variant="leaderboard" className="mb-6 mt-0" />
+      {/* Top Manual Display Ad Placement below tool heading (cleanly separated from interactive controls) */}
+      <AdSlot
+        placement={`tool-${slug}-top`}
+        slotId={ADS_CONFIG.toolsAdSlot}
+        variant="leaderboard"
+        className="mb-6 mt-0"
+      />
 
       {/* 3. Main Interactive Tool */}
       <section aria-label={content.h1}>{children}</section>
@@ -150,8 +156,13 @@ export function ToolPageShell({
       {/* 4. Favorites & Recently Used Strip */}
       <SavedStrip lang={lang} useLangPrefix={useLangPrefix} />
 
-      {/* 5. Policy-Compliant Ad Slot below main interactive tool */}
-      <AdSlot placement={`tool-${slug}-bottom`} variant="in-content" />
+      {/* 5. Bottom Manual Display Ad Placement below main interactive tool workspace */}
+      <AdSlot
+        placement={`tool-${slug}-bottom`}
+        slotId={ADS_CONFIG.toolsAdSlot}
+        variant="in-content"
+        className="my-8"
+      />
 
       {/* 6. Rich Tool Documentation & SEO Content */}
       <div className="mt-12 space-y-12 border-t border-zinc-200 pt-12 dark:border-zinc-800">

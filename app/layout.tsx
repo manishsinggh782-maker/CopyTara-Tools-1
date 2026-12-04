@@ -131,7 +131,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body suppressHydrationWarning className="min-h-screen antialiased">
         <CopyTaraProvider>{children}</CopyTaraProvider>
-        {ADS_CONFIG.enabled && ADS_CONFIG.autoAds && ADS_CONFIG.publisherId && (
+        {ADS_CONFIG.enabled && ADS_CONFIG.publisherId && (
           <Script
             id="google-adsense-auto-ads"
             async

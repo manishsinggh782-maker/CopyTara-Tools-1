@@ -11,6 +11,8 @@ import { SITE_CONFIG } from '@/lib/config/site';
 import { Language, getLocalizedHref } from '@/lib/i18n/languages';
 import { UI_TRANSLATIONS } from '@/lib/i18n/translations';
 import { SiteShell } from '@/components/layout/SiteShell';
+import { AdSlot } from '@/components/common/AdSlot';
+import { ADS_CONFIG } from '@/lib/config/ads';
 import { JsonLd } from '@/components/common/JsonLd';
 import { GreetingCardTool } from '@/components/tools/GreetingCardTool';
 
@@ -138,7 +140,7 @@ export function OccasionSeoView({
         </nav>
 
         {/* Hero Heading */}
-        <header className="mb-8 max-w-3xl">
+        <header className="mb-6 max-w-3xl">
           <h1 className="font-display text-3xl font-bold tracking-tight text-zinc-950 sm:text-4xl dark:text-white">
             {localized.h1}
           </h1>
@@ -147,10 +149,26 @@ export function OccasionSeoView({
           </p>
         </header>
 
+        {/* Top Manual Display Ad Placement below heading */}
+        <AdSlot
+          placement={`card-${page.slug}-top`}
+          slotId={ADS_CONFIG.toolsAdSlot}
+          variant="leaderboard"
+          className="mb-6 mt-0"
+        />
+
         {/* Pre-configured Interactive Greeting Studio */}
         <section aria-label={localized.h1}>
           <GreetingCardTool lang={lang} initialOccasion={page.occasionId} />
         </section>
+
+        {/* Bottom Manual Display Ad Placement below greeting card studio */}
+        <AdSlot
+          placement={`card-${page.slug}-bottom`}
+          slotId={ADS_CONFIG.toolsAdSlot}
+          variant="in-content"
+          className="my-8"
+        />
 
         {/* New Year 2027 Special Gallery (55 Editable Designs) */}
         {page.slug === 'new-year-2027' && <NewYearGallerySection />}
