@@ -67,6 +67,7 @@ export function Header({ lang, useLangPrefix = false }: HeaderProps) {
 
   useEffect(() => {
     document.documentElement.lang = lang;
+    document.documentElement.dir = LANGUAGE_META[lang].dir;
   }, [lang]);
 
   const href = (slug: string = '') => getLocalizedHref(lang, slug, useLangPrefix);

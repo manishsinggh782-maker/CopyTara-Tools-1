@@ -56,7 +56,7 @@ export function ColoringStudio({ lang = 'en' }: { lang?: Language }) {
   const [workspaceMode, setWorkspaceMode] = useState<'browse' | 'editor'>('browse');
 
   // Active artwork state
-  const [artworkId, setArtworkId] = useState<string>(() => `art-${Date.now()}`);
+  const [artworkId, setArtworkId] = useState<string>('art-initial');
   const [artworkTitle, setArtworkTitle] = useState<string>('Cute Baby Duck');
   const [editorMode, setEditorMode] = useState<'template' | 'custom'>('template');
   const [activeTemplate, setActiveTemplate] = useState<ColoringTemplate | null>(

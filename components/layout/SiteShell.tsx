@@ -12,15 +12,14 @@ interface SiteShellProps {
 
 export function SiteShell({ lang, useLangPrefix = false, children }: SiteShellProps) {
   const dir = LANGUAGE_META[lang].dir;
-  const langSyncScript = `try{document.documentElement.lang=${JSON.stringify(lang)};document.documentElement.dir=${JSON.stringify(dir)};}catch(e){}`;
 
   return (
     <div
       lang={lang}
       dir={dir}
+      suppressHydrationWarning
       className="flex min-h-screen flex-col bg-[#FAFAFB] text-zinc-950 dark:bg-[#09090B] dark:text-zinc-50"
     >
-      <script dangerouslySetInnerHTML={{ __html: langSyncScript }} />
       <a
         href="#main-content"
         className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-indigo-600 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
@@ -29,7 +28,7 @@ export function SiteShell({ lang, useLangPrefix = false, children }: SiteShellPr
       </a>
       <Header lang={lang} useLangPrefix={useLangPrefix} />
       <SearchModal lang={lang} useLangPrefix={useLangPrefix} />
-      <main id="main-content" className="flex-1">
+      <main id="main-content" suppressHydrationWarning className="flex-1">
         {children}
       </main>
       <Footer lang={lang} useLangPrefix={useLangPrefix} />

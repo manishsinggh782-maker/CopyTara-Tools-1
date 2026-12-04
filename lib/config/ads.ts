@@ -1,16 +1,18 @@
 /**
  * Google AdSense Auto Ads Configuration
  *
- * Add NEXT_PUBLIC_ADSENSE_CLIENT_ID (e.g. "ca-pub-XXXXXXXXXXXXXXXX")
- * to your Vercel Environment Variables once your domain is approved.
- * CopyTara automatically injects the Auto Ads script and verification meta tag.
+ * Uses NEXT_PUBLIC_ADSENSE_CLIENT_ID when provided via environment variables,
+ * and defaults to the site's active AdSense Publisher ID.
  */
-const publisherId = process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID?.trim() ?? '';
+const DEFAULT_ADSENSE_PUBLISHER_ID = 'ca-pub-4129411618696895';
+
+const publisherId =
+  process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID?.trim() || DEFAULT_ADSENSE_PUBLISHER_ID;
 
 export const ADS_CONFIG = {
   enabled: Boolean(publisherId),
   autoAds: true,
   publisherId,
-  // Keep false in production & during AdSense review so Google never sees empty ad boxes
+  // Keep false so empty placeholder containers never render without live slot IDs
   showPlaceholders: false,
 } as const;

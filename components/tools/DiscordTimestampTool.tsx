@@ -106,25 +106,28 @@ function renderDiscordPreview(date: Date, code: TimestampFormatRow['code'], nowM
 export function DiscordTimestampTool() {
   const { copyText } = useCopyTara();
 
-  const [dateStr, setDateStr] = useState(() => {
-    const d = new Date();
-    d.setHours(d.getHours() + 1);
-    return getLocalInputsFromDate(d).dateStr;
-  });
-  const [timeStr, setTimeStr] = useState(() => {
-    const d = new Date();
-    d.setHours(d.getHours() + 1);
-    return getLocalInputsFromDate(d).timeStr;
-  });
+  const [dateStr, setDateStr] = useState('2027-01-01');
+  const [timeStr, setTimeStr] = useState('12:00');
   const [selectedTz, setSelectedTz] = useState('local');
-  const [nowMs, setNowMs] = useState(() => Date.now());
+  const [nowMs, setNowMs] = useState(1798761600000);
   const [msgText, setMsgText] = useState(
     '🎮 **Community Stream Starts** <t:TIMESTAMP:R> (<t:TIMESTAMP:F>)\n> Drop your questions below! ||Secret VIP code: STREAM27||'
   );
 
   useEffect(() => {
+    const initTimer = window.setTimeout(() => {
+      const d = new Date();
+      d.setHours(d.getHours() + 1);
+      const local = getLocalInputsFromDate(d);
+      setDateStr(local.dateStr);
+      setTimeStr(local.timeStr);
+      setNowMs(Date.now());
+    }, 0);
     const id = window.setInterval(() => setNowMs(Date.now()), 10000);
-    return () => window.clearInterval(id);
+    return () => {
+      window.clearTimeout(initTimer);
+      window.clearInterval(id);
+    };
   }, []);
 
   const targetDate = useMemo(() => {
@@ -402,7 +405,7 @@ export function DiscordTimestampTool() {
             <div className="min-w-0 flex-1 space-y-1 text-sm leading-relaxed">
               <div className="flex items-baseline gap-2">
                 <span className="font-semibold text-white">ServerMod</span>
-                <span className="text-[11px] text-zinc-400">Today at {renderDiscordPreview(new Date(), 't', nowMs)}</span>
+                <span className="text-[11px] text-zinc-400">Today at {renderDiscordPreview(new Date(nowMs), 't', nowMs)}</span>
               </div>
               <div className="whitespace-pre-wrap break-words text-[13px]">
                 {resolvedMessage.split('\n').map((line, i) => {

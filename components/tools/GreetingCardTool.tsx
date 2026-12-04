@@ -157,51 +157,6 @@ export function GreetingCardTool({
       : DEFAULT_GREETING_CARD;
     const fallbackOcc = GREETING_OCCASIONS.find((o) => o.id === fallbackCard.occasion);
 
-    if (typeof window === 'undefined') {
-      return {
-        card: fallbackCard,
-        isReceiver: false,
-        cat: fallbackOcc ? fallbackOcc.defaultMessageCategory : ('new-year' as GreetingMessageCategory),
-      };
-    }
-
-    const params = new URLSearchParams(window.location.search);
-    const token = params.get('c');
-    if (token) {
-      const decoded = decodeGreetingCard(token);
-      if (decoded) {
-        const occ = GREETING_OCCASIONS.find((o) => o.id === decoded.occasion);
-        return {
-          card: decoded,
-          isReceiver: true,
-          cat: occ ? occ.defaultMessageCategory : ('new-year' as GreetingMessageCategory),
-        };
-      }
-    }
-
-    const occParam = params.get('occasion') as GreetingOccasionId | null;
-    if (occParam && GREETING_OCCASIONS.some((o) => o.id === occParam)) {
-      const cardFromParam = createCardFromOccasion(occParam);
-      const occ = GREETING_OCCASIONS.find((o) => o.id === occParam);
-      return {
-        card: cardFromParam,
-        isReceiver: false,
-        cat: occ ? occ.defaultMessageCategory : ('new-year' as GreetingMessageCategory),
-      };
-    }
-
-    if (!initialOccasion) {
-      const autosaved = loadAutosaveCard();
-      if (autosaved && autosaved.occasion) {
-        const occ = GREETING_OCCASIONS.find((o) => o.id === autosaved.occasion);
-        return {
-          card: { ...DEFAULT_GREETING_CARD, ...autosaved },
-          isReceiver: false,
-          cat: occ ? occ.defaultMessageCategory : ('new-year' as GreetingMessageCategory),
-        };
-      }
-    }
-
     return {
       card: fallbackCard,
       isReceiver: false,
@@ -241,13 +196,56 @@ export function GreetingCardTool({
   const [draftTitle, setDraftTitle] = useState('');
   const [drafts, setDrafts] = useState<SavedGreetingDraft[]>([]);
   const [draftNotice, setDraftNotice] = useState('');
+  const [shareOrigin, setShareOrigin] = useState('https://www.copytara.pdftara.com');
+  const [hasLoadedClientState, setHasLoadedClientState] = useState(false);
+
+  // Hydrate URL card state / autosave / origin safely post-mount
+  useEffect(() => {
+    const id = window.setTimeout(() => {
+      setShareOrigin(window.location.origin);
+      const params = new URLSearchParams(window.location.search);
+      const token = params.get('c');
+      if (token) {
+        const decoded = decodeGreetingCard(token);
+        if (decoded) {
+          const occ = GREETING_OCCASIONS.find((o) => o.id === decoded.occasion);
+          setCard(decoded);
+          setIsReceiverMode(true);
+          if (occ) setMessageCategory(occ.defaultMessageCategory);
+          setHasLoadedClientState(true);
+          return;
+        }
+      }
+
+      const occParam = params.get('occasion') as GreetingOccasionId | null;
+      if (occParam && GREETING_OCCASIONS.some((o) => o.id === occParam)) {
+        const cardFromParam = createCardFromOccasion(occParam);
+        const occ = GREETING_OCCASIONS.find((o) => o.id === occParam);
+        setCard(cardFromParam);
+        if (occ) setMessageCategory(occ.defaultMessageCategory);
+        setHasLoadedClientState(true);
+        return;
+      }
+
+      if (!initialOccasion) {
+        const autosaved = loadAutosaveCard();
+        if (autosaved && autosaved.occasion) {
+          const occ = GREETING_OCCASIONS.find((o) => o.id === autosaved.occasion);
+          setCard({ ...DEFAULT_GREETING_CARD, ...autosaved });
+          if (occ) setMessageCategory(occ.defaultMessageCategory);
+        }
+      }
+      setHasLoadedClientState(true);
+    }, 0);
+    return () => window.clearTimeout(id);
+  }, [initialOccasion]);
 
   // Autosave to localStorage quietly
   useEffect(() => {
-    if (!isReceiverMode) {
+    if (hasLoadedClientState && !isReceiverMode) {
       saveAutosaveCard(card);
     }
-  }, [card, isReceiverMode]);
+  }, [card, isReceiverMode, hasLoadedClientState]);
 
   useEffect(() => {
     void listSavedDrafts().then(setDrafts);
@@ -381,11 +379,9 @@ export function GreetingCardTool({
   }, [themeStyleFilter]);
 
   const shareUrl = useMemo(() => {
-    const origin =
-      typeof window !== 'undefined' ? window.location.origin : 'https://www.copytara.pdftara.com';
     const pathname = '/greeting-card-maker';
-    return buildGreetingShareUrl(origin, pathname, card);
-  }, [card]);
+    return buildGreetingShareUrl(shareOrigin, pathname, card);
+  }, [card, shareOrigin]);
 
   const triggerCelebration = () => {
     setBurstKey((prev) => prev + 1);

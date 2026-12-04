@@ -1,12 +1,13 @@
 'use client';
 
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import { ADS_CONFIG } from '@/lib/config/ads';
 
 export type AdSlotVariant = 'leaderboard' | 'in-content' | 'footer';
 
 interface AdSlotProps {
   placement: string;
+  slotId?: string;
   variant?: AdSlotVariant;
   className?: string;
 }
@@ -26,16 +27,39 @@ const VARIANT_META: Record<AdSlotVariant, { label: string; minHeight: string }> 
   },
 };
 
+declare global {
+  interface Window {
+    adsbygoogle?: Array<Record<string, unknown>>;
+  }
+}
+
 /**
  * Policy-compliant Google AdSense container.
- * Placed strictly outside interactive grids and away from primary copy buttons.
+ * When Google Auto Ads is active without explicit manual slot IDs, returns null so
+ * Google Auto Ads places and optimizes ads cleanly without empty containers.
  */
 export function AdSlot({
   placement,
+  slotId,
   variant = 'in-content',
   className = '',
 }: AdSlotProps) {
-  if (!ADS_CONFIG.enabled && !ADS_CONFIG.showPlaceholders) {
+  const pushedRef = useRef(false);
+  const resolvedSlot = slotId?.trim() || '';
+
+  useEffect(() => {
+    if (!ADS_CONFIG.enabled || !ADS_CONFIG.publisherId || !resolvedSlot || pushedRef.current) {
+      return;
+    }
+    try {
+      (window.adsbygoogle = window.adsbygoogle || []).push({});
+      pushedRef.current = true;
+    } catch {
+      // Ad blocker or already initialized
+    }
+  }, [resolvedSlot]);
+
+  if (!ADS_CONFIG.showPlaceholders && (!ADS_CONFIG.enabled || !resolvedSlot)) {
     return null;
   }
 
@@ -45,29 +69,27 @@ export function AdSlot({
     <aside
       aria-label="Advertisement"
       data-ad-placement={placement}
-      className={`my-7 flex w-full flex-col items-center justify-center rounded-2xl border border-dashed border-zinc-300 bg-zinc-50/90 px-4 py-5 text-center dark:border-zinc-700/80 dark:bg-zinc-900/50 ${meta.minHeight} ${className}`}
+      className={`my-7 flex w-full flex-col items-center justify-center rounded-2xl bg-zinc-50/70 px-4 py-4 text-center dark:bg-zinc-900/40 ${meta.minHeight} ${className}`}
     >
-      <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-widest text-zinc-500 dark:text-zinc-400">
-        <span className="rounded border border-zinc-300 bg-white px-1.5 py-0.5 font-mono text-[10px] text-zinc-600 dark:border-zinc-700 dark:bg-zinc-950 dark:text-zinc-300">
-          AD
-        </span>
-        <span>Advertisement · Google AdSense Slot</span>
-      </div>
+      <span className="mb-2 text-[10px] font-semibold uppercase tracking-widest text-zinc-400 dark:text-zinc-500">
+        Advertisement
+      </span>
 
-      {ADS_CONFIG.enabled && ADS_CONFIG.publisherId ? (
-        <div className="mt-2 w-full">
+      {ADS_CONFIG.enabled && ADS_CONFIG.publisherId && resolvedSlot ? (
+        <div className="w-full">
           <ins
             className="adsbygoogle block"
             style={{ display: 'block' }}
             data-ad-client={ADS_CONFIG.publisherId}
+            data-ad-slot={resolvedSlot}
             data-ad-format="auto"
             data-full-width-responsive="true"
           />
         </div>
       ) : (
-        <div className="mt-2 space-y-1">
+        <div className="mt-1 space-y-1">
           <p className="text-xs font-medium text-zinc-700 dark:text-zinc-300">
-            Google AdSense Ad Space — Ads will appear here
+            Google AdSense Ad Space
           </p>
           <p className="font-mono text-[11px] text-zinc-500 dark:text-zinc-400">
             {meta.label} · {placement}

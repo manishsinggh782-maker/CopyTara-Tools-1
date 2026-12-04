@@ -17,6 +17,10 @@ export default function robots(): MetadataRoute.Robots {
           '/*/recently-used',
         ],
       },
+      {
+        userAgent: 'Mediapartners-Google',
+        allow: '/',
+      },
     ],
     sitemap: `${SITE_CONFIG.url}/sitemap.xml`,
   };

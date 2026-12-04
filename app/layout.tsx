@@ -125,13 +125,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
-        {ADS_CONFIG.enabled && ADS_CONFIG.publisherId && (
+        {ADS_CONFIG.enabled && ADS_CONFIG.autoAds && ADS_CONFIG.publisherId && (
           <meta name="google-adsense-account" content={ADS_CONFIG.publisherId} />
         )}
       </head>
       <body suppressHydrationWarning className="min-h-screen antialiased">
         <CopyTaraProvider>{children}</CopyTaraProvider>
-        {ADS_CONFIG.enabled && ADS_CONFIG.publisherId && (
+        {ADS_CONFIG.enabled && ADS_CONFIG.autoAds && ADS_CONFIG.publisherId && (
           <Script
             id="google-adsense-auto-ads"
             async

@@ -102,29 +102,30 @@ export function WordPuzzleGamesTool({ lang: _lang }: { lang: Language }) {
   const [showInstructions, setShowInstructions] = useState(false);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
-  const [stats, setStats] = useState<GameStats>(() => {
-    try {
-      if (typeof window !== 'undefined') {
-        const saved = window.localStorage.getItem(STATS_KEY);
-        if (saved) return JSON.parse(saved);
-      }
-    } catch {
-      // ignore
-    }
-    return { played: 0, won: 0, currentStreak: 0, bestStreak: 0, totalGuesses: 0, xp: 0 };
+  const [stats, setStats] = useState<GameStats>({
+    played: 0,
+    won: 0,
+    currentStreak: 0,
+    bestStreak: 0,
+    totalGuesses: 0,
+    xp: 0,
   });
 
-  const [achievements, setAchievements] = useState<Achievement[]>(() => {
-    try {
-      if (typeof window !== 'undefined') {
-        const saved = window.localStorage.getItem(ACHIEVEMENTS_KEY);
-        if (saved) return JSON.parse(saved);
+  const [achievements, setAchievements] = useState<Achievement[]>(INITIAL_ACHIEVEMENTS);
+
+  useEffect(() => {
+    const id = window.setTimeout(() => {
+      try {
+        const savedStats = window.localStorage.getItem(STATS_KEY);
+        if (savedStats) setStats(JSON.parse(savedStats));
+        const savedAchievements = window.localStorage.getItem(ACHIEVEMENTS_KEY);
+        if (savedAchievements) setAchievements(JSON.parse(savedAchievements));
+      } catch {
+        // ignore storage errors
       }
-    } catch {
-      // ignore
-    }
-    return INITIAL_ACHIEVEMENTS;
-  });
+    }, 0);
+    return () => window.clearTimeout(id);
+  }, []);
 
   const audioCtxRef = useRef<AudioContext | null>(null);
 
@@ -559,10 +560,17 @@ function WordleGame({
   hintsLeft: number;
   setHintsLeft: React.Dispatch<React.SetStateAction<number>>;
 }) {
-  const [targetWord, setTargetWord] = useState(() => WORDS_5[Math.floor(Math.random() * WORDS_5.length)]);
+  const [targetWord, setTargetWord] = useState(() => WORDS_5[0]);
   const [guesses, setGuesses] = useState<string[]>([]);
   const [currentGuess, setCurrentGuess] = useState('');
   const [gameState, setGameState] = useState<'playing' | 'won' | 'lost'>('playing');
+
+  useEffect(() => {
+    const id = window.setTimeout(() => {
+      setTargetWord(WORDS_5[Math.floor(Math.random() * WORDS_5.length)]);
+    }, 0);
+    return () => window.clearTimeout(id);
+  }, []);
 
   const restartGame = () => {
     setTargetWord(WORDS_5[Math.floor(Math.random() * WORDS_5.length)]);
@@ -752,13 +760,23 @@ function DordleGame({
   showToast: (msg: string) => void;
 }) {
   const [targetWords, setTargetWords] = useState(() => [
-    WORDS_5[Math.floor(Math.random() * WORDS_5.length)],
-    WORDS_5[Math.floor(Math.random() * WORDS_5.length)],
+    WORDS_5[0],
+    WORDS_5[1],
   ]);
   const [guesses, setGuesses] = useState<string[]>([]);
   const [currentGuess, setCurrentGuess] = useState('');
   const [boardSolved, setBoardSolved] = useState<boolean[]>([false, false]);
   const [gameState, setGameState] = useState<'playing' | 'won' | 'lost'>('playing');
+
+  useEffect(() => {
+    const id = window.setTimeout(() => {
+      setTargetWords([
+        WORDS_5[Math.floor(Math.random() * WORDS_5.length)],
+        WORDS_5[Math.floor(Math.random() * WORDS_5.length)],
+      ]);
+    }, 0);
+    return () => window.clearTimeout(id);
+  }, []);
 
   const restartGame = () => {
     setTargetWords([
@@ -912,15 +930,27 @@ function QuordleGame({
   showToast: (msg: string) => void;
 }) {
   const [targetWords, setTargetWords] = useState(() => [
-    WORDS_5[Math.floor(Math.random() * WORDS_5.length)],
-    WORDS_5[Math.floor(Math.random() * WORDS_5.length)],
-    WORDS_5[Math.floor(Math.random() * WORDS_5.length)],
-    WORDS_5[Math.floor(Math.random() * WORDS_5.length)],
+    WORDS_5[0],
+    WORDS_5[1],
+    WORDS_5[2],
+    WORDS_5[3],
   ]);
   const [guesses, setGuesses] = useState<string[]>([]);
   const [currentGuess, setCurrentGuess] = useState('');
   const [boardSolved, setBoardSolved] = useState<boolean[]>([false, false, false, false]);
   const [gameState, setGameState] = useState<'playing' | 'won' | 'lost'>('playing');
+
+  useEffect(() => {
+    const id = window.setTimeout(() => {
+      setTargetWords([
+        WORDS_5[Math.floor(Math.random() * WORDS_5.length)],
+        WORDS_5[Math.floor(Math.random() * WORDS_5.length)],
+        WORDS_5[Math.floor(Math.random() * WORDS_5.length)],
+        WORDS_5[Math.floor(Math.random() * WORDS_5.length)],
+      ]);
+    }, 0);
+    return () => window.clearTimeout(id);
+  }, []);
 
   const restartGame = () => {
     setTargetWords([
@@ -1075,9 +1105,16 @@ function HangmanGame({
   unlockAchievement: (id: string) => void;
   showToast: (msg: string) => void;
 }) {
-  const [currentEntry, setCurrentEntry] = useState(() => HANGMAN_WORDS[Math.floor(Math.random() * HANGMAN_WORDS.length)]);
+  const [currentEntry, setCurrentEntry] = useState(() => HANGMAN_WORDS[0]);
   const [guessedLetters, setGuessedLetters] = useState<Set<string>>(new Set());
   const maxWrong = 6;
+
+  useEffect(() => {
+    const id = window.setTimeout(() => {
+      setCurrentEntry(HANGMAN_WORDS[Math.floor(Math.random() * HANGMAN_WORDS.length)]);
+    }, 0);
+    return () => window.clearTimeout(id);
+  }, []);
 
   const wrongCount = Array.from(guessedLetters).filter((l) => !currentEntry.word.includes(l)).length;
   const isWon = currentEntry.word.split('').every((l) => guessedLetters.has(l));
@@ -1197,9 +1234,16 @@ function WordScrambleGame({
   showToast: (msg: string) => void;
 }) {
   const [currentEntry, setCurrentEntry] = useState(() => SCRAMBLE_WORDS[0]);
-  const [scrambled, setScrambled] = useState(() => scrambleWord(SCRAMBLE_WORDS[0].word));
+  const [scrambled, setScrambled] = useState(() => SCRAMBLE_WORDS[0].word.split('').reverse().join(''));
   const [inputVal, setInputVal] = useState('');
   const [score, setScore] = useState(0);
+
+  useEffect(() => {
+    const id = window.setTimeout(() => {
+      setScrambled(scrambleWord(SCRAMBLE_WORDS[0].word));
+    }, 0);
+    return () => window.clearTimeout(id);
+  }, []);
 
   const nextWord = () => {
     const next = SCRAMBLE_WORDS[Math.floor(Math.random() * SCRAMBLE_WORDS.length)];
