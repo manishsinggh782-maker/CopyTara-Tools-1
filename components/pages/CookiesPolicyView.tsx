@@ -107,10 +107,10 @@ export function CookiesPolicyView({
           Cookies &amp; Local Storage Policy
         </h1>
         <p className="mt-2 text-xs text-zinc-500 dark:text-zinc-400">
-          Last updated: 2026 · {SITE_CONFIG.name} ({SITE_CONFIG.domain}) · Part of {SITE_CONFIG.parentBrand}
+          Last updated: December 2026 · {SITE_CONFIG.name} ({SITE_CONFIG.domain}) · Part of {SITE_CONFIG.parentBrand}
         </p>
         <p className="mt-4 text-base leading-relaxed text-zinc-600 dark:text-zinc-300">
-          CopyTara is built on a privacy-first, zero-server-upload foundation. We do not use intrusive tracking cookies, nor do we build personal behavioral dossiers. This policy transparently explains our use of browser LocalStorage, technical cookies, and how you retain 100% control over your data.
+          CopyTara is built on a privacy-first, zero-server-upload foundation. We do not use intrusive tracking cookies, nor do we build personal behavioral dossiers. This policy transparently explains our use of browser LocalStorage, IndexedDB, technical cookies, and Google AdSense advertising controls so you retain 100% control over your data.
         </p>
       </header>
 
@@ -178,13 +178,13 @@ export function CookiesPolicyView({
         {/* Section 1: What Are Cookies vs Local Storage */}
         <section>
           <h2 className="font-display text-xl font-bold text-zinc-950 dark:text-white">
-            1. What Are Cookies and Local Storage?
+            1. What Are Cookies, LocalStorage, and IndexedDB?
           </h2>
           <p className="mt-2">
-            A cookie is a small text string sent by a web server to your browser that can be returned in future HTTP requests. In contrast, <strong>HTML5 LocalStorage</strong> is a modern web standard that allows websites to save small, client-side preferences (such as dark mode or favorited symbols) directly on your device without transmitting them over the network on every page request.
+            A cookie is a small text string sent by a web server to your browser that can be returned in future HTTP requests. In contrast, <strong>HTML5 LocalStorage</strong> and <strong>IndexedDB</strong> are browser-side storage standards that save user preferences, saved worksheets, coloring artworks, and greeting card drafts directly on your device without transmitting them over the network on every page request.
           </p>
           <p className="mt-2">
-            Because CopyTara prioritizes privacy and speed, the vast majority of our site features use <strong>client-only LocalStorage</strong> rather than server cookies.
+            Because CopyTara prioritizes privacy and speed, our functional features rely on <strong>client-only LocalStorage and IndexedDB</strong> rather than tracking cookies.
           </p>
         </section>
 
@@ -200,27 +200,27 @@ export function CookiesPolicyView({
                 <span>Strictly Necessary Storage</span>
               </div>
               <p className="mt-2 text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">
-                Required for core website functioning. Stores your chosen UI theme (light, dark, or system preference) and language selection so your interface does not flicker on reload.
+                Required for core website functioning. Stores your chosen UI theme (light, dark, or system preference) and language selection so your interface renders accurately on reload.
               </p>
             </div>
 
             <div className="rounded-2xl border border-zinc-200 bg-white p-5 dark:border-zinc-800 dark:bg-zinc-900">
               <div className="flex items-center gap-2 font-display text-base font-bold text-zinc-950 dark:text-white">
                 <HardDrive className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
-                <span>Functional User Data</span>
+                <span>Functional User Data (LocalStorage &amp; IndexedDB)</span>
               </div>
               <p className="mt-2 text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">
-                Saves your bookmarked Favorite emojis/symbols, your Recently Used items list, and offline greeting card drafts. Stored 100% locally on your computer or phone.
+                Saves your bookmarked Favorite emojis/symbols, Recently Used items, saved Teacher Worksheets (<code className="font-mono">copytara_saved_worksheets_v1</code>), Digital Coloring artworks, and offline Greeting Card drafts strictly on your own device.
               </p>
             </div>
 
             <div className="rounded-2xl border border-zinc-200 bg-white p-5 dark:border-zinc-800 dark:bg-zinc-900">
               <div className="flex items-center gap-2 font-display text-base font-bold text-zinc-950 dark:text-white">
                 <EyeOff className="h-4 w-4 text-purple-600 dark:text-purple-400" />
-                <span>Zero Tracking Policy</span>
+                <span>Zero Server Upload &amp; Zero Sale of Data</span>
               </div>
               <p className="mt-2 text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">
-                CopyTara does not sell your personal data, does not fingerprint devices, and does not retain text transformations, microphone checks, or photos on any server.
+                CopyTara does not sell your personal information, does not create user accounts, and never transmits text conversions, worksheet contents, coloring photos, or mic/camera previews to any server.
               </p>
             </div>
 
@@ -230,7 +230,7 @@ export function CookiesPolicyView({
                 <span>Advertising &amp; Analytics Partners</span>
               </div>
               <p className="mt-2 text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">
-                Third-party ad networks (such as Google AdSense) and anonymous aggregate analytics may use standard cookies to measure visits and serve relevant ads where enabled by the owner.
+                Where enabled by the site owner, third-party partners such as Google AdSense may use cookies and device identifiers to deliver and measure advertising in accordance with regional consent rules (including EEA/UK GDPR and CCPA).
               </p>
             </div>
           </div>
@@ -242,12 +242,23 @@ export function CookiesPolicyView({
             3. Third-Party Advertising &amp; Google AdSense
           </h2>
           <p className="mt-2">
-            CopyTara may display advertisements served by Google AdSense and authorized third-party ad technology providers. These third-party vendors may use cookies, web beacons, and mobile device identifiers to serve ads based on your prior visits to this website or other sites on the internet.
+            CopyTara may display advertisements served by Google AdSense and authorized third-party ad technology providers. Third-party vendors, including Google, use cookies (such as advertising and DoubleClick cookies), web beacons, and device identifiers to serve ads based on your prior visits to this website or other sites on the Internet.
           </p>
           <p className="mt-2">
-            You may opt out of personalized advertising by visiting:
+            Visitors in the European Economic Area (EEA), the UK, and Switzerland may manage consent choices or review how Google uses partner site information at any time:
           </p>
           <ul className="mt-2 list-inside list-disc space-y-1 text-xs text-indigo-600 dark:text-indigo-400">
+            <li>
+              <a
+                href="https://policies.google.com/technologies/ads"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:underline inline-flex items-center gap-1"
+              >
+                <span>Google Privacy &amp; Terms — Advertising Technologies</span>
+                <ExternalLink className="h-3 w-3" />
+              </a>
+            </li>
             <li>
               <a
                 href="https://adssettings.google.com"
@@ -255,7 +266,7 @@ export function CookiesPolicyView({
                 rel="noopener noreferrer"
                 className="hover:underline inline-flex items-center gap-1"
               >
-                <span>Google Ad Settings</span>
+                <span>Google Ad Settings (Opt Out of Personalized Ads)</span>
                 <ExternalLink className="h-3 w-3" />
               </a>
             </li>

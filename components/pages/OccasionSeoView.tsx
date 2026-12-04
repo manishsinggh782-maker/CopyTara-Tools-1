@@ -46,7 +46,7 @@ export function OccasionSeoView({
       description: localized.description,
       url: canonicalUrl,
       inLanguage: lang,
-      keywords: page.keywords.join(', '),
+      keywords: localized.keywords.join(', '),
       isPartOf: {
         '@type': 'WebSite',
         name: SITE_CONFIG.name,
@@ -66,7 +66,7 @@ export function OccasionSeoView({
         {
           '@type': 'ListItem',
           position: 2,
-          name: 'Greeting Card Studio',
+          name: localized.ui.studioBreadcrumb,
           item: `${SITE_CONFIG.url}${href('greeting-card-maker')}`,
         },
         {
@@ -85,7 +85,7 @@ export function OccasionSeoView({
       operatingSystem: 'All',
       isAccessibleForFree: true,
       inLanguage: lang,
-      keywords: page.keywords.join(', '),
+      keywords: localized.keywords.join(', '),
       description: localized.description,
       url: canonicalUrl,
       offers: {
@@ -97,7 +97,8 @@ export function OccasionSeoView({
     {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
-      mainEntity: page.faqs.map((f) => ({
+      inLanguage: lang,
+      mainEntity: localized.faqs.map((f) => ({
         '@type': 'Question',
         name: f.question,
         acceptedAnswer: {
@@ -128,7 +129,7 @@ export function OccasionSeoView({
             href={href('greeting-card-maker')}
             className="hover:text-zinc-950 dark:hover:text-white"
           >
-            Greeting Card Studio
+            {localized.ui.studioBreadcrumb}
           </Link>
           <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
           <span className="font-medium text-zinc-900 dark:text-zinc-200" aria-current="page">
@@ -159,10 +160,12 @@ export function OccasionSeoView({
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
             <div className="lg:col-span-6">
               <h2 className="font-display text-2xl font-bold text-zinc-950 dark:text-white">
-                Why Create {localized.badge} Cards on CopyTara?
+                {localized.ui.whyCreatePrefix}
+                {localized.badge}
+                {localized.ui.whyCreateSuffix}
               </h2>
               <ul className="mt-4 space-y-3">
-                {page.highlights.map((hl, idx) => (
+                {localized.highlights.map((hl, idx) => (
                   <li
                     key={idx}
                     className="flex items-start gap-2.5 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300"
@@ -179,10 +182,10 @@ export function OccasionSeoView({
 
             <div className="lg:col-span-6">
               <h2 className="font-display text-2xl font-bold text-zinc-950 dark:text-white">
-                Frequently Asked Questions
+                {localized.ui.faqTitle}
               </h2>
               <div className="mt-4 space-y-3">
-                {page.faqs.map((faq, idx) => (
+                {localized.faqs.map((faq, idx) => (
                   <div
                     key={idx}
                     className="rounded-2xl border border-zinc-200 bg-white p-4 dark:border-zinc-800 dark:bg-zinc-900"
@@ -206,12 +209,15 @@ export function OccasionSeoView({
           {/* Related Search Topics */}
           <div>
             <h2 className="font-display text-lg font-bold text-zinc-950 dark:text-white">
-              Popular {localized.badge} Card Searches
+              {localized.ui.popularSearchesPrefix}
+              {localized.badge}
+              {localized.ui.popularSearchesSuffix}
             </h2>
             <div className="mt-3 flex flex-wrap gap-2">
-              {page.keywords.map((kw) => (
+              {localized.keywords.map((kw) => (
                 <Link
                   key={kw}
+                  rel="nofollow"
                   href={href(`search?q=${encodeURIComponent(kw)}`)}
                   className="rounded-lg border border-zinc-200 bg-zinc-50 px-3 py-1.5 text-xs font-medium text-zinc-700 transition-colors hover:border-indigo-400 hover:text-indigo-600 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300"
                 >
@@ -224,7 +230,7 @@ export function OccasionSeoView({
           {/* Internal SEO Linking across Occasions */}
           <div>
             <h2 className="font-display text-xl font-bold text-zinc-950 dark:text-white">
-              Explore More Greeting Card Occasions
+              {localized.ui.exploreMoreTitle}
             </h2>
             <div className="mt-4 grid grid-cols-2 gap-2.5 sm:grid-cols-4 lg:grid-cols-5">
               {otherOccasions.map((other) => (
@@ -234,7 +240,9 @@ export function OccasionSeoView({
                   className="flex items-center gap-2 rounded-xl border border-zinc-200 bg-white px-3.5 py-2.5 text-xs font-semibold text-zinc-800 transition-colors hover:border-indigo-400 hover:text-indigo-600 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-200"
                 >
                   <Sparkles className="h-3.5 w-3.5 shrink-0 text-indigo-500" aria-hidden="true" />
-                  <span className="truncate">{getLocalizedOccasionSeo(other, lang).badge} Cards</span>
+                  <span className="truncate">
+                    {getLocalizedOccasionSeo(other, lang).badge} {localized.ui.cardsSuffix}
+                  </span>
                 </Link>
               ))}
             </div>

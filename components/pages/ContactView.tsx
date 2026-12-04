@@ -1,9 +1,10 @@
 'use client';
 
 import React, { useState } from 'react';
+import Link from 'next/link';
 import { Mail, Copy, CheckCircle2, AlertCircle } from 'lucide-react';
 import { SITE_CONFIG } from '@/lib/config/site';
-import { Language } from '@/lib/i18n/languages';
+import { Language, getLocalizedHref } from '@/lib/i18n/languages';
 import { UI_TRANSLATIONS } from '@/lib/i18n/translations';
 import { CONTACT_COPY } from '@/lib/i18n/pageCopy';
 import { useCopyTara } from '@/components/providers/CopyTaraProvider';
@@ -235,12 +236,31 @@ export function ContactView({ lang = 'en' }: { lang?: Language }) {
               {copy.topicsTitle}
             </h2>
             <ul className="mt-3 space-y-2 text-xs text-zinc-600 dark:text-zinc-300">
-              <li>• General feedback & usability suggestions</li>
+              <li>• General feedback &amp; usability suggestions</li>
               <li>• Broken symbol rendering or browser bug reports</li>
-              <li>• New Unicode collection & tool feature requests</li>
-              <li>• Business & partnership inquiries</li>
-              <li>• Privacy & accessibility inquiries ({SITE_CONFIG.privacyEmail})</li>
+              <li>• New Unicode collection, worksheet, &amp; tool requests</li>
+              <li>• Business &amp; editorial inquiries</li>
+              <li>
+                • Privacy &amp; compliance:{' '}
+                <a
+                  href={`mailto:${SITE_CONFIG.privacyEmail}`}
+                  className="font-mono text-indigo-600 hover:underline dark:text-indigo-400"
+                >
+                  {SITE_CONFIG.privacyEmail}
+                </a>
+              </li>
             </ul>
+            <div className="mt-4 flex flex-wrap gap-3 border-t border-zinc-100 pt-3 text-xs font-semibold text-indigo-600 dark:border-zinc-800 dark:text-indigo-400">
+              <Link href={getLocalizedHref(lang, 'faq', lang !== 'en')} className="hover:underline">
+                {t.footer.faq}
+              </Link>
+              <Link href={getLocalizedHref(lang, 'privacy-policy', lang !== 'en')} className="hover:underline">
+                {t.footer.privacy}
+              </Link>
+              <Link href={getLocalizedHref(lang, 'terms', lang !== 'en')} className="hover:underline">
+                {t.footer.terms}
+              </Link>
+            </div>
           </div>
 
           <div className="flex items-start gap-2.5 rounded-2xl border border-zinc-200 bg-zinc-50 p-4 text-xs leading-relaxed text-zinc-500 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-400">

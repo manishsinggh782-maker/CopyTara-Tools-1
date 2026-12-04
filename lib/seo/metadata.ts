@@ -20,33 +20,33 @@ const STATIC_META_BY_LANG: Partial<
 > = {
   en: {
     about: {
-      title: 'About CopyTara – 24 Free Copy-Paste & Text Tools',
+      title: 'About CopyTara – 27 Free Copy-Paste & Creative Browser Tools',
       description:
-        'Discover CopyTara by PDFTara: 24 free browser-based emoji, symbol, font, nickname, greeting card, speaker cleaner, and text utilities with zero sign-up.',
+        'Discover CopyTara by PDFTara: 27 free browser-based emoji, symbol, font, nickname, greeting card, coloring studio, worksheet maker, speaker cleaner, and text utilities with zero sign-up.',
       keywords: ['about copytara', 'pdftara', 'free online copy paste tools', 'unicode text tools'],
     },
     contact: {
       title: 'Contact CopyTara – Feedback, Support & Bug Reports',
       description:
-        'Send feedback, symbol requests, bug reports, or business inquiries to the CopyTara team anytime.',
+        'Send feedback, symbol requests, bug reports, or business and privacy inquiries to the CopyTara team anytime.',
       keywords: ['contact copytara', 'copytara support', 'symbol request'],
     },
     'privacy-policy': {
-      title: 'Privacy Policy – CopyTara Browser Privacy & Cookies',
+      title: 'Privacy Policy – CopyTara Browser Privacy & Ad Disclosures',
       description:
-        'Learn how CopyTara protects your privacy with local browser processing, LocalStorage history, and transparent ad disclosures.',
+        'Learn how CopyTara protects your privacy with 100% local browser processing, LocalStorage history, GDPR/CCPA rights, and transparent Google AdSense cookie disclosures.',
       keywords: ['copytara privacy policy', 'localstorage privacy', 'browser tool privacy'],
     },
     terms: {
       title: 'Terms of Use – CopyTara Free Online Tools',
       description:
-        'Review acceptable use, Unicode rendering notes, and platform guidelines for CopyTara utilities.',
+        'Review acceptable use, intellectual property, printable resource rights, and platform guidelines for CopyTara utilities.',
       keywords: ['copytara terms of use', 'free online utility terms'],
     },
     disclaimer: {
-      title: 'Disclaimer – Unicode, Gaming Names & Simulator Limits',
+      title: 'Disclaimer – Unicode, Gaming Names, Worksheets & Simulator Limits',
       description:
-        'Read CopyTara disclaimers covering device font rendering, game username availability, and our virtual speed simulator.',
+        'Read CopyTara disclaimers covering device font rendering, game username availability, worksheet verification, speaker audio, and our virtual speed simulator.',
       keywords: ['copytara disclaimer', 'unicode compatibility disclaimer'],
     },
     accessibility: {
@@ -64,9 +64,9 @@ const STATIC_META_BY_LANG: Partial<
       description: 'Quickly re-copy emojis, symbols, and text you copied recently in your browser.',
     },
     tools: {
-      title: 'All 24 Free Tools – CopyTara Symbols, Text & Utilities',
+      title: 'All 27 Free Tools – CopyTara Symbols, Text & Creative Studios',
       description:
-        'Browse all 24 free CopyTara tools: Emojis, Speaker Cleaner, Greeting Card Maker, Heart Symbols, Em Dash & Degree, Case Converter, Fancy Text, Kaomoji & Bio Maker.',
+        'Browse all 27 free CopyTara tools: Emojis, Speaker Cleaner, Greeting Card Maker, Digital Coloring Studio, Worksheet Maker, Word Puzzles, Case Converter, Fancy Text & Bio Maker.',
       keywords: [
         'all copytara tools',
         'free online text tools',
@@ -81,20 +81,20 @@ const STATIC_META_BY_LANG: Partial<
     faq: {
       title: 'Frequently Asked Questions (FAQ) – CopyTara Support & Help',
       description:
-        'Find answers to all questions about CopyTara: 100% zero-server upload privacy, Unicode fonts, 165Hz speaker water eject, local storage, and 24 free online tools.',
+        'Find answers to all questions about CopyTara: 100% zero-server upload privacy, Unicode fonts, 165Hz speaker water eject, local storage, and 27 free online tools.',
       keywords: ['copytara faq', 'frequently asked questions', 'text tools help', 'zero server upload privacy', 'speaker cleaner faq'],
     },
     'cookies-policy': {
       title: 'Cookies & Local Storage Policy – CopyTara Privacy',
       description:
-        'Learn how CopyTara uses client-side LocalStorage and zero tracking cookies. Inspect and purge your saved local data anytime.',
-      keywords: ['copytara cookies policy', 'localstorage privacy', 'browser storage policy', 'zero tracking cookies'],
+        'Learn how CopyTara uses client-side LocalStorage, IndexedDB, and third-party ad cookie opt-outs. Inspect and purge your saved local data anytime.',
+      keywords: ['copytara cookies policy', 'localstorage privacy', 'browser storage policy', 'google adsense cookie opt out'],
     },
   },
   hi: {
     about: {
-      title: 'CopyTara के बारे में – 24 मुफ्त ऑनलाइन कॉपी-पेस्ट टूल्स',
-      description: 'CopyTara और PDFTara के 24 मुफ्त इमोजी, सिंबल, स्पीकर क्लीनर, ग्रीटिंग कार्ड, फैंसी टेक्स्ट, केस कन्वर्टर और बायो टूल्स के बारे में जानें।',
+      title: 'CopyTara के बारे में – 27 मुफ्त ऑनलाइन कॉपी-पेस्ट टूल्स',
+      description: 'CopyTara और PDFTara के 27 मुफ्त इमोजी, सिंबल, स्पीकर क्लीनर, ग्रीटिंग कार्ड, फैंसी टेक्स्ट, केस कन्वर्टर और बायो टूल्स के बारे में जानें।',
       keywords: ['CopyTara के बारे में', 'मुफ्त कॉपी पेस्ट टूल्स', 'यूनिकोड टूल्स हिंदी'],
     },
     contact: {
@@ -131,8 +131,8 @@ const STATIC_META_BY_LANG: Partial<
       description: 'हाल ही में कॉपी किए गए सिंबल और टेक्स्ट दोबारा कॉपी करें।',
     },
     tools: {
-      title: 'सभी 24 मुफ्त टूल्स – CopyTara इमोजी, सिंबल और कार्ड मेकर',
-      description: 'CopyTara के सभी 24 मुफ्त टूल्स देखें: इमोजी, स्पीकर क्लीनर, ग्रीटिंग कार्ड मेकर, हार्ट सिंबल, एम डैश, केस कन्वर्टर, फैंसी टेक्स्ट और निकनेम जेनरेटर।',
+      title: 'सभी 27 मुफ्त टूल्स – CopyTara इमोजी, सिंबल और कार्ड मेकर',
+      description: 'CopyTara के सभी 27 मुफ्त टूल्स देखें: इमोजी, स्पीकर क्लीनर, ग्रीटिंग कार्ड मेकर, हार्ट सिंबल, एम डैश, केस कन्वर्टर, फैंसी टेक्स्ट और निकनेम जेनरेटर।',
       keywords: [
         'सभी मुफ्त ऑनलाइन टूल्स',
         'इमोजी कॉपी पेस्ट टूल्स',
@@ -146,7 +146,7 @@ const STATIC_META_BY_LANG: Partial<
     },
     faq: {
       title: 'अक्सर पूछे जाने वाले सवाल (FAQ) – CopyTara सहायता',
-      description: 'CopyTara के बारे में सामान्य प्रश्नों के उत्तर: ज़ीरो-सर्वर अपलोड प्राइवेसी, यूनिकोड फॉन्ट्स, स्पीकर क्लीनर और 24 मुफ्त टूल्स।',
+      description: 'CopyTara के बारे में सामान्य प्रश्नों के उत्तर: ज़ीरो-सर्वर अपलोड प्राइवेसी, यूनिकोड फॉन्ट्स, स्पीकर क्लीनर और 27 मुफ्त टूल्स।',
       keywords: ['CopyTara FAQ', 'अक्सर पूछे जाने वाले सवाल', 'टूल्स सहायता', 'यूनिकोड फॉन्ट्स सवाल'],
     },
     'cookies-policy': {
@@ -157,8 +157,8 @@ const STATIC_META_BY_LANG: Partial<
   },
   es: {
     about: {
-      title: 'Sobre CopyTara – 24 Herramientas Gratis de Texto y Tarjetas',
-      description: 'Conoce CopyTara de PDFTara: 24 utilidades gratuitas de emojis, símbolos, fuentes, tarjetas digitales, apodos y texto sin registro.',
+      title: 'Sobre CopyTara – 27 Herramientas Gratis de Texto y Tarjetas',
+      description: 'Conoce CopyTara de PDFTara: 27 utilidades gratuitas de emojis, símbolos, fuentes, tarjetas digitales, apodos y texto sin registro.',
       keywords: ['sobre copytara', 'herramientas gratis copiar y pegar', 'utilidades unicode'],
     },
     contact: {
@@ -195,8 +195,8 @@ const STATIC_META_BY_LANG: Partial<
       description: 'Vuelve a copiar rápidamente los últimos elementos utilizados.',
     },
     tools: {
-      title: 'Las 24 Herramientas Gratis – CopyTara Símbolos y Tarjetas',
-      description: 'Explora las 24 herramientas gratuitas de CopyTara: emojis, limpiador de altavoces, creador de tarjetas, corazones, raya y grado, conversor de texto, fuentes y bios.',
+      title: 'Las 27 Herramientas Gratis – CopyTara Símbolos y Tarjetas',
+      description: 'Explora las 27 herramientas gratuitas de CopyTara: emojis, limpiador de altavoces, creador de tarjetas, corazones, raya y grado, conversor de texto, fuentes y bios.',
       keywords: [
         'herramientas gratis copiar y pegar',
         'lista de simbolos y emojis',
@@ -210,7 +210,7 @@ const STATIC_META_BY_LANG: Partial<
     },
     faq: {
       title: 'Preguntas Frecuentes (FAQ) – Ayuda y Soporte CopyTara',
-      description: 'Respuestas a todas tus dudas sobre CopyTara: privacidad sin carga al servidor, fuentes Unicode, limpiador de altavoces 165Hz y 24 herramientas gratis.',
+      description: 'Respuestas a todas tus dudas sobre CopyTara: privacidad sin carga al servidor, fuentes Unicode, limpiador de altavoces 165Hz y 27 herramientas gratis.',
       keywords: ['copytara faq', 'preguntas frecuentes', 'privacidad sin servidor'],
     },
     'cookies-policy': {
@@ -221,8 +221,8 @@ const STATIC_META_BY_LANG: Partial<
   },
   pt: {
     about: {
-      title: 'Sobre a CopyTara – 24 Ferramentas Grátis de Texto e Cartões',
-      description: 'Conheça a CopyTara da PDFTara: 24 utilitários gratuitos de emojis, símbolos, fontes, cartões digitais, nicks e texto sem cadastro.',
+      title: 'Sobre a CopyTara – 27 Ferramentas Grátis de Texto e Cartões',
+      description: 'Conheça a CopyTara da PDFTara: 27 utilitários gratuitos de emojis, símbolos, fontes, cartões digitais, nicks e texto sem cadastro.',
       keywords: ['sobre copytara', 'ferramentas gratis copiar e colar', 'utilitarios unicode'],
     },
     contact: {
@@ -259,8 +259,8 @@ const STATIC_META_BY_LANG: Partial<
       description: 'Copie novamente seus itens recentes com um clique.',
     },
     tools: {
-      title: 'Todas as 24 Ferramentas Grátis – CopyTara',
-      description: 'Explore as 24 ferramentas gratuitas da CopyTara: emojis, limpador de alto-falante, criador de cartões, corações, travessão e grau, conversor de texto, fontes e bios.',
+      title: 'Todas as 27 Ferramentas Grátis – CopyTara',
+      description: 'Explore as 27 ferramentas gratuitas da CopyTara: emojis, limpador de alto-falante, criador de cartões, corações, travessão e grau, conversor de texto, fontes e bios.',
       keywords: [
         'ferramentas gratis copiar e colar',
         'lista de simbolos e emojis',
@@ -274,7 +274,7 @@ const STATIC_META_BY_LANG: Partial<
     },
     faq: {
       title: 'Perguntas Frequentes (FAQ) – Ajuda e Suporte CopyTara',
-      description: 'Respostas sobre a CopyTara: privacidade sem envio ao servidor, fontes Unicode, ejetor de água 165Hz e 24 ferramentas gratuitas.',
+      description: 'Respostas sobre a CopyTara: privacidade sem envio ao servidor, fontes Unicode, ejetor de água 165Hz e 27 ferramentas gratuitas.',
       keywords: ['copytara faq', 'perguntas frequentes', 'privacidade local'],
     },
     'cookies-policy': {
@@ -285,8 +285,8 @@ const STATIC_META_BY_LANG: Partial<
   },
   id: {
     about: {
-      title: 'Tentang CopyTara – 24 Alat Teks, Simbol & Kartu Gratis',
-      description: 'Kenali CopyTara dari PDFTara: 24 alat gratis untuk emoji, simbol, pembersih speaker, kartu ucapan, font keren, nickname game, dan pengubah huruf tanpa daftar.',
+      title: 'Tentang CopyTara – 27 Alat Teks, Simbol & Kartu Gratis',
+      description: 'Kenali CopyTara dari PDFTara: 27 alat gratis untuk emoji, simbol, pembersih speaker, kartu ucapan, font keren, nickname game, dan pengubah huruf tanpa daftar.',
       keywords: ['tentang copytara', 'alat salin tempel gratis', 'utilitas unicode'],
     },
     contact: {
@@ -323,8 +323,8 @@ const STATIC_META_BY_LANG: Partial<
       description: 'Salin ulang item terbaru Anda dengan cepat.',
     },
     tools: {
-      title: 'Semua 24 Alat Gratis – CopyTara Simbol, Emoji & Kartu',
-      description: 'Jelajahi 24 alat gratis CopyTara: emoji, pembersih speaker, pembuat kartu ucapan, simbol hati, em dash & derajat, pengubah huruf, teks keren, dan bio.',
+      title: 'Semua 27 Alat Gratis – CopyTara Simbol, Emoji & Kartu',
+      description: 'Jelajahi 27 alat gratis CopyTara: emoji, pembersih speaker, pembuat kartu ucapan, simbol hati, em dash & derajat, pengubah huruf, teks keren, dan bio.',
       keywords: [
         'alat salin tempel gratis',
         'daftar simbol dan emoji',
@@ -338,7 +338,7 @@ const STATIC_META_BY_LANG: Partial<
     },
     faq: {
       title: 'Tanya Jawab (FAQ) – Bantuan & Dukungan CopyTara',
-      description: 'Jawaban lengkap seputar CopyTara: privasi tanpa unggah server, font Unicode, pembersih speaker 165Hz, dan 24 alat gratis.',
+      description: 'Jawaban lengkap seputar CopyTara: privasi tanpa unggah server, font Unicode, pembersih speaker 165Hz, dan 27 alat gratis.',
       keywords: ['copytara faq', 'pertanyaan umum', 'privasi tanpa server'],
     },
     'cookies-policy': {
@@ -349,8 +349,8 @@ const STATIC_META_BY_LANG: Partial<
   },
   ja: {
     about: {
-      title: 'CopyTaraについて – 24の無料テキスト・記号・カードツール',
-      description: 'PDFTaraがお届けするCopyTara：絵文字、記号、スピーカー水抜き、ファンシーフォント、ゲームネーム、デジタルカード作成など24の無料ブラウザツール。',
+      title: 'CopyTaraについて – 27の無料テキスト・記号・カードツール',
+      description: 'PDFTaraがお届けするCopyTara：絵文字、記号、スピーカー水抜き、ファンシーフォント、ゲームネーム、デジタルカード作成など27の無料ブラウザツール。',
       keywords: ['CopyTaraについて', '無料コピペツール', 'Unicode記号ツール'],
     },
     contact: {
@@ -387,8 +387,8 @@ const STATIC_META_BY_LANG: Partial<
       description: '最近コピーした記号や文字をすばやく再利用。',
     },
     tools: {
-      title: 'すべての24ツール一覧 – CopyTara 絵文字・記号・カード',
-      description: '絵文字、スピーカー水抜き、ハート記号、エムダッシュ、度数記号、テキスト変換、カード作成など24の無料ツール一覧。',
+      title: 'すべての27ツール一覧 – CopyTara 絵文字・記号・カード',
+      description: '絵文字、スピーカー水抜き、ハート記号、エムダッシュ、度数記号、テキスト変換、カード作成など27の無料ツール一覧。',
       keywords: ['無料ツール一覧', '記号まとめ', 'フォント変換'],
     },
     search: {
@@ -397,7 +397,7 @@ const STATIC_META_BY_LANG: Partial<
     },
     faq: {
       title: 'よくある質問（FAQ）– CopyTara ヘルプ＆サポート',
-      description: 'CopyTaraに関するよくある質問：サーバー送信なしの完全プライバシー、Unicodeフォント、165Hzスピーカー水抜き、24の無料ツール。',
+      description: 'CopyTaraに関するよくある質問：サーバー送信なしの完全プライバシー、Unicodeフォント、165Hzスピーカー水抜き、27の無料ツール。',
       keywords: ['CopyTara FAQ', 'よくある質問', 'ブラウザ完結プライバシー'],
     },
     'cookies-policy': {
@@ -408,8 +408,8 @@ const STATIC_META_BY_LANG: Partial<
   },
   zh: {
     about: {
-      title: '关于 CopyTara – 24 款免费文本、符号与贺卡工具',
-      description: '了解 PDFTara 旗下的 CopyTara：包含表情符号、扬声器清理、特殊符号、花体字、游戏昵称、数字贺卡等 24 款免注册浏览器工具。',
+      title: '关于 CopyTara – 27 款免费文本、符号与贺卡工具',
+      description: '了解 PDFTara 旗下的 CopyTara：包含表情符号、扬声器清理、特殊符号、花体字、游戏昵称、数字贺卡等 27 款免注册浏览器工具。',
       keywords: ['关于CopyTara', '免费复制粘贴工具', 'Unicode工具'],
     },
     contact: {
@@ -446,8 +446,8 @@ const STATIC_META_BY_LANG: Partial<
       description: '快速重新复制您最近使用过的字符和文本。',
     },
     tools: {
-      title: '全部 24 款免费工具 – CopyTara 符号、表情与贺卡',
-      description: '浏览 CopyTara 的 24 款免费实用工具：表情符号、扬声器清理、爱心符号、破折号与度数、大小写转换、花体字及贺卡制作。',
+      title: '全部 27 款免费工具 – CopyTara 符号、表情与贺卡',
+      description: '浏览 CopyTara 的 27 款免费实用工具：表情符号、扬声器清理、爱心符号、破折号与度数、大小写转换、花体字及贺卡制作。',
       keywords: ['免费工具大全', '符号列表', '花体字生成器'],
     },
     search: {
@@ -456,7 +456,7 @@ const STATIC_META_BY_LANG: Partial<
     },
     faq: {
       title: '常见问题解答（FAQ）– CopyTara 帮助中心',
-      description: '关于 CopyTara 的常见问题解答：零服务器上传隐私架构、Unicode 字体、165Hz 扬声器排水与 24 款免费工具。',
+      description: '关于 CopyTara 的常见问题解答：零服务器上传隐私架构、Unicode 字体、165Hz 扬声器排水与 27 款免费工具。',
       keywords: ['CopyTara FAQ', '常见问题', '零服务器上传隐私'],
     },
     'cookies-policy': {
@@ -467,8 +467,8 @@ const STATIC_META_BY_LANG: Partial<
   },
   fr: {
     about: {
-      title: 'À propos de CopyTara – 24 Outils Gratuits de Texte & Symboles',
-      description: 'Découvrez CopyTara par PDFTara : 24 outils gratuits en ligne pour émojis, symboles, textes stylés, cartes et nettoyage de haut-parleur sans inscription.',
+      title: 'À propos de CopyTara – 27 Outils Gratuits de Texte & Symboles',
+      description: 'Découvrez CopyTara par PDFTara : 27 outils gratuits en ligne pour émojis, symboles, textes stylés, cartes et nettoyage de haut-parleur sans inscription.',
       keywords: ['à propos copytara', 'outils copier coller gratuits', 'symboles unicode'],
     },
     contact: {
@@ -505,8 +505,8 @@ const STATIC_META_BY_LANG: Partial<
       description: 'Recopiez rapidement vos derniers éléments utilisés.',
     },
     tools: {
-      title: 'Tous les 24 Outils Gratuits – CopyTara',
-      description: 'Explorez les 24 outils gratuits CopyTara : émojis, nettoyeur haut-parleur, cœurs, tiret cadratin, convertisseur de casse, polices et cartes.',
+      title: 'Tous les 27 Outils Gratuits – CopyTara',
+      description: 'Explorez les 27 outils gratuits CopyTara : émojis, nettoyeur haut-parleur, cœurs, tiret cadratin, convertisseur de casse, polices et cartes.',
       keywords: ['tous les outils copytara', 'symboles copier coller', 'generateur texte'],
     },
     search: {
@@ -515,7 +515,7 @@ const STATIC_META_BY_LANG: Partial<
     },
     faq: {
       title: 'Foire Aux Questions (FAQ) – Aide CopyTara',
-      description: 'Toutes les réponses sur CopyTara : confidentialité sans envoi serveur, polices Unicode, nettoyeur haut-parleur 165Hz et 24 outils gratuits.',
+      description: 'Toutes les réponses sur CopyTara : confidentialité sans envoi serveur, polices Unicode, nettoyeur haut-parleur 165Hz et 27 outils gratuits.',
       keywords: ['copytara faq', 'foire aux questions', 'confidentialite locale'],
     },
     'cookies-policy': {
@@ -526,8 +526,8 @@ const STATIC_META_BY_LANG: Partial<
   },
   de: {
     about: {
-      title: 'Über CopyTara – 24 Kostenlose Kopier- & Text-Tools',
-      description: 'Entdecken Sie CopyTara von PDFTara: 24 kostenlose Browser-Tools für Emojis, Symbole, Schriften, Grußkarten und Lautsprecher-Reinigung ohne Anmeldung.',
+      title: 'Über CopyTara – 27 Kostenlose Kopier- & Text-Tools',
+      description: 'Entdecken Sie CopyTara von PDFTara: 27 kostenlose Browser-Tools für Emojis, Symbole, Schriften, Grußkarten und Lautsprecher-Reinigung ohne Anmeldung.',
       keywords: ['über copytara', 'kostenlose kopier tools', 'unicode werkzeuge'],
     },
     contact: {
@@ -564,8 +564,8 @@ const STATIC_META_BY_LANG: Partial<
       description: 'Kopieren Sie kürzlich verwendete Zeichen und Texte erneut.',
     },
     tools: {
-      title: 'Alle 24 Kostenlosen Tools – CopyTara',
-      description: 'Alle 24 kostenlosen CopyTara-Tools: Emojis, Lautsprecher-Reiniger, Herz-Symbole, Geviertstrich, Groß-/Kleinschreibung und Grußkarten.',
+      title: 'Alle 27 Kostenlosen Tools – CopyTara',
+      description: 'Alle 27 kostenlosen CopyTara-Tools: Emojis, Lautsprecher-Reiniger, Herz-Symbole, Geviertstrich, Groß-/Kleinschreibung und Grußkarten.',
       keywords: ['alle copytara tools', 'symbole kopieren', 'schriftgenerator'],
     },
     search: {
@@ -574,7 +574,7 @@ const STATIC_META_BY_LANG: Partial<
     },
     faq: {
       title: 'Häufig gestellte Fragen (FAQ) – CopyTara Hilfe',
-      description: 'Antworten zu CopyTara: 100% lokaler Datenschutz ohne Server-Upload, Unicode-Schriften, 165Hz Lautsprecher-Reiniger und 24 kostenlose Tools.',
+      description: 'Antworten zu CopyTara: 100% lokaler Datenschutz ohne Server-Upload, Unicode-Schriften, 165Hz Lautsprecher-Reiniger und 27 kostenlose Tools.',
       keywords: ['copytara faq', 'häufige fragen', 'lokaler datenschutz'],
     },
     'cookies-policy': {
@@ -585,8 +585,8 @@ const STATIC_META_BY_LANG: Partial<
   },
   ar: {
     about: {
-      title: 'حول CopyTara – 24 أداة نسخ ونسخ نصوص مجانية',
-      description: 'اكتشف CopyTara من PDFTara: 24 أداة مجانية في المتصفح للرموز التعبيرية والرموز والخطوط والألقاب بدون تسجيل.',
+      title: 'حول CopyTara – 27 أداة نسخ ونسخ نصوص مجانية',
+      description: 'اكتشف CopyTara من PDFTara: 27 أداة مجانية في المتصفح للرموز التعبيرية والرموز والخطوط والألقاب بدون تسجيل.',
       keywords: ['حول copytara', 'أدوات نسخ ولصق مجانية', 'أدوات يونيكود'],
     },
     contact: {
@@ -623,8 +623,8 @@ const STATIC_META_BY_LANG: Partial<
       description: 'إعادة نسخ الرموز والرموز التعبيرية التي نسختها مؤخراً.',
     },
     tools: {
-      title: 'جميع الأدوات الـ 24 المجانية – CopyTara',
-      description: 'تصفح جميع أدوات CopyTara الـ 24 المجانية: الرموز التعبيرية، منظف السماعات، صانع البطاقات، ومحول الحالة والفتوحات.',
+      title: 'جميع الأدوات الـ 27 المجانية – CopyTara',
+      description: 'تصفح جميع أدوات CopyTara الـ 27 المجانية: الرموز التعبيرية، منظف السماعات، صانع البطاقات، ومحول الحالة والفتوحات.',
       keywords: ['أدوات copytara المجانية', 'قائمة الرموز والتعبير', 'مولد الخطوط والألقاب'],
     },
     search: {
@@ -633,7 +633,7 @@ const STATIC_META_BY_LANG: Partial<
     },
     faq: {
       title: 'الأسئلة الشائعة (FAQ) – مركز مساعدة CopyTara',
-      description: 'إجابات لجميع الأسئلة حول CopyTara: خصوصية عدم الرفع للخادم، خطوط يونيكود، منظف السماعات 165 هرتز، و24 أداة مجانية.',
+      description: 'إجابات لجميع الأسئلة حول CopyTara: خصوصية عدم الرفع للخادم، خطوط يونيكود، منظف السماعات 165 هرتز، و27 أداة مجانية.',
       keywords: ['الأسئلة الشائعة copytara', 'مساعدة copytara', 'خصوصية المتصفح'],
     },
     'cookies-policy': {
@@ -644,8 +644,8 @@ const STATIC_META_BY_LANG: Partial<
   },
   it: {
     about: {
-      title: 'Informazioni su CopyTara – 24 Strumenti Gratuiti',
-      description: 'Scopri CopyTara di PDFTara: 24 strumenti gratuiti basati su browser per emoji, simboli, font, nickname e utilità di testo senza registrazione.',
+      title: 'Informazioni su CopyTara – 27 Strumenti Gratuiti',
+      description: 'Scopri CopyTara di PDFTara: 27 strumenti gratuiti basati su browser per emoji, simboli, font, nickname e utilità di testo senza registrazione.',
       keywords: ['informazioni copytara', 'strumenti copia incolla gratis', 'utilità unicode'],
     },
     contact: {
@@ -682,8 +682,8 @@ const STATIC_META_BY_LANG: Partial<
       description: 'Ricopia rapidamente emoji, simboli e testo utilizzati di recente.',
     },
     tools: {
-      title: 'Tutti i 24 Strumenti Gratuiti – CopyTara',
-      description: 'Sfoglia tutti i 24 strumenti gratuiti di CopyTara: Emoji, pulitore altoparlante, biglietti d’auguri, simboli cuore e convertitore di maiuscole.',
+      title: 'Tutti i 27 Strumenti Gratuiti – CopyTara',
+      description: 'Sfoglia tutti i 27 strumenti gratuiti di CopyTara: Emoji, pulitore altoparlante, biglietti d’auguri, simboli cuore e convertitore di maiuscole.',
       keywords: ['strumenti copytara gratis', 'lista simboli emoji', 'generatore font nicks'],
     },
     search: {
@@ -692,7 +692,7 @@ const STATIC_META_BY_LANG: Partial<
     },
     faq: {
       title: 'Domande Frequenti (FAQ) – Supporto CopyTara',
-      description: 'Risposte alle domande frequenti su CopyTara: privacy senza caricamento su server, font Unicode, pulitore altoparlanti 165Hz e 24 strumenti gratuiti.',
+      description: 'Risposte alle domande frequenti su CopyTara: privacy senza caricamento su server, font Unicode, pulitore altoparlanti 165Hz e 27 strumenti gratuiti.',
       keywords: ['copytara faq', 'domande frequenti', 'privacy senza server'],
     },
     'cookies-policy': {
@@ -703,8 +703,8 @@ const STATIC_META_BY_LANG: Partial<
   },
   ru: {
     about: {
-      title: 'О CopyTara – 24 Бесплатных Инструмента Копирования',
-      description: 'Узнайте о CopyTara от PDFTara: 24 бесплатных браузерных инструмента для эмодзи, символов, шрифтов и никнеймов без регистрации.',
+      title: 'О CopyTara – 27 Бесплатных Инструмента Копирования',
+      description: 'Узнайте о CopyTara от PDFTara: 27 бесплатных браузерных инструмента для эмодзи, символов, шрифтов и никнеймов без регистрации.',
       keywords: ['о copytara', 'бесплатные инструменты копирования', 'unicode инструменты'],
     },
     contact: {
@@ -741,8 +741,8 @@ const STATIC_META_BY_LANG: Partial<
       description: 'Быстрое повторное копирование эмодзи, символов и текста.',
     },
     tools: {
-      title: 'Все 24 Бесплатных Инструмента – CopyTara',
-      description: 'Просмотрите все 24 бесплатных инструмента CopyTara: эмодзи, очиститель динамика, открытки, символы сердца и конвертер регистра.',
+      title: 'Все 27 Бесплатных Инструмента – CopyTara',
+      description: 'Просмотрите все 27 бесплатных инструмента CopyTara: эмодзи, очиститель динамика, открытки, символы сердца и конвертер регистра.',
       keywords: ['инструменты copytara', 'список символов эмодзи', 'генератор шрифтов'],
     },
     search: {
@@ -751,7 +751,7 @@ const STATIC_META_BY_LANG: Partial<
     },
     faq: {
       title: 'Частые вопросы (FAQ) – Помощь CopyTara',
-      description: 'Ответы на популярные вопросы о CopyTara: 100% локальная обработка без загрузки на сервер, шрифты Unicode, очистка динамика 165 Гц и 24 инструмента.',
+      description: 'Ответы на популярные вопросы о CopyTara: 100% локальная обработка без загрузки на сервер, шрифты Unicode, очистка динамика 165 Гц и 27 инструмента.',
       keywords: ['copytara faq', 'частые вопросы', 'приватность без сервера'],
     },
     'cookies-policy': {
@@ -1184,7 +1184,10 @@ export function buildSlugMetadata(
     const content = getToolContent(slug, lang);
     title = content.seoTitle;
     description = content.seoDescription;
-    keywords = TOOL_KEYWORDS_BY_LANG[lang]?.[slug] ?? TOOL_KEYWORDS_BY_LANG.en?.[slug];
+    keywords = TOOL_KEYWORDS_BY_LANG[lang]?.[slug] ?? [
+      content.h1,
+      ...(HOME_KEYWORDS_BY_LANG[lang]?.slice(0, 4) ?? TOOL_KEYWORDS_BY_LANG.en?.[slug] ?? []),
+    ];
   } else {
     const langStat = STATIC_META_BY_LANG[lang] ?? STATIC_META_BY_LANG.en!;
     const stat = langStat[slug] ?? STATIC_META_BY_LANG.en![slug];

@@ -320,7 +320,7 @@ export const UI_TRANSLATIONS: Record<Language, UITranslations> = {
     home: {
       seoTitle: 'CopyTara – मुफ्त इमोजी, सिंबल, फैंसी टेक्स्ट और केस कन्वर्टर',
       seoDescription:
-        'मुफ्त इमोजी, हार्ट सिंबल, एम डैश (—), डिग्री (°), फैंसी टेक्स्ट, काओमोजी और ग्रीटिंग कार्ड एक क्लिक में बनाएं व कॉपी करें। बिना लॉगिन के 24 ऑनलाइन टूल्स।',
+        'मुफ्त इमोजी, हार्ट सिंबल, एम डैश (—), डिग्री (°), फैंसी टेक्स्ट, काओमोजी और ग्रीटिंग कार्ड एक क्लिक में बनाएं व कॉपी करें। बिना लॉगिन के 27 ऑनलाइन टूल्स।',
       heroHeadline: 'कॉपी करें। बनाएं। व्यक्त करें।',
       heroSubtitle:
         'हजारों इमोजी, सिंबल, स्टाइलिश टेक्स्ट, गेमिंग निकनेम और क्रिएटिव टूल्स खोजें। एक क्लिक में कॉपी करें और हर जगह अपनी पहचान बनाएं।',
@@ -444,7 +444,7 @@ export const UI_TRANSLATIONS: Record<Language, UITranslations> = {
     home: {
       seoTitle: 'CopyTara – Emojis, Símbolos, Texto Elegante y Conversor Gratis',
       seoDescription:
-        'Copia emojis gratis, corazones, raya (—), grado (°), texto elegante, kaomoji y crea tarjetas digitales en un clic. 24 herramientas online sin registro.',
+        'Copia emojis gratis, corazones, raya (—), grado (°), texto elegante, kaomoji y crea tarjetas digitales en un clic. 27 herramientas online sin registro.',
       heroHeadline: 'Copia. Crea. Exprésate.',
       heroSubtitle:
         'Descubre miles de emojis, símbolos, texto con estilo, apodos para juegos y herramientas creativas. Copia al instante y exprésate en todas partes.',
@@ -569,7 +569,7 @@ export const UI_TRANSLATIONS: Record<Language, UITranslations> = {
     home: {
       seoTitle: 'CopyTara – Emojis, Símbolos, Texto Estiloso e Conversor Grátis',
       seoDescription:
-        'Copie emojis grátis, corações, travessão (—), grau (°), texto estiloso, kaomoji e cartões digitais com um clique. 24 ferramentas online sem cadastro.',
+        'Copie emojis grátis, corações, travessão (—), grau (°), texto estiloso, kaomoji e cartões digitais com um clique. 27 ferramentas online sem cadastro.',
       heroHeadline: 'Copie. Crie. Expresse.',
       heroSubtitle:
         'Descubra milhares de emojis, símbolos, texto estiloso, apelidos para jogos e ferramentas criativas. Copie na hora e expresse-se em qualquer lugar.',
@@ -694,7 +694,7 @@ export const UI_TRANSLATIONS: Record<Language, UITranslations> = {
     home: {
       seoTitle: 'CopyTara – Emoji, Simbol, Teks Keren & Pengubah Huruf Gratis',
       seoDescription:
-        'Salin emoji gratis, simbol hati, em dash (—), derajat (°), teks keren, kaomoji, dan buat kartu ucapan sekali klik. 24 alat online tanpa daftar.',
+        'Salin emoji gratis, simbol hati, em dash (—), derajat (°), teks keren, kaomoji, dan buat kartu ucapan sekali klik. 27 alat online tanpa daftar.',
       heroHeadline: 'Salin. Ciptakan. Ekspresikan.',
       heroSubtitle:
         'Temukan ribuan emoji, simbol, teks bergaya, nickname game, dan alat kreatif. Salin seketika dan ekspresikan diri Anda di mana saja.',
@@ -818,7 +818,7 @@ export const UI_TRANSLATIONS: Record<Language, UITranslations> = {
     },
     home: {
       seoTitle: 'CopyTara – 無料絵文字・記号・ファンシーテキスト・ケース変換ツール',
-      seoDescription: '絵文字、ハート記号、エムダッシュ（—）、度数記号（°）、ファンシーテキスト、顔文字をワンクリックでコピー。24の無料ブラウザツール。',
+      seoDescription: '絵文字、ハート記号、エムダッシュ（—）、度数記号（°）、ファンシーテキスト、顔文字をワンクリックでコピー。27の無料ブラウザツール。',
       heroHeadline: 'コピー。作成。表現。',
       heroSubtitle: '何千もの絵文字、記号、スタイリッシュなテキスト、ゲームのニックネームを発見。ワンクリックでコピーしてどこでも表現。',
       heroSearchPlaceholder: '絵文字、ハート記号、フォント、顔文字を検索...',
@@ -939,7 +939,7 @@ export const UI_TRANSLATIONS: Record<Language, UITranslations> = {
     },
     home: {
       seoTitle: 'CopyTara – 免费表情符号、符号、花体字与大小写转换工具',
-      seoDescription: '一键复制免费表情符号、爱心符号、破折号（—）、度数符号（°）、花体字、颜文字及贺卡。24个免注册网页工具。',
+      seoDescription: '一键复制免费表情符号、爱心符号、破折号（—）、度数符号（°）、花体字、颜文字及贺卡。27个免注册网页工具。',
       heroHeadline: '复制。创作。表达。',
       heroSubtitle: '发现成千上万的表情符号、符号、时尚文本和游戏昵称。一键复制，随时随地展现自我。',
       heroSearchPlaceholder: '搜索表情符号、爱心符号、炫酷字体、颜文字...',
@@ -1060,7 +1060,7 @@ export const UI_TRANSLATIONS: Record<Language, UITranslations> = {
     },
     home: {
       seoTitle: 'CopyTara – Émojis, Symboles, Texte Stylé & Convertisseur Gratuits',
-      seoDescription: 'Copiez gratuitement émojis, cœurs, tiret cadratin (—), symbole degré (°), texte stylé et kaomojis. 24 outils en ligne sans inscription.',
+      seoDescription: 'Copiez gratuitement émojis, cœurs, tiret cadratin (—), symbole degré (°), texte stylé et kaomojis. 27 outils en ligne sans inscription.',
       heroHeadline: 'Copiez. Créez. Exprimez.',
       heroSubtitle: 'Découvrez des milliers d’émojis, symboles, textes stylés et pseudos de jeux. Copiez instantanément.',
       heroSearchPlaceholder: 'Rechercher émojis, symboles de cœur, polices...',
@@ -1181,7 +1181,7 @@ export const UI_TRANSLATIONS: Record<Language, UITranslations> = {
     },
     home: {
       seoTitle: 'CopyTara – Kostenlose Emojis, Symbole, Schöner Text & Konverter',
-      seoDescription: 'Kostenlos Emojis, Herzen, Geviertstrich (—), Grad-Zeichen (°), schönen Text und Kaomojis kopieren. 24 Gratis-Webtools.',
+      seoDescription: 'Kostenlos Emojis, Herzen, Geviertstrich (—), Grad-Zeichen (°), schönen Text und Kaomojis kopieren. 27 Gratis-Webtools.',
       heroHeadline: 'Kopieren. Erstellen. Ausdrücken.',
       heroSubtitle: 'Entdecken Sie Tausende von Emojis, Symbolen, stilvollen Texten und Gaming-Namen. Sofort kopieren und ausdrücken.',
       heroSearchPlaceholder: 'Emojis, Herz-Symbole, coole Fonts suchen...',
@@ -1423,7 +1423,7 @@ export const UI_TRANSLATIONS: Record<Language, UITranslations> = {
     },
     home: {
       seoTitle: 'CopyTara – Emoji, Simboli, Testo Stilizzato & Convertitore Gratuiti',
-      seoDescription: 'Copia gratis emoji, cuori, trattini (—), gradi (°), testo stilizzato e kaomoji. 24 strumenti online senza registrazione.',
+      seoDescription: 'Copia gratis emoji, cuori, trattini (—), gradi (°), testo stilizzato e kaomoji. 27 strumenti online senza registrazione.',
       heroHeadline: 'Copia. Crea. Esprimi.',
       heroSubtitle: 'Scopri migliaia di emoji, simboli, testi stilizzati e nickname da gioco. Copia all\'istante.',
       heroSearchPlaceholder: 'Cerca emoji, simboli cuore, font...',
@@ -1544,7 +1544,7 @@ export const UI_TRANSLATIONS: Record<Language, UITranslations> = {
     },
     home: {
       seoTitle: 'CopyTara – Бесплатные эмодзи, символы, красивый текст и конвертер',
-      seoDescription: 'Копируйте бесплатно эмодзи, сердца, тире (—), градусы (°), красивый текст и каомодзи. 24 бесплатных онлайн-инструмента.',
+      seoDescription: 'Копируйте бесплатно эмодзи, сердца, тире (—), градусы (°), красивый текст и каомодзи. 27 бесплатных онлайн-инструмента.',
       heroHeadline: 'Копируй. Создавай. Выражай.',
       heroSubtitle: 'Откройте тысячи эмодзи, символов, стильных текстов и игровых никнеймов. Копируйте мгновенно.',
       heroSearchPlaceholder: 'Поиск эмодзи, символов сердца, шрифтов...',

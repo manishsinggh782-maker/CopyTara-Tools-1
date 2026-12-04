@@ -1,5 +1,5 @@
 import React from 'react';
-import { Language } from '@/lib/i18n/languages';
+import { LANGUAGE_META, Language } from '@/lib/i18n/languages';
 import { Header } from './Header';
 import { Footer } from './Footer';
 import { SearchModal } from './SearchModal';
@@ -11,8 +11,16 @@ interface SiteShellProps {
 }
 
 export function SiteShell({ lang, useLangPrefix = false, children }: SiteShellProps) {
+  const dir = LANGUAGE_META[lang].dir;
+  const langSyncScript = `try{document.documentElement.lang=${JSON.stringify(lang)};document.documentElement.dir=${JSON.stringify(dir)};}catch(e){}`;
+
   return (
-    <div className="flex min-h-screen flex-col bg-[#FAFAFB] text-zinc-950 dark:bg-[#09090B] dark:text-zinc-50">
+    <div
+      lang={lang}
+      dir={dir}
+      className="flex min-h-screen flex-col bg-[#FAFAFB] text-zinc-950 dark:bg-[#09090B] dark:text-zinc-50"
+    >
+      <script dangerouslySetInnerHTML={{ __html: langSyncScript }} />
       <a
         href="#main-content"
         className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-indigo-600 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"

@@ -131,6 +131,30 @@ const FAQ_DATA: FaqItem[] = [
     relatedSlug: 'greeting-card-maker',
   },
   {
+    id: 'teacher-worksheet-maker',
+    category: 'utilities',
+    question: 'How does the Teacher Worksheet Maker create printable A4 PDFs and answer keys?',
+    answer:
+      'The Teacher Worksheet & Print Studio builds randomized Math, English grammar/vocabulary, Hindi Varnamala/Matra, handwriting tracing sheets, and puzzles right inside your browser. You can customize difficulty, toggle instant Answer Keys, save drafts locally via LocalStorage, and print or export A4/Letter PDFs with zero watermark.',
+    relatedSlug: 'teacher-worksheet-maker',
+  },
+  {
+    id: 'digital-coloring-book',
+    category: 'utilities',
+    question: 'Are photos converted to coloring pages uploaded to any server?',
+    answer:
+      'No. Both our 40+ curated coloring templates and the Photo-to-Line-Art converter in the Digital Coloring Book Studio run 100% offline in your browser Canvas engine. Your photos and colored artworks are saved locally via IndexedDB and never leave your device.',
+    relatedSlug: 'digital-coloring-book',
+  },
+  {
+    id: 'word-puzzle-games',
+    category: 'text',
+    question: 'What can I create with Word Puzzle Games?',
+    answer:
+      'You can play daily challenges or generate custom printable Word Search grids, Crossword sheets, and Anagram scrambles with auto-generated solution keys—ideal for classrooms, family nights, or brain training.',
+    relatedSlug: 'word-puzzle-games',
+  },
+  {
     id: 'localstorage-clearing',
     category: 'storage',
     question: 'Where are my Favorites and Recently Copied items stored, and how do I clear them?',
@@ -242,7 +266,7 @@ export function FaqView({
           Frequently Asked Questions
         </h1>
         <p className="mt-3 text-base leading-relaxed text-zinc-600 sm:text-lg dark:text-zinc-300">
-          Everything you need to know about our 24 free creative tools, zero-server upload privacy model, Unicode formatting, and hardware utilities.
+          Everything you need to know about our 27 free creative tools, zero-server upload privacy model, Unicode formatting, printable studio utilities, and hardware testers.
         </p>
       </header>
 

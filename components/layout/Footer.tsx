@@ -206,7 +206,7 @@ export function Footer({ lang, useLangPrefix = false }: FooterProps) {
             </ul>
           </div>
 
-          {/* Column 5: Company & Legal (7 items) */}
+          {/* Column 5: Company & Legal (8 items) */}
           <div>
             <h3 className="text-sm font-semibold text-zinc-950 dark:text-white">
               {t.footer.colCompany}
@@ -240,6 +240,11 @@ export function Footer({ lang, useLangPrefix = false }: FooterProps) {
               <li>
                 <Link href={href('cookies-policy')} className="hover:text-zinc-950 dark:hover:text-white">
                   {t.footer.cookies}
+                </Link>
+              </li>
+              <li>
+                <Link href={href('disclaimer')} className="hover:text-zinc-950 dark:hover:text-white">
+                  {t.footer.disclaimer}
                 </Link>
               </li>
               <li>

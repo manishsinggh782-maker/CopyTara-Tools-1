@@ -32,7 +32,7 @@ export interface HomeExtraCopy {
 
 export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
   en: {
-    heroBadge: 'CopyTara · PDFTara · 24 Free Browser Tools',
+    heroBadge: 'CopyTara · PDFTara · 27 Free Browser Tools',
     bannerEyebrow: 'Instant Creative Studio',
     bannerHeadline: 'One Click to Copy. Zero Sign-Up.',
     bannerCta: 'Try — ° ™',
@@ -55,7 +55,7 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
       'One-click copy for hard-to-type writing, weather, legal, and currency glyphs used daily across the US, UK, and Canada.',
     keyboardCardCta: 'Open Full Symbol & Shortcut Lookup',
     whyUseBody:
-      'Instead of juggling cluttered pages just to copy an em dash, degree symbol, heart, format a bio, or send a greeting card, CopyTara brings 24 focused creative and writing utilities into one fast, accessible workspace.',
+      'Instead of juggling cluttered pages just to copy an em dash, degree symbol, heart, format a bio, generate worksheets, or send a greeting card, CopyTara brings 27 focused creative and writing utilities into one fast, accessible workspace.',
     howWorksSteps: [
       'Search or pick a category—emojis, keyboard symbols, case converter, kaomoji, or generators.',
       'Customize or click any character to copy straight to your clipboard.',
@@ -63,14 +63,14 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
     ],
     featuresList: [
       'Instant client-side clipboard, converters & generators',
-      'Private LocalStorage favorites & history',
-      'Available in English, Hindi, Spanish, Portuguese & Indonesian',
+      'Private LocalStorage & IndexedDB favorites and drafts',
+      'Available in 12 languages including English, Hindi, Spanish, French, German & Arabic',
       'Mobile-first touch targets & light/dark theme toggle',
     ],
     faqs: [
       {
         q: 'Are all CopyTara tools free to use without registration?',
-        a: 'Yes. Every emoji explorer, symbol library, keyboard glyph picker, text case converter, font generator, bio maker, and simulator on CopyTara is free and runs directly in your browser without creating an account.',
+        a: 'Yes. Every emoji explorer, symbol library, keyboard glyph picker, text case converter, font generator, worksheet maker, coloring studio, and simulator on CopyTara is free and runs directly in your browser without creating an account.',
       },
       {
         q: 'How does CopyTara handle my favorites and recently copied items?',
@@ -88,10 +88,10 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
     seoArticleP1:
       'Digital expression relies on small visual cues—an expressive emoji reaction, a clean editorial em dash (—), a degree sign (°), a trademark mark (™), or properly capitalized Title Case text. CopyTara brings these everyday building blocks together under the PDFTara utility suite with zero logins and zero clutter.',
     seoArticleP2:
-      'Because every generator, text cleaner, and symbol library processes directly inside your web browser, you get immediate results across desktop, tablet, and mobile devices. Bookmark your favorite characters, switch seamlessly between five supported languages, and toggle light or dark mode anytime.',
+      'Because every generator, text cleaner, and symbol library processes directly inside your web browser, you get immediate results across desktop, tablet, and mobile devices. Bookmark your favorite characters, switch seamlessly between twelve supported languages, and toggle light or dark mode anytime.',
   },
   ja: {
-    heroBadge: 'CopyTara · PDFTara · 24の無料ブラウザツール',
+    heroBadge: 'CopyTara · PDFTara · 27の無料ブラウザツール',
     bannerEyebrow: 'インスタントクリエイティブスタジオ',
     bannerHeadline: 'ワンクリックコピー。登録不要。',
     bannerCta: '試す — ° ™',
@@ -112,7 +112,7 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
     },
     keyboardCardDesc: '米国・英国・カナダで日常的に使用される、入力しにくい文字、天気、法律、通貨グリフのワンクリックコピー。',
     keyboardCardCta: 'すべての記号とショートカットを見る',
-    whyUseBody: 'エムダッシュ、度数記号、ハートのコピーやバイオの作成、カードの送信のために複雑なページを行き来する代わりに、CopyTaraは24の必須クリエイティブツールを高速でアクセシブルなワークスペースに統合します。',
+    whyUseBody: 'エムダッシュ、度数記号、ハートのコピーやバイオの作成、カードの送信のために複雑なページを行き来する代わりに、CopyTaraは27の必須クリエイティブツールを高速でアクセシブルなワークスペースに統合します。',
     howWorksSteps: [
       '絵文字、キーボード記号、ケース変換、顔文字、ジェネレーターからカテゴリを検索または選択。',
       '任意の文字をクリックまたはカスタマイズして、クリップボードに直接コピー。',
@@ -121,7 +121,7 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
     featuresList: [
       'インスタントなクライアントサイドのクリップボード・変換・生成',
       'LocalStorageによるプライベートなお気に入り・履歴',
-      '英語、ヒンディー語、スペイン語、ポルトガル語、インドネシア語、日本語など9言語に対応',
+      '英語、ヒンディー語、スペイン語、ポルトガル語、日本語など12言語に対応',
       'モバイルファーストのタッチターゲットとライト/ダークテーマ切替',
     ],
     faqs: [
@@ -146,7 +146,7 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
     seoArticleP2: 'すべてのジェネレーター、テキストクリーナー、記号ライブラリはWebブラウザ内で直接処理されるため、デスクトップ、タブレット、モバイルデバイスで即座に結果を得ることができます。',
   },
   zh: {
-    heroBadge: 'CopyTara · PDFTara · 24个免费浏览器工具',
+    heroBadge: 'CopyTara · PDFTara · 27个免费浏览器工具',
     bannerEyebrow: '即时创意工作室',
     bannerHeadline: '一键复制。免注册。',
     bannerCta: '试用 — ° ™',
@@ -167,7 +167,7 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
     },
     keyboardCardDesc: '一键复制美、英、加等地日常使用的难输入写作、天气、法律和货币符号。',
     keyboardCardCta: '打开完整符号与快捷方式查询',
-    whyUseBody: '无需在繁琐的页面间切换来复制破折号、度数符号、爱心、排版简介或发送贺卡，CopyTara将24个专注于创意和写作的实用工具汇聚到一个快速、无障碍的工作区中。',
+    whyUseBody: '无需在繁琐的页面间切换来复制破折号、度数符号、爱心、排版简介或发送贺卡，CopyTara将27个专注于创意和写作的实用工具汇聚到一个快速、无障碍的工作区中。',
     howWorksSteps: [
       '搜索或选择类别——表情符号、键盘符号、大小写转换器、颜文字或生成器。',
       '自定义或点击任意字符，直接复制到剪贴板。',
@@ -176,7 +176,7 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
     featuresList: [
       '即时客户端剪贴板、转换器与生成器',
       '私密 LocalStorage 收藏夹与历史记录',
-      '支持英语、印地语、西班牙语、葡萄牙语、印尼语、日语、中文、法语和德语',
+      '支持英语、印地语、西班牙语、葡萄牙语、日语、中文、法语、德语等12种语言',
       '移动优先的触摸目标与浅色/深色主题切换',
     ],
     faqs: [
@@ -201,7 +201,7 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
     seoArticleP2: '由于每个生成器、文本清理器和符号库都在您的网页浏览器中直接处理，您可以在桌面、平板电脑和移动设备上获得即时的结果。',
   },
   fr: {
-    heroBadge: 'CopyTara · PDFTara · 24 Outils Gratuits',
+    heroBadge: 'CopyTara · PDFTara · 27 Outils Gratuits',
     bannerEyebrow: 'Studio Créatif Instantané',
     bannerHeadline: 'Un clic pour copier. Sans inscription.',
     bannerCta: 'Essayer — ° ™',
@@ -222,7 +222,7 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
     },
     keyboardCardDesc: 'Copie en un clic pour les caractères difficiles, météo, juridiques et monétaires utilisés aux USA, UK et Canada.',
     keyboardCardCta: 'Ouvrir le Catalogue Complet',
-    whyUseBody: 'Fini de jongler entre des pages encombrées pour copier un tiret, un degré, un cœur ou créer une carte de vœux : CopyTara rassemble 24 outils créatifs dans un espace rapide et accessible.',
+    whyUseBody: 'Fini de jongler entre des pages encombrées pour copier un tiret, un degré, un cœur ou créer une carte de vœux : CopyTara rassemble 27 outils créatifs dans un espace rapide et accessible.',
     howWorksSteps: [
       'Recherchez ou choisissez une catégorie : émojis, symboles, convertisseur de casse, kaomoji ou générateurs.',
       'Personnalisez ou cliquez sur n’importe quel caractère pour le copier dans le presse-papiers.',
@@ -231,7 +231,7 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
     featuresList: [
       'Presse-papiers, convertisseurs et générateurs côté client',
       'Favoris et historique privés dans LocalStorage',
-      'Disponible en 9 langues dont français, anglais, espagnol',
+      'Disponible en 12 langues dont français, anglais, espagnol, allemand',
       'Design mobile-first et bascule mode clair/sombre',
     ],
     faqs: [
@@ -256,7 +256,7 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
     seoArticleP2: 'Chaque générateur s’exécutant directement dans votre navigateur, vous obtenez des résultats immédiats sur bureau, tablette et mobile.',
   },
   de: {
-    heroBadge: 'CopyTara · PDFTara · 24 Kostenlose Browser-Tools',
+    heroBadge: 'CopyTara · PDFTara · 27 Kostenlose Browser-Tools',
     bannerEyebrow: 'Sofortiges Kreativ-Studio',
     bannerHeadline: 'Ein Klick zum Kopieren. Ohne Registrierung.',
     bannerCta: 'Testen — ° ™',
@@ -277,7 +277,7 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
     },
     keyboardCardDesc: 'Ein-Klick-Kopie für schwer zu tippende Schreib-, Wetter-, Rechts- und Währungssymbole.',
     keyboardCardCta: 'Vollständige Symbol- und Shortcut-Übersicht öffnen',
-    whyUseBody: 'Anstatt sich durch überladene Seiten zu klicken, um einen Geviertstrich, ein Grad-Zeichen oder ein Herz zu kopieren, vereint CopyTara 24 fokussierte Kreativ- und Schreibwerkzeuge in einem schnellen Arbeitsbereich.',
+    whyUseBody: 'Anstatt sich durch überladene Seiten zu klicken, um einen Geviertstrich, ein Grad-Zeichen oder ein Herz zu kopieren, vereint CopyTara 27 fokussierte Kreativ- und Schreibwerkzeuge in einem schnellen Arbeitsbereich.',
     howWorksSteps: [
       'Kategorie suchen oder auswählen – Emojis, Tastatursymbole, Fallkonverter, Kaomojis oder Generatoren.',
       'Beliebiges Zeichen anpassen oder anklicken, um es direkt in die Zwischenablage zu kopieren.',
@@ -286,7 +286,7 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
     featuresList: [
       'Sofortige clientseitige Zwischenablage, Konverter & Generatoren',
       'Private LocalStorage-Favoriten & Verlauf',
-      'Verfügbar in 9 Sprachen inklusive Deutsch, Englisch, Spanisch',
+      'Verfügbar in 12 Sprachen inklusive Deutsch, Englisch, Spanisch, Französisch',
       'Mobile-First Touch-Ziele & Hell/Dunkel-Modus Umschalter',
     ],
     faqs: [
@@ -311,7 +311,7 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
     seoArticleP2: 'Da jeder Generator direkt in Ihrem Webbrowser arbeitet, erhalten Sie sofortige Ergebnisse auf Desktop, Tablet und Mobilgeräten.',
   },
   hi: {
-    heroBadge: 'CopyTara · PDFTara · 24 मुफ्त ऑनलाइन टूल्स',
+    heroBadge: 'CopyTara · PDFTara · 27 मुफ्त ऑनलाइन टूल्स',
     bannerEyebrow: 'इंस्टेंट क्रिएटिव स्टूडियो',
     bannerHeadline: 'एक क्लिक में कॉपी। बिना लॉगिन।',
     bannerCta: 'आज़माएं — ° ™',
@@ -334,7 +334,7 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
       'एम डैश (—), डिग्री (°), ट्रेडमार्क (™ © ®), पाउंड (£), यूरो (€) और भिन्न चिह्नों को 1 क्लिक में कॉपी करें।',
     keyboardCardCta: 'पूरा सिंबल और शॉर्टकट टूल खोलें',
     whyUseBody:
-      'एम डैश, डिग्री सिंबल, दिल का चिह्न, ग्रीटिंग कार्ड या केस बदलने के लिए अलग-अलग साइट्स खोलने के बजाय, CopyTara एक ही तेज और साफ प्लेटफॉर्म पर 24 मुफ्त टूल्स देता है।',
+      'एम डैश, डिग्री सिंबल, दिल का चिह्न, ग्रीटिंग कार्ड, वर्कशीट या केस बदलने के लिए अलग-अलग साइट्स खोलने के बजाय, CopyTara एक ही तेज और साफ प्लेटफॉर्म पर 27 मुफ्त टूल्स देता है।',
     howWorksSteps: [
       'इमोजी, कीबोर्ड सिंबल, केस कन्वर्टर, ग्रीटिंग कार्ड, काओमोजी या नाम जेनरेटर श्रेणी चुनें या खोजें।',
       'अपना टेक्स्ट लिखें या किसी भी सिंबल पर क्लिक करके तुरंत क्लिपबोर्ड में कॉपी करें।',
@@ -342,14 +342,14 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
     ],
     featuresList: [
       'ब्राउज़र में तुरंत चलने वाले कॉपी, कन्वर्टर और जेनरेटर टूल्स',
-      'LocalStorage में सुरक्षित पसंदीदा और इतिहास',
-      'English, हिन्दी, Español, Português और Indonesia में उपलब्ध',
+      'LocalStorage और IndexedDB में सुरक्षित पसंदीदा और ड्राफ्ट',
+      'हिन्दी, English, Español, Français, Deutsch, العربية सहित 12 भाषाओं में उपलब्ध',
       'मोबाइल-फ्रेंडली डिज़ाइन और लाइट/डार्क मोड सपोर्ट',
     ],
     faqs: [
       {
         q: 'क्या CopyTara के सभी टूल्स बिना रजिस्ट्रेशन के मुफ्त हैं?',
-        a: 'हाँ। CopyTara के सभी 24 इमोजी, सिंबल, ग्रीटिंग कार्ड, केस कन्वर्टर, फैंसी टेक्स्ट, बायो मेकर और स्पीड सिम्युलेटर पूरी तरह मुफ्त हैं और बिना लॉगिन ब्राउज़र में चलते हैं।',
+        a: 'हाँ। CopyTara के सभी 27 इमोजी, सिंबल, ग्रीटिंग कार्ड, टीचर वर्कशीट मेकर, कलरिंग बुक, केस कन्वर्टर, फैंसी टेक्स्ट, बायो मेकर और स्पीड सिम्युलेटर पूरी तरह मुफ्त हैं और बिना लॉगिन ब्राउज़र में चलते हैं।',
       },
       {
         q: 'क्या मेरा डेटा या कॉपी किए गए आइटम सर्वर पर भेजे जाते हैं?',
@@ -370,7 +370,7 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
       'चूँकि हर जेनरेटर, टेक्स्ट क्लीनर और सिंबल लाइब्रेरी सीधे आपके ब्राउज़र में चलती है, आपको मोबाइल और डेस्कटॉप दोनों पर तुरंत परिणाम मिलते हैं। अपनी भाषा चुनें और लाइट या डार्क मोड का आनंद लें।',
   },
   es: {
-    heroBadge: 'CopyTara · PDFTara · 24 Herramientas Gratis',
+    heroBadge: 'CopyTara · PDFTara · 27 Herramientas Gratis',
     bannerEyebrow: 'Estudio Creativo Instantáneo',
     bannerHeadline: 'Copia en 1 Clic. Sin Registro.',
     bannerCta: 'Probar — ° ™',
@@ -393,7 +393,7 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
       'Copia en un clic símbolos difíciles de escribir como raya (—), grado (°), marca (™ © ®), monedas y fracciones.',
     keyboardCardCta: 'Abrir Buscador Completo de Símbolos',
     whyUseBody:
-      'En lugar de abrir mil páginas para copiar una raya, el signo de grado, un corazón o crear una tarjeta, CopyTara reúne 24 herramientas gratuitas en un solo espacio rápido.',
+      'En lugar de abrir mil páginas para copiar una raya, el signo de grado, un corazón o crear una tarjeta, CopyTara reúne 27 herramientas gratuitas en un solo espacio rápido.',
     howWorksSteps: [
       'Busca o elige una categoría: emojis, símbolos de teclado, conversor de texto, tarjetas digitales o generadores.',
       'Personaliza o haz clic en cualquier carácter para copiarlo al portapapeles.',
@@ -402,13 +402,13 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
     featuresList: [
       'Portapapeles, conversores y generadores instantáneos en el navegador',
       'Favoritos e historial privados en LocalStorage',
-      'Disponible en inglés, español, hindi, portugués e indonesio',
+      'Disponible en 12 idiomas incluyendo español, inglés, portugués y francés',
       'Diseño adaptado a móviles con modo claro y oscuro',
     ],
     faqs: [
       {
         q: '¿Todas las herramientas de CopyTara son gratis y sin registro?',
-        a: 'Sí. Todas las 24 utilidades de emojis, símbolos, fuentes, tarjetas digitales, conversor de texto y apodos funcionan gratis en tu navegador sin crear cuenta.',
+        a: 'Sí. Todas las 27 utilidades de emojis, símbolos, fuentes, tarjetas digitales, fichas escolares, conversor de texto y apodos funcionan gratis en tu navegador sin crear cuenta.',
       },
       {
         q: '¿Cómo guarda CopyTara mis favoritos e historial?',
@@ -429,7 +429,7 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
       'Cada generador, limpiador de espacios y buscador de símbolos se ejecuta directamente en tu navegador para darte resultados inmediatos en computadora y móvil.',
   },
   pt: {
-    heroBadge: 'CopyTara · PDFTara · 24 Ferramentas Grátis',
+    heroBadge: 'CopyTara · PDFTara · 27 Ferramentas Grátis',
     bannerEyebrow: 'Estúdio Criativo Instantâneo',
     bannerHeadline: 'Copie em 1 Clique. Sem Cadastro.',
     bannerCta: 'Testar — ° ™',
@@ -452,7 +452,7 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
       'Cópia em um clique para símbolos difíceis de digitar como travessão (—), grau (°), marca (™ © ®), moedas e frações.',
     keyboardCardCta: 'Abrir Lista Completa de Símbolos',
     whyUseBody:
-      'Em vez de abrir vários sites apenas para copiar um travessão, símbolo de grau, coração ou criar cartões, a CopyTara reúne 24 ferramentas gratuitas em um único lugar.',
+      'Em vez de abrir vários sites apenas para copiar um travessão, símbolo de grau, coração ou criar cartões, a CopyTara reúne 27 ferramentas gratuitas em um único lugar.',
     howWorksSteps: [
       'Pesquise ou escolha uma categoria: emojis, símbolos de teclado, conversor de texto, cartões ou geradores.',
       'Personalize ou clique em qualquer caractere para copiar para a área de transferência.',
@@ -461,13 +461,13 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
     featuresList: [
       'Área de transferência, conversores e geradores instantâneos no navegador',
       'Favoritos e histórico privados no LocalStorage',
-      'Disponível em inglês, português, espanhol, hindi e indonésio',
+      'Disponível em 12 idiomas incluindo português, inglês e espanhol',
       'Interface responsiva para celular com tema claro e escuro',
     ],
     faqs: [
       {
         q: 'Todas as ferramentas da CopyTara são gratuitas e sem cadastro?',
-        a: 'Sim. Todas as 24 ferramentas funcionam gratuitamente diretamente no navegador, sem necessidade de conta.',
+        a: 'Sim. Todas as 27 ferramentas funcionam gratuitamente diretamente no navegador, sem necessidade de conta.',
       },
       {
         q: 'Como a CopyTara guarda meus favoritos e itens recentes?',
@@ -485,10 +485,10 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
     seoArticleP1:
       'A expressão digital depende de detalhes visuais: um emoji expressivo, um travessão limpo (—), o símbolo de grau (°), marca registrada (™) ou texto formatado em Title Case. A CopyTara reúne tudo isso sob a suíte PDFTara.',
     seoArticleP2:
-      'Como cada gerador e biblioteca de símbolos roda direto no navegador, você obtém resultados imediatos no celular ou computador com suporte a 5 idiomas.',
+      'Como cada gerador e biblioteca de símbolos roda direto no navegador, você obtém resultados imediatos no celular ou computador com suporte a 12 idiomas.',
   },
   id: {
-    heroBadge: 'CopyTara · PDFTara · 24 Alat Gratis',
+    heroBadge: 'CopyTara · PDFTara · 27 Alat Gratis',
     bannerEyebrow: 'Studio Kreatif Instan',
     bannerHeadline: 'Salin 1 Klik. Tanpa Daftar.',
     bannerCta: 'Coba — ° ™',
@@ -511,7 +511,7 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
       'Salin 1 klik simbol penting yang sulit diketik seperti em dash (—), derajat (°), merek dagang (™ © ®), mata uang, dan pecahan.',
     keyboardCardCta: 'Buka Daftar Lengkap Simbol Keyboard',
     whyUseBody:
-      'Alih-alih membuka banyak situs hanya untuk menyalin em dash, simbol derajat, hati, atau membuat kartu ucapan, CopyTara menghadirkan 24 alat gratis dalam satu ruang kerja cepat.',
+      'Alih-alih membuka banyak situs hanya untuk menyalin em dash, simbol derajat, hati, atau membuat kartu ucapan, CopyTara menghadirkan 27 alat gratis dalam satu ruang kerja cepat.',
     howWorksSteps: [
       'Cari atau pilih kategori: emoji, simbol keyboard, pengubah huruf, pembuat kartu, kaomoji, atau generator nama.',
       'Sesuaikan atau klik karakter apa saja untuk langsung menyalin ke clipboard.',
@@ -520,13 +520,13 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
     featuresList: [
       'Clipboard, konverter, dan generator instan langsung di browser',
       'Favorit & riwayat tersimpan pribadi di LocalStorage',
-      'Tersedia dalam bahasa Inggris, Indonesia, Hindi, Spanyol & Portugis',
+      'Tersedia dalam 12 bahasa termasuk Indonesia, Inggris, Hindi & Spanyol',
       'Desain ramah ponsel dengan mode terang dan gelap',
     ],
     faqs: [
       {
         q: 'Apakah semua alat di CopyTara gratis tanpa pendaftaran?',
-        a: 'Ya. Semua 24 alat emoji, simbol, pembuat kartu ucapan, pengubah huruf, teks keren, pembuat bio, dan simulator berjalan gratis di browser tanpa akun.',
+        a: 'Ya. Semua 27 alat emoji, simbol, pembuat kartu ucapan, lembar kerja guru, pengubah huruf, teks keren, dan simulator berjalan gratis di browser tanpa akun.',
       },
       {
         q: 'Bagaimana CopyTara menyimpan favorit dan riwayat salinan saya?',
@@ -544,10 +544,10 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
     seoArticleP1:
       'Ekspresi digital modern bergantung pada detail visual yang rapi—emoji ekspresif, tanda em dash (—), simbol derajat (°), merek dagang (™), hingga kapitalisasi Title Case yang tepat. CopyTara menyatukan semuanya di bawah PDFTara tanpa login.',
     seoArticleP2:
-      'Karena seluruh generator, pembersih spasi, dan pustaka simbol diproses langsung di browser Anda, hasilnya instan di desktop maupun ponsel dengan dukungan lima bahasa.',
+      'Karena seluruh generator, pembersih spasi, dan pustaka simbol diproses langsung di browser Anda, hasilnya instan di desktop maupun ponsel dengan dukungan dua belas bahasa.',
   },
   ar: {
-    heroBadge: 'CopyTara · PDFTara · 24 أداة مجانية في المتصفح',
+    heroBadge: 'CopyTara · PDFTara · 27 أداة مجانية في المتصفح',
     bannerEyebrow: 'استوديو إبداعي فوري',
     bannerHeadline: 'انقر للنسخ. بدون تسجيل.',
     bannerCta: 'تجربة — ° ™',
@@ -568,7 +568,7 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
     },
     keyboardCardDesc: 'نسخ بضغطة واحدة للرموز الصعبة، الطقس، القانون، وعلامات العملات المستخدمة يومياً.',
     keyboardCardCta: 'فتح دليل الرموز والاختصارات الكامل',
-    whyUseBody: 'يجمع CopyTara 24 أداة إبداعية وكتابية في مساحة عمل واحدة سريعة وسهلة الوصول.',
+    whyUseBody: 'يجمع CopyTara 27 أداة إبداعية وكتابية في مساحة عمل واحدة سريعة وسهلة الوصول.',
     howWorksSteps: [
       'ابحث أو اختر فئة—الرموز التعبيرية، رموز لوحة المفاتيح، أو المولدات.',
       'قم بتخصيص أو النقر على أي حرف للنسخ مباشرة إلى الحافظة.',
@@ -602,7 +602,7 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
     seoArticleP2: 'نظرًا لأن كل مولد ومنظف نصوص يتم معالجته مباشرة داخل متصفح الويب الخاص بك، فأنت تحصل على نتائج فورية.',
   },
   it: {
-    heroBadge: 'CopyTara · PDFTara · 24 Strumenti Browser Gratuiti',
+    heroBadge: 'CopyTara · PDFTara · 27 Strumenti Browser Gratuiti',
     bannerEyebrow: 'Studio Creativo Istantaneo',
     bannerHeadline: 'Un clic per copiare. Nessuna registrazione.',
     bannerCta: 'Prova — ° ™',
@@ -623,7 +623,7 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
     },
     keyboardCardDesc: 'Copia in un clic per caratteri difficili da digitare, meteo, legali e valute.',
     keyboardCardCta: 'Apri Catalogo Completo Simboli',
-    whyUseBody: 'CopyTara riunisce 24 strumenti creativi in un unico spazio di lavoro veloce.',
+    whyUseBody: 'CopyTara riunisce 27 strumenti creativi in un unico spazio di lavoro veloce.',
     howWorksSteps: [
       'Cerca o scegli una categoria: emoji, simboli, convertitore o generatori.',
       'Personalizza o clicca su qualsiasi carattere per copiarlo negli appunti.',
@@ -657,7 +657,7 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
     seoArticleP2: 'Poiché ogni generatore viene elaborato direttamente nel tuo browser, ottieni risultati immediati su desktop e mobile.',
   },
   ru: {
-    heroBadge: 'CopyTara · PDFTara · 24 Бесплатных Инструмента',
+    heroBadge: 'CopyTara · PDFTara · 27 Бесплатных Инструмента',
     bannerEyebrow: 'Мгновенная Творческая Студия',
     bannerHeadline: 'Один клик для копирования. Без регистрации.',
     bannerCta: 'Попробовать — ° ™',
@@ -678,7 +678,7 @@ export const HOME_EXTRA_COPY: Record<string, HomeExtraCopy> = {
     },
     keyboardCardDesc: 'Копирование в один клик для труднодоступных символов, знаков погоды и валют.',
     keyboardCardCta: 'Открыть Полный Каталог Символов',
-    whyUseBody: 'CopyTara объединяет 24 полезных творческих инструмента в одном быстром рабочем пространстве.',
+    whyUseBody: 'CopyTara объединяет 27 полезных творческих инструмента в одном быстром рабочем пространстве.',
     howWorksSteps: [
       'Найдите или выберите категорию: эмодзи, символы клавиатуры или генераторы.',
       'Нажмите на любой символ для копирования прямо в буфер обмена.',
@@ -736,64 +736,64 @@ export const ABOUT_COPY: Record<string, AboutPageCopy> = {
   en: {
     h1: 'About CopyTara',
     subtitle:
-      'CopyTara is a free creative online platform providing emoji, symbols, Unicode characters, fancy text, nickname ideas, social bio formatting, and browser-based creative utilities.',
+      'CopyTara is a free creative and educational browser platform offering 27 instant tools including emojis, Unicode symbols, fancy text, printable teacher worksheets, a digital coloring studio, word puzzles, and hardware testers.',
     missionTitle: 'Our Mission',
     missionBody:
-      'Help people express themselves digitally through simple, accessible, and genuinely useful creative tools—with zero registration walls and fast browser execution.',
+      'Help creators, educators, students, writers, and developers express ideas digitally through simple, accessible, and genuinely useful browser tools—with zero registration walls.',
     visionTitle: 'Our Vision',
     visionBody:
-      'To maintain a calm, dependable digital toolkit under the PDFTara ecosystem where everyday creators, gamers, writers, and developers find clean Unicode utilities in seconds.',
+      'To maintain a calm, privacy-first digital toolkit under the PDFTara ecosystem where everyday creators, teachers, gamers, and writers find dependable utilities in seconds.',
     offersTitle: 'What CopyTara Offers',
     offersList: [
       'Heart Symbols, Aesthetic Symbols, Arrows & Unicode Reference Explorer',
       'Em Dash (—), Degree (°), Trademark (™ © ®), Currency & Fractions Lookup',
-      'Text Case Converter & Space Cleaner with live word and reading-time counters',
-      'Searchable Emoji Explorer with Unicode code points and combinations',
-      '25+ live Unicode Fancy Text styles with instant copy and export',
-      'Gaming, Discord, and Roblox nickname idea generators',
-      'Instagram Bio Maker with 150-character live preview and dividers',
-      'Invisible Unicode text generator and Virtual Car Speed Simulator',
+      'Teacher Worksheet & Print Studio (Math, English, Hindi, Tracing & Answer Keys)',
+      'Digital Coloring Book Studio with 40+ templates and local Photo-to-Line-Art converter',
+      'Word Puzzle Games & Printable Word Search / Crossword Generator',
+      'Animated Greeting Card & Surprise Link Maker for 50+ global occasions',
+      'AI Privacy Scrubber, Speaker Cleaner (165Hz Water Eject) & Hardware Testers',
+      '25+ live Unicode Fancy Text styles, Gaming/Discord/Roblox Nicknames & Bio Makers',
     ],
     privacyTitle: 'Privacy Philosophy',
     privacyBody:
-      'Text transformations, nickname generation, favorites, and recent history run locally in your browser without requiring accounts or uploading input text.',
+      'Text transformations, worksheet generation, coloring conversion, microphone checks, favorites, and drafts run 100% locally in your browser without accounts or server uploads.',
     globalTitle: 'Global Accessibility',
     globalBody:
-      'CopyTara supports English, Hindi, Spanish, Portuguese, and Indonesian with responsive mobile-first layouts and dark mode.',
+      'CopyTara supports 12 languages—English, Hindi, Spanish, Portuguese, Indonesian, Japanese, Chinese, French, German, Arabic (RTL), Italian, and Russian—with dark mode.',
     inclusiveTitle: 'Inclusive Design',
     inclusiveBody:
       'Keyboard shortcuts, high-contrast color pairings, visible focus rings, and reduced-motion support are built across every tool.',
     feedbackTitle: 'Future Development & Feedback',
     feedbackBody:
-      'CopyTara continues to expand with new Unicode datasets, localization refinements, and browser-based creative utilities. Have a suggestion or bug report? Reach out through our contact page.',
+      'CopyTara continues to expand with new Unicode datasets, printable educational templates, and localization refinements. Have a suggestion or bug report? Reach out through our contact page.',
   },
   hi: {
     h1: 'CopyTara के बारे में',
     subtitle:
-      'CopyTara एक मुफ्त ऑनलाइन क्रिएटिव प्लेटफॉर्म है जो इमोजी, सिंबल, यूनिकोड चिह्न, फैंसी टेक्स्ट, गेमिंग निकनेम, केस कन्वर्टर और सोशल बायो टूल्स प्रदान करता है।',
+      'CopyTara एक मुफ्त ऑनलाइन क्रिएटिव और एजुकेशनल प्लेटफॉर्म है जो 27 टूल्स—इमोजी, सिंबल, टीचर वर्कशीट मेकर, डिजिटल कलरिंग बुक, फैंसी टेक्स्ट, गेमिंग निकनेम और बायो टूल्स प्रदान करता है।',
     missionTitle: 'हमारा मिशन',
     missionBody:
       'बिना किसी लॉगिन या जटिल प्रक्रिया के, तेज और आसान ब्राउज़र टूल्स के जरिए लोगों को डिजिटल अभिव्यक्ति में मदद करना।',
     visionTitle: 'हमारी दृष्टि',
     visionBody:
-      'PDFTara इकोसिस्टम के अंतर्गत एक भरोसेमंद डिजिटल टूलकिट प्रदान करना जहाँ लेखक, गेमर, क्रिएटर और डेवलपर सेकंडों में सही यूनिकोड टूल्स पा सकें।',
+      'PDFTara इकोसिस्टम के अंतर्गत एक भरोसेमंद डिजिटल टूलकिट प्रदान करना जहाँ शिक्षक, लेखक, गेमर और क्रिएटर सेकंडों में सही टूल्स पा सकें।',
     offersTitle: 'CopyTara पर उपलब्ध सुविधाएं',
     offersList: [
       'हार्ट सिंबल, एस्थेटिक सिंबल, तीर और यूनिकोड एक्सप्लोरर',
       'एम डैश (—), डिग्री (°), ट्रेडमार्क (™ © ®), मुद्रा और भिन्न चिह्न',
-      'टेक्स्ट केस कन्वर्टर और स्पेस क्लीनर (लाइव शब्द गिनती के साथ)',
-      'यूनिकोड कोड और अर्थ के साथ इमोजी एक्सप्लोरर',
-      '25+ लाइव फैंसी टेक्स्ट फ़ॉन्ट स्टाइल',
+      'टीचर वर्कशीट और प्रिंट स्टूडियो (गणित, अंग्रेजी, हिन्दी, ट्रेसिंग और उत्तर कुंजी)',
+      'डिजिटल कलरिंग बुक और फोटो-टू-लाइन-आर्ट कन्वर्टर',
+      'एनिमेटेड ग्रीटिंग कार्ड मेकर और वर्ड पज़ल गेम्स',
       'गेमिंग, डिस्कॉर्ड और रोब्लॉक्स निकनेम जेनरेटर',
-      '150-अक्षर लाइव प्रीव्यू के साथ इंस्टाग्राम बायो मेकर',
-      'इनविजिबल टेक्स्ट जेनरेटर और वर्चुअल कार स्पीड सिम्युलेटर',
+      '150-अक्षर लाइव प्रीव्यू के साथ इंस्टाग्राम बायो और लिंक्डइन फॉर्मैटर',
+      'AI प्राइवेसी स्क्रबर, स्पीकर क्लीनर और कीबोर्ड/माइक/स्क्रीन टेस्टर',
     ],
     privacyTitle: 'गोपनीयता नीति',
     privacyBody:
-      'टेक्स्ट रूपांतरण, निकनेम निर्माण और पसंदीदा आइटम सीधे आपके ब्राउज़र में चलते हैं और सर्वर पर अपलोड नहीं होते।',
+      'टेक्स्ट रूपांतरण, वर्कशीट निर्माण, कलरिंग फोटो और पसंदीदा आइटम सीधे आपके ब्राउज़र में चलते हैं और सर्वर पर अपलोड नहीं होते।',
     globalTitle: 'बहुभाषी सपोर्ट',
     globalBody:
-      'CopyTara अंग्रेजी, हिंदी, स्पेनिश, पुर्तगाली और इंडोनेशियाई भाषाओं तथा डार्क मोड के साथ उपलब्ध है।',
+      'CopyTara हिन्दी, अंग्रेजी, स्पेनिश, फ्रेंच, जर्मन, अरबी, जापानी और चीनी सहित 12 भाषाओं तथा डार्क मोड के साथ उपलब्ध है।',
     inclusiveTitle: 'सुगम डिज़ाइन',
     inclusiveBody:
       'कीबोर्ड नेविगेशन, उच्च कंट्रास्ट और मोबाइल-अनुकूल इंटरफ़ेस हर टूल में शामिल है।',
@@ -804,30 +804,30 @@ export const ABOUT_COPY: Record<string, AboutPageCopy> = {
   es: {
     h1: 'Sobre CopyTara',
     subtitle:
-      'CopyTara es una plataforma gratuita con 24 utilidades online para copiar emojis, símbolos, caracteres Unicode, texto elegante, tarjetas digitales, apodos y bios sociales.',
+      'CopyTara es una plataforma gratuita con 27 utilidades online para copiar emojis, símbolos, caracteres Unicode, texto elegante, tarjetas digitales, hojas escolares, libro de colorear, apodos y bios sociales.',
     missionTitle: 'Nuestra Misión',
     missionBody:
       'Ayudar a expresarse digitalmente con herramientas rápidas, accesibles y gratuitas directamente en el navegador y sin registros.',
     visionTitle: 'Nuestra Visión',
     visionBody:
-      'Mantener una colección confiable bajo el ecosistema PDFTara donde creadores, jugadores y escritores encuentren utilidades Unicode al instante.',
+      'Mantener una colección confiable bajo el ecosistema PDFTara donde creadores, docentes, jugadores y escritores encuentren utilidades Unicode al instante.',
     offersTitle: 'Qué Ofrece CopyTara',
     offersList: [
       'Símbolos de Corazón, Aesthetic, Flechas y Explorador Unicode',
       'Raya (—), Grado (°), Marca Registrada (™ © ®), Monedas y Fracciones',
-      'Conversor de Mayúsculas y Limpiador de Espacios con contador en vivo',
+      'Creador de Fichas Escolares para Imprimir y Libro de Colorear Digital',
       'Buscador de Emojis con puntos de código Unicode y combinaciones',
-      'Creador de Tarjetas Digitales y Sorpresas para Año Nuevo, Black Friday y Cumpleaños',
+      'Creador de Tarjetas Digitales y Sorpresas para más de 50 ocasiones',
       'Generadores de apodos para Gaming, Discord y Roblox',
-      'Creador de Bio para Instagram con vista previa de 150 caracteres',
-      'Generador de Texto Invisible y Simulador Virtual de Velocidad',
+      'Creador de Bio para Instagram y Formateador de LinkedIn y X',
+      'Limpiador de Altavoces 165Hz, Escáner de Privacidad IA y Pruebas de Hardware',
     ],
     privacyTitle: 'Privacidad Local',
     privacyBody:
-      'Todas las transformaciones y favoritos se procesan localmente en tu navegador mediante LocalStorage.',
+      'Todas las transformaciones y favoritos se procesan localmente en tu navegador mediante LocalStorage e IndexedDB.',
     globalTitle: 'Alcance Global',
     globalBody:
-      'Disponible en inglés, español, hindi, portugués e indonesio con diseño adaptable y modo oscuro.',
+      'Disponible en 12 idiomas incluyendo español, inglés, hindi, portugués, francés y alemán con diseño adaptable y modo oscuro.',
     inclusiveTitle: 'Diseño Inclusivo',
     inclusiveBody:
       'Atajos de teclado, alto contraste y etiquetas accesibles en todas las herramientas.',
@@ -838,30 +838,30 @@ export const ABOUT_COPY: Record<string, AboutPageCopy> = {
   pt: {
     h1: 'Sobre a CopyTara',
     subtitle:
-      'A CopyTara é uma plataforma gratuita com 24 ferramentas online para copiar emojis, símbolos, caracteres Unicode, texto estiloso, cartões digitais, apelidos e bios.',
+      'A CopyTara é uma plataforma gratuita com 27 ferramentas online para copiar emojis, símbolos, caracteres Unicode, texto estiloso, cartões digitais, atividades escolares, apelidos e bios.',
     missionTitle: 'Nossa Missão',
     missionBody:
       'Ajudar na expressão digital por meio de ferramentas simples, rápidas e gratuitas no navegador, sem cadastro.',
     visionTitle: 'Nossa Visão',
     visionBody:
-      'Manter um conjunto confiável de utilitários sob o ecossistema PDFTara para criadores, jogadores e redatores.',
+      'Manter um conjunto confiável de utilitários sob o ecossistema PDFTara para criadores, professores, jogadores e redatores.',
     offersTitle: 'O Que a CopyTara Oferece',
     offersList: [
       'Símbolos de Coração, Aesthetic, Setas e Explorador Unicode',
       'Travessão (—), Grau (°), Marca Registrada (™ © ®), Moedas e Frações',
-      'Conversor de Maiúsculas e Limpador de Espaços em tempo real',
+      'Gerador de Atividades Escolares A4 e Estúdio de Colorir Digital',
       'Buscador de Emojis com códigos Unicode e combinações',
-      'Criador de Cartões Digitais e Surpresas para Ano Novo, Black Friday e Aniversário',
+      'Criador de Cartões Digitais e Surpresas para mais de 50 ocasiões',
       'Geradores de apelidos para Jogos, Discord e Roblox',
-      'Criador de Bio para Instagram com prévia de 150 caracteres',
-      'Texto Invisível e Simulador Virtual de Velocidade',
+      'Criador de Bio para Instagram e Assinatura de E-mail',
+      'Limpeza de Alto-Falante 165Hz, Privacidade IA e Testes de Hardware',
     ],
     privacyTitle: 'Privacidade Local',
     privacyBody:
-      'As transformações de texto e favoritos funcionam localmente no navegador via LocalStorage.',
+      'As transformações de texto e favoritos funcionam localmente no navegador via LocalStorage e IndexedDB.',
     globalTitle: 'Acessibilidade Global',
     globalBody:
-      'Disponível em inglês, português, espanhol, hindi e indonésio com tema claro e escuro.',
+      'Disponível em 12 idiomas incluindo português, inglês, espanhol, hindi e francês com tema claro e escuro.',
     inclusiveTitle: 'Design Inclusivo',
     inclusiveBody:
       'Atalhos de teclado, alto contraste e suporte para leitores de tela em todas as páginas.',
@@ -872,30 +872,30 @@ export const ABOUT_COPY: Record<string, AboutPageCopy> = {
   id: {
     h1: 'Tentang CopyTara',
     subtitle:
-      'CopyTara adalah platform online gratis dengan 24 alat browser untuk menyalin emoji, simbol, kartu ucapan digital, karakter Unicode, teks keren, nickname game, dan bio sosial.',
+      'CopyTara adalah platform online gratis dengan 27 alat browser untuk menyalin emoji, simbol, kartu ucapan digital, lembar kerja guru, buku mewarnai, karakter Unicode, teks keren, nickname game, dan bio sosial.',
     missionTitle: 'Misi Kami',
     missionBody:
       'Membantu ekspresi digital melalui alat kreatif yang cepat, mudah diakses, dan gratis langsung di browser tanpa pendaftaran.',
     visionTitle: 'Visi Kami',
     visionBody:
-      'Menghadirkan rangkaian alat digital tepercaya di bawah ekosistem PDFTara bagi kreator, gamer, penulis, dan pengembang.',
+      'Menghadirkan rangkaian alat digital tepercaya di bawah ekosistem PDFTara bagi kreator, guru, gamer, penulis, dan pengembang.',
     offersTitle: 'Apa yang Ditawarkan CopyTara',
     offersList: [
       'Simbol Hati, Simbol Estetik, Panah & Penjelajah Unicode',
       'Em Dash (—), Derajat (°), Merek Dagang (™ © ®), Mata Uang & Pecahan',
-      'Pengubah Huruf Besar Kecil & Pembersih Spasi dengan penghitung kata langsung',
+      'Pembuat Lembar Kerja Guru A4 & Studio Mewarnai Digital',
       'Pencari Emoji dengan titik kode Unicode dan kombinasi',
-      '25+ gaya Teks Keren Unicode secara langsung',
+      '25+ gaya Teks Keren Unicode & Pembuat Kartu Ucapan Animasi',
       'Generator nickname untuk Game, Discord, dan Roblox',
-      'Pembuat Bio Instagram dengan pratinjau 150 karakter',
-      'Teks Kosong Unicode dan Simulator Kecepatan Mobil Virtual',
+      'Pembuat Bio Instagram, LinkedIn Formatter & Tanda Tangan Email',
+      'Pembersih Speaker 165Hz, AI Privacy Scrubber & Penguji Perangkat',
     ],
     privacyTitle: 'Privasi Lokal',
     privacyBody:
-      'Semua konversi teks dan favorit diproses secara lokal di browser Anda melalui LocalStorage.',
+      'Semua konversi teks, lembar kerja, gambar, dan favorit diproses secara lokal di browser Anda.',
     globalTitle: 'Dukungan Global',
     globalBody:
-      'Tersedia dalam bahasa Inggris, Indonesia, Hindi, Spanyol, dan Portugis lengkap dengan mode gelap.',
+      'Tersedia dalam 12 bahasa termasuk Indonesia, Inggris, Hindi, Spanyol, dan Portugis lengkap dengan mode gelap.',
     inclusiveTitle: 'Desain Inklusif',
     inclusiveBody:
       'Pintasan keyboard, kontras warna jelas, dan label aksesibel tersedia di setiap alat.',
@@ -999,52 +999,122 @@ export interface AllToolsCopy {
 export const ALL_TOOLS_COPY: Record<string, AllToolsCopy> = {
   en: {
     subtitle:
-      'Browse every free copy-paste utility, symbol explorer, keyboard glyph lookup, case converter, nickname generator, and browser tool on CopyTara.',
+      'Browse all 27 free copy-paste utilities, symbol explorers, keyboard glyph lookups, printable worksheet studios, coloring pages, and browser tools on CopyTara.',
     groups: {
       symbols: 'Emojis, Symbols, Keyboard Glyphs & Kaomoji',
       text: 'Fancy Text, Unicode Fonts & Case Converter',
-      generators: 'Nickname & Bio Generators',
-      utilities: 'Creative Browser Utilities',
+      generators: 'Nickname, Bio & Puzzle Generators',
+      utilities: 'Printable Studios, Cards & Browser Utilities',
     },
   },
   hi: {
     subtitle:
-      'CopyTara के सभी 24 मुफ्त कॉपी-पेस्ट टूल्स, सिंबल एक्सप्लोरर, ग्रीटिंग कार्ड मेकर, केस कन्वर्टर, निकनेम जेनरेटर और ब्राउज़र टूल्स देखें।',
+      'CopyTara के सभी 27 मुफ्त कॉपी-पेस्ट टूल्स, सिंबल एक्सप्लोरर, ग्रीटिंग कार्ड मेकर, टीचर वर्कशीट मेकर, कलरिंग बुक, केस कन्वर्टर और ब्राउज़र टूल्स देखें।',
     groups: {
       symbols: 'इमोजी, सिंबल, कीबोर्ड चिह्न और काओमोजी',
       text: 'फैंसी टेक्स्ट, यूनिकोड फ़ॉन्ट और केस कन्वर्टर',
-      generators: 'निकनेम और बायो जेनरेटर',
-      utilities: 'इंटरैक्टिव ब्राउज़र यूटिलिटीज',
+      generators: 'निकनेम, बायो और पज़ल जेनरेटर',
+      utilities: 'प्रिंटेबल स्टूडियो, कार्ड और ब्राउज़र यूटिलिटीज',
     },
   },
   es: {
     subtitle:
-      'Explora todas las herramientas gratuitas de copiar y pegar, buscador de símbolos, conversor de mayúsculas y generadores en CopyTara.',
+      'Explora las 27 herramientas gratuitas de copiar y pegar, buscador de símbolos, fichas escolares, libro de colorear, conversor de mayúsculas y generadores en CopyTara.',
     groups: {
       symbols: 'Emojis, Símbolos, Teclado y Kaomoji',
       text: 'Texto Elegante, Fuentes Unicode y Conversor',
-      generators: 'Generadores de Apodos y Bios',
-      utilities: 'Utilidades Creativas en el Navegador',
+      generators: 'Generadores de Apodos, Bios y Juegos',
+      utilities: 'Estudios Imprimibles y Utilidades Web',
     },
   },
   pt: {
     subtitle:
-      'Explore todas as ferramentas gratuitas de copiar e colar, buscador de símbolos, conversor de texto e geradores na CopyTara.',
+      'Explore todas as 27 ferramentas gratuitas de copiar e colar, buscador de símbolos, atividades escolares, conversor de texto e geradores na CopyTara.',
     groups: {
       symbols: 'Emojis, Símbolos, Teclado e Kaomoji',
       text: 'Texto Estiloso, Fontes Unicode e Conversor',
-      generators: 'Geradores de Nicks e Bios',
-      utilities: 'Utilitários Criativos no Navegador',
+      generators: 'Geradores de Nicks, Bios e Jogos',
+      utilities: 'Estúdios Imprimíveis e Utilitários Web',
     },
   },
   id: {
     subtitle:
-      'Jelajahi semua alat salin tempel gratis, pencari simbol, pengubah huruf, generator nickname, dan utilitas browser di CopyTara.',
+      'Jelajahi semua 27 alat salin tempel gratis, pencari simbol, lembar kerja guru, buku mewarnai, pengubah huruf, dan utilitas browser di CopyTara.',
     groups: {
       symbols: 'Emoji, Simbol, Tombol Keyboard & Kaomoji',
       text: 'Teks Keren, Font Unicode & Pengubah Huruf',
-      generators: 'Generator Nickname & Bio',
-      utilities: 'Utilitas Kreatif Browser',
+      generators: 'Generator Nickname, Bio & Puzzle',
+      utilities: 'Studio Cetak & Utilitas Kreatif Browser',
+    },
+  },
+  ja: {
+    subtitle:
+      'CopyTaraの27の無料コピー＆ペーストツール、記号検索、ワークシート作成、塗り絵スタジオ、テキスト変換、ジェネレーターを一覧で探索できます。',
+    groups: {
+      symbols: '絵文字・記号・キーボード文字・顔文字',
+      text: 'ファンシーテキスト・Unicode・ケース変換',
+      generators: 'ニックネーム・プロフィール・パズル作成',
+      utilities: '印刷スタジオ・カード・ブラウザユーティリティ',
+    },
+  },
+  zh: {
+    subtitle:
+      '浏览 CopyTara 全部 27 款免费在线工具，包含表情符号、特殊符号、教师练习纸生成器、数字填色本、花体字转换与浏览器实用程序。',
+    groups: {
+      symbols: '表情符号、特殊符号、键盘字符与颜文字',
+      text: '花体字、Unicode 字体与大小写转换',
+      generators: '昵称、简介与益智文字生成器',
+      utilities: '打印工作区、贺卡与浏览器实用工具',
+    },
+  },
+  fr: {
+    subtitle:
+      'Parcourez les 27 outils gratuits de CopyTara : émojis, symboles, fiches pédagogiques imprimables, coloriage numérique, texte stylé et utilitaires navigateur.',
+    groups: {
+      symbols: 'Émojis, Symboles, Clavier & Kaomoji',
+      text: 'Texte Stylé, Polices Unicode & Casse',
+      generators: 'Générateurs de Pseudos, Bios & Jeux',
+      utilities: 'Studios Imprimables, Cartes & Utilitaires',
+    },
+  },
+  de: {
+    subtitle:
+      'Entdecken Sie alle 27 kostenlosen CopyTara-Tools: Emojis, Symbole, Arbeitsblatt-Generator, digitales Malbuch, Schrifteffekte und Browser-Dienstprogramme.',
+    groups: {
+      symbols: 'Emojis, Symbole, Tastatur & Kaomoji',
+      text: 'Schöner Text, Unicode-Schriften & Konverter',
+      generators: 'Spitznamen-, Bio- & Rätsel-Generatoren',
+      utilities: 'Druck-Studios, Grußkarten & Browser-Tools',
+    },
+  },
+  ar: {
+    subtitle:
+      'تصفح جميع أدوات CopyTara المجانية البالغ عددها 27 أداة للرموز التعبيرية والنصوص المزخرفة وأوراق العمل والتلوين وأدوات المتصفح.',
+    groups: {
+      symbols: 'الرموز التعبيرية والرموز ولوحة المفاتيح',
+      text: 'النصوص المزخرفة ومحول حالة الأحرف',
+      generators: 'مولدات الألقاب والبايو والألغاز',
+      utilities: 'استوديوهات الطباعة والبطاقات وأدوات المتصفح',
+    },
+  },
+  it: {
+    subtitle:
+      'Esplora tutti i 27 strumenti gratuiti su CopyTara: emoji, simboli, schede didattiche stampabili, libro da colorare, testo stilizzato e utilità browser.',
+    groups: {
+      symbols: 'Emoji, Simboli, Tastiera e Kaomoji',
+      text: 'Testo Stilizzato, Unicode e Maiuscole',
+      generators: 'Generatori di Nickname, Bio e Giochi',
+      utilities: 'Studi Stampabili, Biglietti e Utilità Web',
+    },
+  },
+  ru: {
+    subtitle:
+      'Откройте все 27 бесплатных инструментов CopyTara: эмодзи, символы, генератор рабочих листов, цифровая раскраска, красивый текст и браузерные утилиты.',
+    groups: {
+      symbols: 'Эмодзи, Символы, Клавиатура и Каомодзи',
+      text: 'Красивый Текст, Шрифты Unicode и Регистр',
+      generators: 'Генераторы Никнеймов, Био и Головоломок',
+      utilities: 'Студии Печати, Открытки и Браузерные Утилиты',
     },
   },
 };
@@ -1127,6 +1197,97 @@ export const CONTACT_COPY: Record<string, ContactCopy> = {
     submitLabel: 'Siapkan Pesan',
     directEmailTitle: 'Email Kontak Langsung',
     topicsTitle: 'Topik yang Kami Terima',
+  },
+  ja: {
+    h1: 'CopyTara お問い合わせ',
+    subtitle:
+      'ご意見・ご要望、不具合の報告、新しいUnicode記号やツールのリクエスト、プライバシーや法人のお問い合わせはこちら。',
+    inquiryLabel: 'お問い合わせ種別',
+    nameLabel: 'お名前',
+    emailLabel: 'メールアドレス',
+    subjectLabel: '件名',
+    messageLabel: 'メッセージ',
+    submitLabel: 'メール下書きを作成',
+    directEmailTitle: '直通連絡メールアドレス',
+    topicsTitle: 'お問い合わせ内容の例',
+  },
+  zh: {
+    h1: '联系 CopyTara',
+    subtitle:
+      '欢迎分享反馈、报告问题、请求新增 Unicode 符号与实用工具，或就商务与隐私合规事宜与我们联系。',
+    inquiryLabel: '咨询类型',
+    nameLabel: '您的姓名',
+    emailLabel: '电子邮箱',
+    subjectLabel: '主题',
+    messageLabel: '留言内容',
+    submitLabel: '生成邮件草稿',
+    directEmailTitle: '直连联系邮箱',
+    topicsTitle: '欢迎沟通的主题',
+  },
+  fr: {
+    h1: 'Contacter CopyTara',
+    subtitle:
+      'Partagez vos retours, signalez un bug, demandez de nouveaux symboles Unicode ou contactez-nous pour toute question commerciale ou de confidentialité.',
+    inquiryLabel: 'Type de Demande',
+    nameLabel: 'Nom',
+    emailLabel: 'E-mail',
+    subjectLabel: 'Objet',
+    messageLabel: 'Message',
+    submitLabel: 'Préparer le Message',
+    directEmailTitle: 'E-mail de Contact Direct',
+    topicsTitle: 'Sujets Acceptés',
+  },
+  de: {
+    h1: 'CopyTara Kontakt',
+    subtitle:
+      'Senden Sie Feedback, melden Sie Fehler, wünschen Sie neue Unicode-Symbole oder kontaktieren Sie uns zu Datenschutz- und Geschäftsanfragen.',
+    inquiryLabel: 'Anfragetyp',
+    nameLabel: 'Name',
+    emailLabel: 'E-Mail',
+    subjectLabel: 'Betreff',
+    messageLabel: 'Nachricht',
+    submitLabel: 'Nachricht vorbereiten',
+    directEmailTitle: 'Direkte Kontakt-E-Mail',
+    topicsTitle: 'Willkommene Themen',
+  },
+  ar: {
+    h1: 'اتصل بـ CopyTara',
+    subtitle:
+      'شارك ملاحظاتك، أبلغ عن خطأ، اطلب رموزاً وأدوات جديدة، أو تواصل معنا لاستفسارات الأعمال والخصوصية.',
+    inquiryLabel: 'نوع الاستفسار',
+    nameLabel: 'الاسم',
+    emailLabel: 'البريد الإلكتروني',
+    subjectLabel: 'الموضوع',
+    messageLabel: 'الرسالة',
+    submitLabel: 'تجهيز الرسالة',
+    directEmailTitle: 'البريد الإلكتروني المباشر',
+    topicsTitle: 'المواضيع التي نرحب بها',
+  },
+  it: {
+    h1: 'Contatta CopyTara',
+    subtitle:
+      'Invia feedback, segnala un problema, richiedi nuovi simboli Unicode o scrivici per richieste editoriali e sulla privacy.',
+    inquiryLabel: 'Tipo di Richiesta',
+    nameLabel: 'Nome',
+    emailLabel: 'Email',
+    subjectLabel: 'Oggetto',
+    messageLabel: 'Messaggio',
+    submitLabel: 'Prepara Messaggio',
+    directEmailTitle: 'Email di Contatto Diretta',
+    topicsTitle: 'Argomenti Accolti',
+  },
+  ru: {
+    h1: 'Связаться с CopyTara',
+    subtitle:
+      'Оставьте отзыв, сообщите об ошибке, предложите новые символы Unicode или напишите нам по вопросам конфиденциальности и сотрудничества.',
+    inquiryLabel: 'Тип обращения',
+    nameLabel: 'Имя',
+    emailLabel: 'Email',
+    subjectLabel: 'Тема',
+    messageLabel: 'Сообщение',
+    submitLabel: 'Подготовить сообщение',
+    directEmailTitle: 'Прямой Email для связи',
+    topicsTitle: 'Темы обращений',
   },
 };
 
@@ -1466,6 +1627,114 @@ export const LEGAL_HEADINGS: Record<string, LegalLocalizedHeadings> = {
       'Screenreader & Semantik',
       'Kontrast, Schriftgröße & Reduzierte Bewegung',
       'Feedback zur Barrierefreiheit',
+    ],
+  },
+  ar: {
+    privacyTitle: 'سياسة الخصوصية',
+    privacySections: [
+      '1. نظرة عامة ومعالجة المتصفح المحلية',
+      '2. LocalStorage و IndexedDB (المفضلة والمسودات)',
+      '3. المعلومات الفنية وملفات تعريف الارتباط و Google AdSense',
+      '4. خدمات وروابط الجهات الخارجية',
+      '5. الاحتفاظ بالبيانات وحقوق الخصوصية',
+      '6. التواصل بخصوص الخصوصية',
+    ],
+    termsTitle: 'شروط الاستخدام',
+    termsSections: [
+      '1. الاستخدام المقبول ومسؤوليات المستخدم',
+      '2. الملكية الفكرية والمحتوى المنشأ',
+      '3. حدود الأدوات والتوافر',
+      '4. تحديد المسؤولية',
+      '5. التعديلات والتواصل',
+    ],
+    disclaimerTitle: 'إخلاء المسؤولية',
+    disclaimerSubtitle: 'معلومات مهمة حول أدوات CopyTara والعلامات التجارية الخارجية',
+    disclaimerSections: [
+      'الأدوات متوفرة كما هي',
+      'توافق يونيكود والمنصات',
+      'توافر أسماء الألعاب والمنصات',
+      'إشعار اختبار سرعة السيارة الافتراضي',
+      'عدم وجود ارتباط بجهات خارجية',
+    ],
+    accessibilityTitle: 'بيان إمكانية الوصول',
+    accessibilitySubtitle: 'الالتزام بتوفير أدوات إبداعية سهلة الوصول للجميع',
+    accessibilitySections: [
+      'إمكانية الوصول بلوحة المفاتيح',
+      'قارئات الشاشة والهيكل الدلالي',
+      'التباين وحجم النص وتقليل الحركة',
+      'ملاحظات إمكانية الوصول',
+    ],
+  },
+  it: {
+    privacyTitle: 'Informativa sulla Privacy',
+    privacySections: [
+      '1. Panoramica ed Elaborazione nel Browser',
+      '2. LocalStorage e IndexedDB (Preferiti e Bozze)',
+      '3. Informazioni Tecniche, Cookie, Analisi e Google AdSense',
+      '4. Servizi e Collegamenti di Terze Parti',
+      '5. Conservazione dei Dati e Diritti dell’Utente',
+      '6. Contatto Privacy',
+    ],
+    termsTitle: 'Termini di Utilizzo',
+    termsSections: [
+      '1. Uso Accettabile e Responsabilità',
+      '2. Proprietà Intellettuale e Contenuti Generati',
+      '3. Limitazioni e Disponibilità degli Strumenti',
+      '4. Limitazione di Responsabilità',
+      '5. Modifiche e Contatti',
+    ],
+    disclaimerTitle: 'Esclusione di Responsabilità',
+    disclaimerSubtitle: 'Informazioni importanti sugli strumenti CopyTara e marchi terzi',
+    disclaimerSections: [
+      'Strumenti Forniti Così Come Sono',
+      'Compatibilità Unicode e Piattaforme',
+      'Disponibilità Nomi per Giochi e Social',
+      'Avviso sul Test di Velocità Virtuale',
+      'Nessuna Affiliazione con Terze Parti',
+    ],
+    accessibilityTitle: 'Dichiarazione di Accessibilità',
+    accessibilitySubtitle: 'Impegnati per strumenti creativi accessibili a tutti',
+    accessibilitySections: [
+      'Accessibilità da Tastiera',
+      'Screen Reader e HTML Semantico',
+      'Contrasto, Dimensione Testo e Movimento Ridotto',
+      'Feedback sull’Accessibilità',
+    ],
+  },
+  ru: {
+    privacyTitle: 'Политика конфиденциальности',
+    privacySections: [
+      '1. Обзор и локальная обработка в браузере',
+      '2. LocalStorage и IndexedDB (Избранное и черновики)',
+      '3. Технические данные, Cookie, аналитика и Google AdSense',
+      '4. Сторонние сервисы и ссылки',
+      '5. Хранение данных и права пользователей',
+      '6. Контакты по вопросам конфиденциальности',
+    ],
+    termsTitle: 'Условия использования',
+    termsSections: [
+      '1. Допустимое использование и ответственность',
+      '2. Интеллектуальная собственность и созданный контент',
+      '3. Ограничения и доступность инструментов',
+      '4. Ограничение ответственности',
+      '5. Изменения и контакты',
+    ],
+    disclaimerTitle: 'Отказ от ответственности',
+    disclaimerSubtitle: 'Важная информация об инструментах CopyTara и сторонних брендах',
+    disclaimerSections: [
+      'Инструменты предоставляются «как есть»',
+      'Совместимость Unicode и платформ',
+      'Доступность никнеймов в играх и соцсетях',
+      'Уведомление о виртуальном тесте скорости',
+      'Отсутствие аффилированности с третьими лицами',
+    ],
+    accessibilityTitle: 'Заявление о доступности',
+    accessibilitySubtitle: 'Стремление к созданию удобных творческих инструментов для всех',
+    accessibilitySections: [
+      'Навигация с клавиатуры',
+      'Программы чтения с экрана и семантика',
+      'Контрастность, масштаб шрифта и уменьшение движения',
+      'Обратная связь по доступности',
     ],
   },
 };

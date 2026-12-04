@@ -1,6 +1,7 @@
 import { ToolSlug } from '@/lib/config/site';
 import { Language } from './languages';
 import { LOCALIZED_TOOL_ABOUT } from './localizedToolAbout';
+import { LOCALIZED_TOOL_SECTIONS } from './localizedToolSections';
 
 export interface ToolFAQ {
   question: string;
@@ -1993,6 +1994,14 @@ const LOCALIZED_META: Partial<
       shortDesc:
         'गणित, बच्चों के नाम ट्रेसिंग, हिंदी स्वर-मात्रा अभ्यास और वर्ड सर्च/मेज़ की प्रिंटेबल A4 PDF वर्कशीट बनाएं।',
     },
+    'word-puzzle-games': {
+      seoTitle: 'मुफ्त वर्ड पज़ल गेम्स – Wordle, Quordle, क्रॉसवर्ड और हैंगमैन – CopyTara',
+      seoDescription:
+        'बिना लॉगिन के ब्राउज़र में असीमित Wordle, Quordle, वर्ड सर्च, क्रॉसवर्ड और हैंगमैन खेलें। डेली चैलेंज और प्रैक्टिस मोड के साथ मुफ्त।',
+      h1: 'वर्ड पज़ल गेम्स स्टूडियो (Wordle, क्रॉसवर्ड व हैंगमैन)',
+      shortDesc:
+        'बिना सीमा के Wordle, Quordle, वर्ड सर्च, हैंगमैन और क्रॉसवर्ड सीधे ब्राउज़र में खेलें।',
+    },
   },
   es: {
     'heart-symbols': {
@@ -2172,6 +2181,14 @@ const LOCALIZED_META: Partial<
       h1: 'Estudio de Fichas Imprimibles para Maestros y Familias',
       shortDesc:
         'Genera ejercicios de matemáticas, caligrafía con nombres, sopas de letras, sudoku y laberintos en PDF sin marcas.',
+    },
+    'word-puzzle-games': {
+      seoTitle: 'Juegos de Palabras Gratis – Wordle, Quordle, Crucigramas y Ahorcado – CopyTara',
+      seoDescription:
+        'Juega Wordle ilimitado, Quordle, Sopa de Letras, Crucigramas y el Ahorcado gratis en tu navegador con modos Diario y Práctica sin registro.',
+      h1: 'Suite de Juegos de Palabras y Acertijos',
+      shortDesc:
+        'Wordle ilimitado, Quordle, Sopa de Letras, Crucigramas y Ahorcado directamente en tu navegador.',
     },
   },
   pt: {
@@ -2353,6 +2370,14 @@ const LOCALIZED_META: Partial<
       shortDesc:
         'Gere exercícios de matemática, caligrafia pontilhada com nomes, caça-palavras e labirintos em PDF sem marca d’água.',
     },
+    'word-puzzle-games': {
+      seoTitle: 'Jogos de Palavras Grátis – Wordle, Quordle, Cruzadas e Forca – CopyTara',
+      seoDescription:
+        'Jogue Wordle ilimitado, Quordle, Caça-Palavras, Palavras Cruzadas e Jogo da Forca grátis no navegador nos modos Diário e Prática.',
+      h1: 'Suíte de Jogos de Palavras e Quebra-Cabeças',
+      shortDesc:
+        'Wordle sem limites, Quordle, Caça-Palavras, Palavras Cruzadas e Forca direto no navegador.',
+    },
   },
   id: {
     'heart-symbols': {
@@ -2533,6 +2558,14 @@ const LOCALIZED_META: Partial<
       shortDesc:
         'Buat soal matematika, garis menebalkan nama anak, cari kata, dan teka-teki cetak A4 PDF tanpa watermark.',
     },
+    'word-puzzle-games': {
+      seoTitle: 'Game Tebak Kata Gratis – Wordle, Quordle, TTS & Algojo – CopyTara',
+      seoDescription:
+        'Mainkan Wordle tanpa batas, Quordle, Cari Kata, Teka-Teki Silang, dan Hangman gratis di browser tanpa daftar dengan mode Harian & Latihan.',
+      h1: 'Studio Game Teka-Teki Kata Gratis',
+      shortDesc:
+        'Wordle tanpa batas, Quordle, Cari Kata, Teka-Teki Silang, dan Hangman langsung di browser.',
+    },
   },
   it: {
     'heart-symbols': {
@@ -2690,6 +2723,14 @@ const LOCALIZED_META: Partial<
       seoDescription: 'Crea schede stampabili A4/Letter con soluzioni: esercizi di matematica, orologi, pregrafismo con nomi personalizzati, crucipuzzle e labirinti.',
       h1: 'Studio Schede Didattiche Stampabili per Insegnanti e Genitori',
       shortDesc: 'Genera schede di matematica, pregrafismo tratteggiato, crucipuzzle e sudoku per bambini in PDF.',
+    },
+    'word-puzzle-games': {
+      seoTitle: 'Giochi di Parole Gratis – Wordle, Quordle, Cruciverba e Impiccato – CopyTara',
+      seoDescription:
+        'Gioca gratis a Wordle illimitato, Quordle, Crucipuzzle, Cruciverba e L’Impiccato nel browser senza registrazione.',
+      h1: 'Suite di Giochi di Parole ed Enigmistica',
+      shortDesc:
+        'Wordle illimitato, Quordle, Crucipuzzle, Cruciverba e Impiccato gratis nel browser.',
     },
   },
   ru: {
@@ -2849,6 +2890,14 @@ const LOCALIZED_META: Partial<
       h1: 'Студия печатных рабочих листов для учителей и родителей',
       shortDesc: 'Примеры по математике, прописи по точкам, часики, поиск слов и лабиринты с ответами в PDF.',
     },
+    'word-puzzle-games': {
+      seoTitle: 'Игры в слова бесплатно – Wordle, Quordle, Кроссворд и Виселица – CopyTara',
+      seoDescription:
+        'Играйте в безлимитный Wordle, Quordle, Поиск слов, Кроссворд и Виселицу прямо в браузере бесплатно и без регистрации.',
+      h1: 'Набор словесных игр и головоломок',
+      shortDesc:
+        'Безлимитный Wordle, Quordle, Поиск слов, Кроссворд и Виселица в одном месте.',
+    },
   },
   ar: {
     'heart-symbols': {
@@ -3006,6 +3055,14 @@ const LOCALIZED_META: Partial<
       seoDescription: 'أنشئ أوراق عمل للطباعة A4/Letter مع مفتاح الإجابات: تمارين رياضيات، قراءة الساعة، تتبع الأسماء، ألغاز البحث عن الكلمات ومتاهات.',
       h1: 'استوديو طباعة أوراق العمل للمعلمين وأولياء الأمور',
       shortDesc: 'أنشئ تمارين رياضيات، أوراق تتبع الخطوط، وسودوكو ومتاهات قابلة للطباعة بصيغة PDF مجاناً.',
+    },
+    'word-puzzle-games': {
+      seoTitle: 'ألعاب كلمات مجانية – Wordle وQuordle والكلمات المتقاطعة والمشنقة – CopyTara',
+      seoDescription:
+        'العب Wordle بلا حدود، Quordle، البحث عن الكلمات، الكلمات المتقاطعة ولعبة المشنقة مجاناً في المتصفح بدون تسجيل.',
+      h1: 'استوديو ألعاب الكلمات والألغاز',
+      shortDesc:
+        'ألعاب Wordle بلا حدود، Quordle، البحث عن الكلمات، الكلمات المتقاطعة والمشنقة في المتصفح.',
     },
   },
   ja: {
@@ -3165,6 +3222,14 @@ const LOCALIZED_META: Partial<
       h1: '先生・家庭学習向け プリント教材作成スタジオ',
       shortDesc: '算数ドリル、名前なぞり書き、ワードサーチ、数独、迷路を解答付きA4 PDFで無料出力。',
     },
+    'word-puzzle-games': {
+      seoTitle: '無料ワードパズルゲーム – Wordle・Quordle・クロスワード・ハングマン – CopyTara',
+      seoDescription:
+        '回数無制限のWordle、Quordle、ワードサーチ、クロスワード、ハングマンを登録不要でブラウザ上ですぐに無料プレイ。',
+      h1: 'ワードパズル＆英単語ゲームスイート',
+      shortDesc:
+        '回数無制限のWordle、Quordle、ワードサーチ、クロスワード、ハングマンを無料でプレイ。',
+    },
   },
   zh: {
     'heart-symbols': {
@@ -3322,6 +3387,14 @@ const LOCALIZED_META: Partial<
       seoDescription: '一键生成 A4/信纸尺寸数学计算、认识时钟、自定义姓名描红、单词搜索、儿童数独和迷宫作业纸，附带老师参考答案 PDF。',
       h1: '教师与家长可打印作业纸制作工作室',
       shortDesc: '免费制作无水印数学练习、英文描红、单词搜索与数独迷宫作业纸并导出多页 PDF。',
+    },
+    'word-puzzle-games': {
+      seoTitle: '免费猜词与拼字游戏 – 无限 Wordle、Quordle、填字游戏与吊死鬼 – CopyTara',
+      seoDescription:
+        '免注册在线畅玩无限次 Wordle、Quordle、单词搜索、迷你填字与猜字母游戏，支持每日挑战和自由练习模式。',
+      h1: '在线猜词与益智文字游戏合集',
+      shortDesc:
+        '支持无限局 Wordle、Quordle、单词搜索、填字游戏和猜单词的免费网页游戏套组。',
     },
   },
   fr: {
@@ -3481,6 +3554,14 @@ const LOCALIZED_META: Partial<
       h1: 'Studio de fiches pédagogiques à imprimer pour enseignants',
       shortDesc: 'Générez des exercices de mathématiques, fiches d’écriture cursive et jeux éducatifs en PDF sans filigrane.',
     },
+    'word-puzzle-games': {
+      seoTitle: 'Jeux de Mots Gratuits – Wordle Illimité, Quordle, Mots Mêlés & Pendu – CopyTara',
+      seoDescription:
+        'Jouez gratuitement à Wordle illimité, Quordle, Mots Mêlés, Mots Croisés et au Pendu dans votre navigateur sans inscription.',
+      h1: 'Suite de Jeux de Mots & Casse-Tête',
+      shortDesc:
+        'Wordle illimité, Quordle, Mots Mêlés, Mots Croisés et jeu du Pendu en ligne sans compte.',
+    },
   },
   de: {
     'heart-symbols': {
@@ -3639,6 +3720,14 @@ const LOCALIZED_META: Partial<
       h1: 'Arbeitsblatt-Studio für Lehrkräfte, Nachhilfe & Eltern',
       shortDesc: 'Mathe-Arbeitsblätter, individuelle Nachspur-Vorlagen, Suchsel und Labyrinthe als mehrseitiges PDF drucken.',
     },
+    'word-puzzle-games': {
+      seoTitle: 'Kostenlose Wortspiele – Wordle Unlimited, Quordle, Suchsel & Galgenmännchen – CopyTara',
+      seoDescription:
+        'Spielen Sie kostenlos und ohne Anmeldung Wordle ohne Limit, Quordle, Wortsuchrätsel, Kreuzworträtsel und Galgenmännchen direkt im Browser.',
+      h1: 'Wortspiele & Rätsel-Studio (Wordle, Suchsel & Kreuzworträtsel)',
+      shortDesc:
+        'Unbegrenztes Wordle, Quordle, Wortsuchrätsel, Mini-Kreuzworträtsel und Galgenmännchen im Browser.',
+    },
   },
 };
 
@@ -3646,13 +3735,24 @@ export function getToolContent(slug: ToolSlug, lang: Language): ToolPageContent 
   const base = EN_CONTENT[slug];
   if (lang === 'en') return base;
   const override = LOCALIZED_META[lang]?.[slug];
+  const seoTitle = override?.seoTitle ?? base.seoTitle;
+  const seoDescription = override?.seoDescription ?? base.seoDescription;
+  const h1 = override?.h1 ?? base.h1;
+  const shortDesc = override?.shortDesc ?? base.shortDesc;
+  const sections = LOCALIZED_TOOL_SECTIONS[lang];
   const localizedAbout = LOCALIZED_TOOL_ABOUT[lang]?.[slug];
+
   return {
     ...base,
-    seoTitle: override?.seoTitle ?? base.seoTitle,
-    seoDescription: override?.seoDescription ?? base.seoDescription,
-    h1: override?.h1 ?? base.h1,
-    shortDesc: override?.shortDesc ?? base.shortDesc,
-    about: localizedAbout ?? base.about,
+    seoTitle,
+    seoDescription,
+    h1,
+    shortDesc,
+    about: localizedAbout ?? sections.aboutFallbackFn(h1, shortDesc),
+    howToUse: sections.howToUseFn(h1),
+    features: sections.featuresFn(h1),
+    benefits: sections.benefitsFn(h1),
+    helpfulInfo: sections.helpfulInfoFn(h1),
+    faqs: sections.faqsFn(h1, shortDesc),
   };
 }

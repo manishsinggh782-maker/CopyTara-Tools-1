@@ -8,7 +8,8 @@ import { getToolContent } from '@/lib/i18n/toolContent';
 import { AdSlot } from '@/components/common/AdSlot';
 import { JsonLd } from '@/components/common/JsonLd';
 import { ToolIcon } from '@/components/common/ToolIcon';
-import { GREETING_OCCASION_PAGES } from '@/data/greetingOccasionPages';
+import { GREETING_OCCASION_PAGES, getLocalizedOccasionSeo } from '@/data/greetingOccasionPages';
+import { EN_OCCASION_UI, OCCASION_LOCALIZATION_TEMPLATES } from '@/data/greetingOccasionLocalization';
 import { SavedStrip } from './SavedStrip';
 
 interface ToolPageShellProps {
@@ -29,6 +30,8 @@ export function ToolPageShell({
   const href = (path: string = '') => getLocalizedHref(lang, path, useLangPrefix);
   const canonicalPath = getLocalizedHref(lang, slug, lang !== 'en' || useLangPrefix);
   const canonicalUrl = `${SITE_CONFIG.url}${canonicalPath}`;
+  const occasionUi =
+    lang === 'en' ? EN_OCCASION_UI : OCCASION_LOCALIZATION_TEMPLATES[lang].ui;
 
   const relatedTools = content.relatedSlugs
     .map((relSlug) => {
@@ -253,21 +256,24 @@ export function ToolPageShell({
         {slug === 'greeting-card-maker' && (
           <div className="border-t border-zinc-200 pt-10 dark:border-zinc-800">
             <h2 className="font-display text-2xl font-bold text-zinc-950 dark:text-white">
-              Browse Occasion Card Studios &amp; Wishes
+              {occasionUi.browseStudiosTitle}
             </h2>
             <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-300">
-              Open dedicated greeting studios pre-loaded with themes, effects, and Hindi/Hinglish/English wishes.
+              {occasionUi.browseStudiosSubtitle}
             </p>
             <div className="mt-4 grid grid-cols-2 gap-2.5 sm:grid-cols-4 lg:grid-cols-5">
-              {GREETING_OCCASION_PAGES.map((page) => (
-                <Link
-                  key={page.slug}
-                  href={href(`cards/${page.slug}`)}
-                  className="rounded-xl border border-zinc-200 bg-white px-3.5 py-2.5 text-xs font-semibold text-zinc-800 transition-colors hover:border-indigo-400 hover:text-indigo-600 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-200"
-                >
-                  {page.badge} Cards →
-                </Link>
-              ))}
+              {GREETING_OCCASION_PAGES.map((page) => {
+                const loc = getLocalizedOccasionSeo(page, lang);
+                return (
+                  <Link
+                    key={page.slug}
+                    href={href(`cards/${page.slug}`)}
+                    className="rounded-xl border border-zinc-200 bg-white px-3.5 py-2.5 text-xs font-semibold text-zinc-800 transition-colors hover:border-indigo-400 hover:text-indigo-600 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-200"
+                  >
+                    {loc.badge} {occasionUi.cardsSuffix} →
+                  </Link>
+                );
+              })}
             </div>
           </div>
         )}

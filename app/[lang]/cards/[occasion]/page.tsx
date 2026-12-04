@@ -44,7 +44,7 @@ export async function generateMetadata({
   return {
     title: localized.title,
     description: localized.description,
-    keywords: page.keywords,
+    keywords: localized.keywords,
     alternates: { canonical, languages: alternates },
     openGraph: {
       type: 'website',

@@ -119,6 +119,48 @@ export function AboutView({ lang, useLangPrefix = false }: { lang: Language; use
             </Link>
           </div>
         </section>
+
+        <section className="rounded-2xl border border-zinc-200 bg-zinc-50/70 p-6 text-xs leading-relaxed text-zinc-600 dark:border-zinc-800 dark:bg-zinc-900/60 dark:text-zinc-300">
+          <h2 className="font-display text-base font-bold text-zinc-950 dark:text-white">
+            Publisher &amp; Compliance Details
+          </h2>
+          <p className="mt-2">
+            <strong>{SITE_CONFIG.name}</strong> ({SITE_CONFIG.domain}) is published under the{' '}
+            <a
+              href={SITE_CONFIG.parentUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-indigo-600 hover:underline dark:text-indigo-400"
+            >
+              {SITE_CONFIG.parentBrand}
+            </a>{' '}
+            digital utility ecosystem. General support:{' '}
+            <a href={`mailto:${SITE_CONFIG.contactEmail}`} className="font-mono text-indigo-600 hover:underline dark:text-indigo-400">
+              {SITE_CONFIG.contactEmail}
+            </a>{' '}
+            · Privacy inquiries:{' '}
+            <a href={`mailto:${SITE_CONFIG.privacyEmail}`} className="font-mono text-indigo-600 hover:underline dark:text-indigo-400">
+              {SITE_CONFIG.privacyEmail}
+            </a>.
+          </p>
+          <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2 font-semibold text-indigo-600 dark:text-indigo-400">
+            <Link href={href('privacy-policy')} className="hover:underline">
+              {t.footer.privacy}
+            </Link>
+            <Link href={href('terms')} className="hover:underline">
+              {t.footer.terms}
+            </Link>
+            <Link href={href('cookies-policy')} className="hover:underline">
+              {t.footer.cookies}
+            </Link>
+            <Link href={href('disclaimer')} className="hover:underline">
+              {t.footer.disclaimer}
+            </Link>
+            <Link href={href('accessibility')} className="hover:underline">
+              {t.footer.accessibility}
+            </Link>
+          </div>
+        </section>
       </div>
     </div>
   );
