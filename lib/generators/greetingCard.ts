@@ -132,6 +132,8 @@ const VALID_FONTS = new Set<string>(['serif', 'sans', 'mono', 'display', 'cursiv
 const VALID_EFFECTS = new Set<string>([
   'confetti',
   'fireworks',
+  'lanterns',
+  'balloons',
   'hearts',
   'snow',
   'petals',

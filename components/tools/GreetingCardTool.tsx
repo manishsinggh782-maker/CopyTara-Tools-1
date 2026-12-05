@@ -119,10 +119,12 @@ const QUICK_EMOJIS = ['✨', '🎆', '🎂', '❤️', '🥂', '🎉', '🪔', '
 
 const EFFECT_OPTIONS: Array<{ id: GreetingEffectId; label: string }> = [
   { id: 'fireworks', label: 'Fireworks' },
-  { id: 'confetti', label: 'Confetti' },
+  { id: 'lanterns', label: 'Sky Lanterns & Diyas' },
+  { id: 'confetti', label: 'Confetti / Gulal' },
+  { id: 'balloons', label: 'Balloons' },
   { id: 'hearts', label: 'Hearts' },
   { id: 'snow', label: 'Snow' },
-  { id: 'petals', label: 'Petals' },
+  { id: 'petals', label: 'Petals & Leaves' },
   { id: 'sparkles', label: 'Sparkles' },
   { id: 'bubbles', label: 'Bubbles' },
   { id: 'stars', label: 'Stars' },

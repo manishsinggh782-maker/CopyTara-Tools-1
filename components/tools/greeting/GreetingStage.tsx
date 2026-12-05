@@ -23,7 +23,6 @@ import {
   GREETING_OCCASIONS,
   GREETING_STICKERS,
   GREETING_THEMES,
-  GreetingEffectId,
 } from '@/data/greetingCards';
 import {
   FloatingStickerItem,
@@ -31,119 +30,8 @@ import {
   isSafeHttpUrl,
 } from '@/lib/generators/greetingCard';
 import { buildCssFilterString } from '@/lib/generators/greetingCardPng';
-
-interface ParticleSpec {
-  id: number;
-  x: number;
-  delay: number;
-  duration: number;
-  drift: number;
-  size: number;
-  color: string;
-  symbol: string;
-}
-
-const CONFETTI_COLORS = ['#f43f5e', '#f59e0b', '#6366f1', '#10b981', '#06b6d4', '#ec4899'];
-
-function buildParticles(
-  effect: GreetingEffectId,
-  intensity: GreetingCardPayload['effectIntensity']
-): ParticleSpec[] {
-  if (effect === 'none') return [];
-  const count = intensity === 'high' ? 36 : intensity === 'low' ? 14 : 24;
-  return Array.from({ length: count }, (_, idx) => {
-    const seed = (idx * 37 + 13) % 100;
-    const x = 6 + ((idx * 17 + seed) % 88);
-    const delay = (idx % 6) * 0.12;
-    const duration = 1.9 + (idx % 5) * 0.28;
-    const drift = (idx % 2 === 0 ? 1 : -1) * (14 + (idx % 4) * 12);
-    const size = effect === 'snow' ? 14 + (idx % 3) * 4 : 15 + (idx % 3) * 4;
-    const color = CONFETTI_COLORS[idx % CONFETTI_COLORS.length];
-
-    let symbol = '●';
-    if (effect === 'hearts') symbol = idx % 2 === 0 ? '❤️' : '🩷';
-    else if (effect === 'snow') symbol = idx % 2 === 0 ? '❄️' : '✦';
-    else if (effect === 'fireworks') symbol = idx % 3 === 0 ? '✨' : idx % 3 === 1 ? '🎆' : '★';
-    else if (effect === 'petals') symbol = idx % 2 === 0 ? '🌸' : '🌺';
-    else if (effect === 'sparkles') symbol = idx % 2 === 0 ? '✨' : '💫';
-    else if (effect === 'bubbles') symbol = idx % 2 === 0 ? '🫧' : '○';
-    else if (effect === 'stars') symbol = idx % 2 === 0 ? '🌟' : '✦';
-    else symbol = idx % 3 === 0 ? '▲' : idx % 3 === 1 ? '■' : '●';
-
-    return { id: idx, x, delay, duration, drift, size, color, symbol };
-  });
-}
-
-export function CelebrationOverlay({
-  effect,
-  intensity,
-  burstKey,
-}: {
-  effect: GreetingEffectId;
-  intensity: GreetingCardPayload['effectIntensity'];
-  burstKey: number;
-}) {
-  const prefersReduced = useReducedMotion();
-  const particles = useMemo(() => buildParticles(effect, intensity), [effect, intensity]);
-
-  if (prefersReduced || effect === 'none' || burstKey === 0) return null;
-
-  return (
-    <div
-      key={burstKey}
-      aria-hidden="true"
-      className="pointer-events-none absolute inset-0 z-20 overflow-hidden"
-    >
-      {particles.map((p) => (
-        <motion.span
-          key={p.id}
-          initial={
-            effect === 'fireworks'
-              ? { opacity: 1, x: '50%', y: '50%', scale: 0.4 }
-              : effect === 'bubbles'
-                ? { opacity: 0.9, top: '105%', left: `${p.x}%`, scale: 0.8 }
-                : { opacity: 0.95, top: '-10%', left: `${p.x}%`, scale: 0.85, rotate: 0 }
-          }
-          animate={
-            effect === 'fireworks'
-              ? {
-                  opacity: [1, 1, 0],
-                  x: `${50 + (p.x - 50) * 1.15}%`,
-                  y: `${12 + ((p.id * 29) % 76)}%`,
-                  scale: [0.5, 1.25, 0.7],
-                }
-              : effect === 'bubbles'
-                ? {
-                    opacity: [0.9, 0.9, 0],
-                    top: '-8%',
-                    left: `${Math.min(95, Math.max(4, p.x + p.drift * 0.25))}%`,
-                    scale: [0.8, 1.15, 0.9],
-                  }
-                : {
-                    opacity: [0.95, 0.95, 0],
-                    top: '108%',
-                    left: `${Math.min(95, Math.max(4, p.x + p.drift * 0.35))}%`,
-                    rotate: effect === 'snow' ? 120 : 260,
-                  }
-          }
-          transition={{
-            duration: p.duration,
-            delay: p.delay,
-            ease: 'easeOut',
-          }}
-          style={{
-            position: 'absolute',
-            fontSize: `${p.size}px`,
-            color: effect === 'confetti' || effect === 'fireworks' ? p.color : undefined,
-          }}
-          className="select-none leading-none"
-        >
-          {p.symbol}
-        </motion.span>
-      ))}
-    </div>
-  );
-}
+import { FestivalCanvasScene } from './FestivalCanvasScene';
+import { FestivalCardDecor } from './FestivalCardDecor';
 
 function ScratchRevealCover({
   accentHex,
@@ -451,10 +339,12 @@ export function GreetingStage({
       className={`relative overflow-hidden rounded-2xl border border-zinc-200 p-4 sm:p-6 dark:border-zinc-800 ${currentTheme.stageBgClass}`}
       style={patternStyle}
     >
-      <CelebrationOverlay
+      <FestivalCanvasScene
+        occasion={card.occasion}
         effect={card.effect}
         intensity={card.effectIntensity}
         burstKey={burstKey}
+        accentHex={currentTheme.swatchHex}
       />
 
       <div
@@ -462,7 +352,7 @@ export function GreetingStage({
         onPointerMove={handlePointerMoveStage}
         onPointerUp={() => setDraggingStickerId(null)}
         onPointerLeave={() => setDraggingStickerId(null)}
-        className={`relative z-10 mx-auto flex flex-col items-center justify-center transition-all ${
+        className={`relative z-20 mx-auto flex flex-col items-center justify-center transition-all ${
           previewViewport === 'mobile' ? 'max-w-[330px]' : aspectSpec.previewClass
         }`}
       >
@@ -478,8 +368,14 @@ export function GreetingStage({
                 scale: 0.96,
               }}
               transition={{ duration: 0.28 }}
-              className={`relative flex w-full flex-col items-center rounded-2xl p-6 text-center shadow-sm sm:p-7 ${borderClass} ${currentTheme.cardBgClass} ${currentTheme.cardBorderClass}`}
+              className={`relative flex w-full flex-col items-center overflow-hidden rounded-2xl px-6 pb-8 pt-9 text-center shadow-sm sm:px-7 ${borderClass} ${currentTheme.cardBgClass} ${currentTheme.cardBorderClass}`}
             >
+              <FestivalCardDecor
+                occasion={card.occasion}
+                effect={card.effect}
+                accentHex={currentTheme.swatchHex}
+                isOpened={false}
+              />
               <p className={`text-xs font-semibold uppercase tracking-widest ${currentTheme.mutedTextClass}`}>
                 {currentOccasion.shortLabel}
                 {card.badge.trim() ? ` · ${card.badge.trim()}` : ''}
@@ -622,8 +518,14 @@ export function GreetingStage({
               animate={{ opacity: 1, scale: 1, y: 0, rotateY: 0 }}
               exit={{ opacity: 0, scale: 0.96, y: -8 }}
               transition={{ duration: 0.3 }}
-              className={`relative flex w-full flex-col rounded-2xl p-6 shadow-sm sm:p-7 ${borderClass} ${alignClass} ${currentTheme.cardBgClass} ${currentTheme.cardBorderClass}`}
+              className={`relative flex w-full flex-col overflow-hidden rounded-2xl px-6 pb-11 pt-9 shadow-sm sm:px-7 sm:pb-12 ${borderClass} ${alignClass} ${currentTheme.cardBgClass} ${currentTheme.cardBorderClass}`}
             >
+              <FestivalCardDecor
+                occasion={card.occasion}
+                effect={card.effect}
+                accentHex={currentTheme.swatchHex}
+                isOpened={true}
+              />
               {/* Floating Draggable Stickers */}
               {card.floatingStickers.map((st) => (
                 <div

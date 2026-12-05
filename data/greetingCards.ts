@@ -91,6 +91,8 @@ export type GreetingFontId = 'serif' | 'sans' | 'mono' | 'display' | 'cursive';
 export type GreetingEffectId =
   | 'confetti'
   | 'fireworks'
+  | 'lanterns'
+  | 'balloons'
   | 'hearts'
   | 'snow'
   | 'petals'
@@ -288,7 +290,7 @@ export const GREETING_OCCASIONS: GreetingOccasion[] = [
     defaultBadge: 'SHUBH',
     defaultSubtitle: 'Festival of lights & blessings',
     defaultTheme: 'spiritual-saffron',
-    defaultEffect: 'fireworks',
+    defaultEffect: 'lanterns',
     defaultSticker: 'diya',
     defaultMessageCategory: 'festive',
     defaultMessage:
