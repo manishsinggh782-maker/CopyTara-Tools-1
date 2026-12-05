@@ -3,6 +3,7 @@
 import React, { useMemo, useState } from 'react';
 import { Flame, Pencil, Sparkles, Star } from 'lucide-react';
 import {
+  GREETING_SCENE_BACKDROPS,
   GREETING_STICKERS,
   GREETING_THEMES,
   ReadyMadeTemplate,
@@ -29,14 +30,14 @@ export function NewYearGallerySection() {
 
   return (
     <section
-      aria-label="New Year 2027 Special Gallery (55 Designs)"
+      aria-label={`New Year 2027 Special Gallery (${NEW_YEAR_2027_GALLERY.length} Designs)`}
       className="mt-12 rounded-2xl border border-zinc-200 bg-white p-6 sm:p-8 dark:border-zinc-800 dark:bg-zinc-900"
     >
       <div className="flex flex-wrap items-end justify-between gap-4 border-b border-zinc-200 pb-5 dark:border-zinc-800">
         <div>
           <span className="inline-flex items-center gap-1.5 rounded-lg bg-amber-100 px-2.5 py-1 text-xs font-semibold text-amber-800 dark:bg-amber-950/70 dark:text-amber-300">
             <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-            55 Ready-Made Editable Designs
+            {NEW_YEAR_2027_GALLERY.length} Ready-Made Editable Designs
           </span>
           <h2 className="mt-2 font-display text-2xl font-bold text-zinc-950 sm:text-3xl dark:text-white">
             New Year 2027 Special Gallery
@@ -69,33 +70,60 @@ export function NewYearGallerySection() {
           const theme = GREETING_THEMES.find((t) => t.id === tpl.theme) ?? GREETING_THEMES[0];
           const sticker =
             GREETING_STICKERS.find((s) => s.id === tpl.sticker) ?? GREETING_STICKERS[0];
+          const scene =
+            tpl.bgScene && tpl.bgScene !== 'none'
+              ? GREETING_SCENE_BACKDROPS.find((s) => s.id === tpl.bgScene)
+              : undefined;
+          const hasScene = Boolean(scene?.imageSrc);
           return (
             <div
               key={tpl.id}
               className="flex flex-col justify-between rounded-xl border border-zinc-200 bg-zinc-50 p-3 transition-colors hover:border-indigo-400 dark:border-zinc-800 dark:bg-zinc-950"
             >
               <div
-                className="rounded-lg border p-3 text-center"
+                className="relative overflow-hidden rounded-lg border p-3 text-center"
                 style={{
                   background: `linear-gradient(135deg, ${theme.pngBgStart}, ${theme.pngBgEnd})`,
-                  borderColor: theme.pngCardBorder,
+                  borderColor: hasScene ? '#f59e0b80' : theme.pngCardBorder,
                 }}
               >
-                <div className="flex items-center justify-between text-[10px] font-bold">
+                {hasScene && scene && (
+                  <>
+                    <img
+                      src={scene.imageSrc}
+                      alt=""
+                      aria-hidden="true"
+                      referrerPolicy="no-referrer"
+                      className="pointer-events-none absolute inset-0 h-full w-full object-cover"
+                    />
+                    <div
+                      aria-hidden="true"
+                      className="pointer-events-none absolute inset-0 bg-gradient-to-b from-slate-950/75 via-slate-950/50 to-slate-950/85"
+                    />
+                  </>
+                )}
+
+                <div className="relative z-10 flex items-center justify-between text-[10px] font-bold">
                   <span
                     className="rounded px-1.5 py-0.5 uppercase"
                     style={{
-                      backgroundColor: theme.pngAccentColor,
-                      color: theme.pngAccentTextColor,
+                      backgroundColor: hasScene ? '#f59e0b' : theme.pngAccentColor,
+                      color: hasScene ? '#09090b' : theme.pngAccentTextColor,
                     }}
                   >
-                    {tpl.badge}
+                    {hasScene ? `LUXE · ${tpl.badge}` : tpl.badge}
                   </span>
-                  <span className="inline-flex items-center gap-0.5 rounded bg-black/10 px-1.5 py-0.5 text-zinc-900 dark:bg-white/15 dark:text-white">
+                  <span
+                    className={`inline-flex items-center gap-0.5 rounded px-1.5 py-0.5 ${
+                      hasScene
+                        ? 'bg-black/55 text-amber-200'
+                        : 'bg-black/10 text-zinc-900 dark:bg-white/15 dark:text-white'
+                    }`}
+                  >
                     {tpl.popularityTag === 'Trending' ? (
                       <Flame className="h-2.5 w-2.5 text-amber-500" />
                     ) : tpl.popularityTag === 'New' ? (
-                      <Sparkles className="h-2.5 w-2.5 text-indigo-500" />
+                      <Sparkles className="h-2.5 w-2.5 text-indigo-400" />
                     ) : (
                       <Star className="h-2.5 w-2.5 text-rose-500" />
                     )}
@@ -104,23 +132,32 @@ export function NewYearGallerySection() {
                 </div>
 
                 <div
-                  className="mt-2 rounded-md border px-2.5 py-2.5"
+                  className="relative z-10 mt-2 rounded-md border px-2.5 py-2.5 backdrop-blur-[2px]"
                   style={{
-                    backgroundColor: theme.pngCardBg,
-                    borderColor: theme.pngCardBorder,
+                    backgroundColor: hasScene ? 'rgba(9, 12, 24, 0.55)' : theme.pngCardBg,
+                    borderColor: hasScene ? 'rgba(251, 191, 36, 0.35)' : theme.pngCardBorder,
                   }}
                 >
-                  <div className="text-2xl leading-none" aria-hidden="true">
-                    {sticker.emoji}
-                  </div>
+                  {hasScene ? (
+                    <p className="font-serif text-sm font-bold italic text-amber-300 drop-shadow">
+                      {tpl.customHeadline || tpl.title}
+                    </p>
+                  ) : (
+                    <div className="text-2xl leading-none" aria-hidden="true">
+                      {sticker.emoji}
+                    </div>
+                  )}
                   <p
                     className="mt-1.5 truncate text-xs font-bold"
-                    style={{ color: theme.pngTitleColor }}
+                    style={{ color: hasScene ? '#ffffff' : theme.pngTitleColor }}
                   >
                     {tpl.title}
                   </p>
-                  <p className="mt-0.5 truncate text-[10px]" style={{ color: theme.pngMutedColor }}>
-                    {tpl.styleTag} · {tpl.aspect} · {tpl.revealMode}
+                  <p
+                    className="mt-0.5 truncate text-[10px]"
+                    style={{ color: hasScene ? '#fde68a' : theme.pngMutedColor }}
+                  >
+                    {tpl.styleTag} · {tpl.aspect} · {hasScene ? 'Scene Photo' : tpl.revealMode}
                   </p>
                 </div>
               </div>

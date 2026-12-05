@@ -436,10 +436,12 @@ function drawComposedCardFrame(
   targetCtx.drawImage(baseCanvas, 0, 0);
 
   // 2. Card edge live accents (flickering Diyas, Fairy lights, Hanging Lanterns)
-  drawCardDecorOverlay(targetCtx, layout, card, timeSec);
+  if (!layout.hasSceneBackdrop) {
+    drawCardDecorOverlay(targetCtx, layout, card, timeSec);
+  }
 
   // 3. Centerpiece live waving Diya / Festival emblem + Shimmering Headline Banner
-  if (!layout.hasPhoto) {
+  if (!layout.hasPhoto && !layout.hasSceneBackdrop) {
     drawFestivalCenterpiece(
       targetCtx,
       layout.centerX,

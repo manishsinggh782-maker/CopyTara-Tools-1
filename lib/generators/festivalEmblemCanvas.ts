@@ -49,7 +49,13 @@ const HEADLINE_MAP: Record<GreetingOccasionId, string> = {
   'black-friday': 'Exclusive VIP Surprise',
 };
 
-export function getFestivalHeadline(occasion: GreetingOccasionId): string {
+export function getFestivalHeadline(
+  occasion: GreetingOccasionId,
+  customHeadline?: string
+): string {
+  if (customHeadline && customHeadline.trim()) {
+    return customHeadline.trim();
+  }
   return HEADLINE_MAP[occasion] ?? 'Warm Wishes';
 }
 

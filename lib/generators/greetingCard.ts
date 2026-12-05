@@ -1,5 +1,6 @@
 import {
   GREETING_OCCASIONS,
+  GREETING_SCENE_BACKDROPS,
   GREETING_STICKERS,
   GREETING_THEMES,
   GreetingAspectId,
@@ -11,6 +12,7 @@ import {
   GreetingPhotoFilterId,
   GreetingPhotoFrameId,
   GreetingRevealModeId,
+  GreetingSceneId,
   GreetingStickerId,
   GreetingSurpriseType,
   GreetingTextAnimId,
@@ -65,6 +67,8 @@ export interface GreetingCardPayload {
   photoFlipX: boolean;
   photoZoom: number;
   floatingStickers: FloatingStickerItem[];
+  bgScene: GreetingSceneId;
+  customHeadline: string;
 }
 
 export const DEFAULT_GREETING_CARD: GreetingCardPayload = {
@@ -107,6 +111,8 @@ export const DEFAULT_GREETING_CARD: GreetingCardPayload = {
   photoFlipX: false,
   photoZoom: 100,
   floatingStickers: [],
+  bgScene: 'none',
+  customHeadline: '',
 };
 
 export function createCardFromOccasion(occasionId: GreetingOccasionId): GreetingCardPayload {
@@ -120,6 +126,8 @@ export function createCardFromOccasion(occasionId: GreetingOccasionId): Greeting
     theme: occ.defaultTheme,
     effect: occ.defaultEffect,
     sticker: occ.defaultSticker,
+    bgScene: 'none',
+    customHeadline: '',
     message: personalizeWish(occ.defaultMessage, DEFAULT_GREETING_CARD.recipient),
   };
 }
@@ -162,6 +170,7 @@ const VALID_REVEALS = new Set<string>([
 ]);
 const VALID_FRAMES = new Set<string>(['rounded', 'circle', 'heart', 'polaroid', 'square']);
 const VALID_FILTERS = new Set<string>(['none', 'warm', 'cool', 'vintage', 'bw', 'sepia']);
+const VALID_SCENES = new Set<string>(GREETING_SCENE_BACKDROPS.map((s) => s.id));
 
 export function isSafeHttpUrl(raw: string): boolean {
   const trimmed = raw.trim();
@@ -218,6 +227,8 @@ interface CompactCardWire {
   pf?: string;
   pl?: string;
   fl?: Array<[string, number, number, number, number]>;
+  bs?: string;
+  ch?: string;
 }
 
 function bytesToBase64Url(bytes: Uint8Array): string {
@@ -276,6 +287,8 @@ export function encodeGreetingCard(card: GreetingCardPayload): string {
   }
   if (card.photoFrame !== 'rounded') wire.pf = card.photoFrame;
   if (card.photoFilter !== 'none') wire.pl = card.photoFilter;
+  if (card.bgScene && card.bgScene !== 'none') wire.bs = card.bgScene;
+  if (card.customHeadline.trim()) wire.ch = card.customHeadline.trim().slice(0, 64);
   if (card.floatingStickers.length > 0) {
     wire.fl = card.floatingStickers.slice(0, 8).map((st) => [
       st.emoji.slice(0, 8),
@@ -421,6 +434,9 @@ export function decodeGreetingCard(token: string | null | undefined): GreetingCa
       photoFlipX: false,
       photoZoom: 100,
       floatingStickers,
+      bgScene:
+        parsed.bs && VALID_SCENES.has(parsed.bs) ? (parsed.bs as GreetingSceneId) : 'none',
+      customHeadline: typeof parsed.ch === 'string' ? parsed.ch.slice(0, 64) : '',
     };
   } catch {
     return null;

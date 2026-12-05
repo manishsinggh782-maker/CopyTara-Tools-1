@@ -102,6 +102,63 @@ export type GreetingEffectId =
   | 'none';
 
 export type GreetingAspectId = 'portrait' | 'square' | 'landscape' | 'story';
+
+export type GreetingSceneId =
+  | 'none'
+  | 'ny-lantern-fireworks'
+  | 'ny-champagne-skyline'
+  | 'ny-cozy-candle-snow'
+  | 'xmas-red-lantern-snow'
+  | 'xmas-fireplace-tree'
+  | 'xmas-golden-noel';
+
+export interface GreetingSceneBackdrop {
+  id: GreetingSceneId;
+  label: string;
+  imageSrc: string;
+  occasionGroup: 'new-year' | 'christmas' | 'all';
+}
+
+export const GREETING_SCENE_BACKDROPS: GreetingSceneBackdrop[] = [
+  { id: 'none', label: 'Classic Card (No Photo Scene)', imageSrc: '', occasionGroup: 'all' },
+  {
+    id: 'ny-lantern-fireworks',
+    label: 'Midnight Lantern & Fireworks',
+    imageSrc: '/cards/scenes/ny-lantern-fireworks.jpg',
+    occasionGroup: 'new-year',
+  },
+  {
+    id: 'ny-champagne-skyline',
+    label: 'Golden Skyline Champagne',
+    imageSrc: '/cards/scenes/ny-champagne-skyline.jpg',
+    occasionGroup: 'new-year',
+  },
+  {
+    id: 'ny-cozy-candle-snow',
+    label: 'Cozy Candle & Snow Lights',
+    imageSrc: '/cards/scenes/ny-cozy-candle-snow.jpg',
+    occasionGroup: 'new-year',
+  },
+  {
+    id: 'xmas-red-lantern-snow',
+    label: 'Red Ribbon Lantern & Snow',
+    imageSrc: '/cards/scenes/xmas-red-lantern-snow.jpg',
+    occasionGroup: 'christmas',
+  },
+  {
+    id: 'xmas-fireplace-tree',
+    label: 'Fireplace Tree & Gold Gifts',
+    imageSrc: '/cards/scenes/xmas-fireplace-tree.jpg',
+    occasionGroup: 'christmas',
+  },
+  {
+    id: 'xmas-golden-noel',
+    label: 'Silent Night Starlight Pine',
+    imageSrc: '/cards/scenes/xmas-golden-noel.jpg',
+    occasionGroup: 'christmas',
+  },
+];
+
 export type GreetingPatternId = 'none' | 'dots' | 'grid' | 'stars' | 'waves';
 export type GreetingBorderId = 'solid' | 'double' | 'dashed' | 'ornate' | 'none';
 export type GreetingRevealModeId =
@@ -1490,11 +1547,105 @@ export interface ReadyMadeTemplate {
   galleryGroup?: 'new-year-2027' | 'usa-global' | 'india-festive' | 'celebration';
   styleTag: string;
   colorHex: string;
+  bgScene?: GreetingSceneId;
+  customHeadline?: string;
   quizQuestion?: string;
   quizAnswer?: string;
 }
 
 export const QUICK_FEATURED_TEMPLATES: ReadyMadeTemplate[] = [
+  {
+    id: 'tpl-ny-lantern-fireworks-featured',
+    title: 'Midnight Lantern & Fireworks',
+    occasion: 'new-year',
+    theme: 'new-year-gold',
+    pattern: 'none',
+    borderStyle: 'double',
+    font: 'serif',
+    effect: 'fireworks',
+    sticker: 'fireworks',
+    revealMode: 'instant',
+    aspect: 'portrait',
+    badge: '2027',
+    dateTag: 'January 1, 2027',
+    subtitle: 'Cheers to new beginnings & brighter tomorrows',
+    messageTemplate:
+      'May this New Year bring you good health, great happiness, success and endless joy, {name}! Cheers to new beginnings and brighter tomorrows! 🥂✨',
+    popularityTag: 'Trending',
+    styleTag: 'Gold',
+    colorHex: '#f59e0b',
+    bgScene: 'ny-lantern-fireworks',
+    customHeadline: 'Happy New Year!',
+  },
+  {
+    id: 'tpl-ny-champagne-skyline-featured',
+    title: 'Golden Skyline Champagne',
+    occasion: 'new-year',
+    theme: 'new-year-gold',
+    pattern: 'none',
+    borderStyle: 'double',
+    font: 'serif',
+    effect: 'fireworks',
+    sticker: 'champagne',
+    revealMode: 'instant',
+    aspect: 'portrait',
+    badge: 'HAPPY 2027',
+    dateTag: 'Midnight Toast',
+    subtitle: 'Sparkling skyline & celebratory toast',
+    messageTemplate:
+      'Raising a sparkling glass to you, {name}! Wishing you a luminous 2027 filled with peace, prosperity, and unforgettable moments! 🥂🎆',
+    popularityTag: 'New',
+    styleTag: 'Gold',
+    colorHex: '#d97706',
+    bgScene: 'ny-champagne-skyline',
+    customHeadline: 'Happy New Year 2027!',
+  },
+  {
+    id: 'tpl-xmas-red-lantern-featured',
+    title: 'Red Ribbon Lantern & Snow',
+    occasion: 'christmas',
+    theme: 'winter-snow',
+    pattern: 'none',
+    borderStyle: 'double',
+    font: 'serif',
+    effect: 'snow',
+    sticker: 'tree',
+    revealMode: 'instant',
+    aspect: 'portrait',
+    badge: 'MERRY XMAS',
+    dateTag: 'December 25',
+    subtitle: 'Warm winter lantern & festive cheer',
+    messageTemplate:
+      'Merry Christmas, {name}! May your home glow with candlelight, warm laughter, and timeless holiday magic this season. 🎄🕯️',
+    popularityTag: 'Trending',
+    styleTag: 'Festive',
+    colorHex: '#dc2626',
+    bgScene: 'xmas-red-lantern-snow',
+    customHeadline: 'Merry Christmas!',
+  },
+  {
+    id: 'tpl-xmas-fireplace-featured',
+    title: 'Fireplace Tree & Gold Gifts',
+    occasion: 'christmas',
+    theme: 'emerald-luxe',
+    pattern: 'none',
+    borderStyle: 'ornate',
+    font: 'serif',
+    effect: 'sparkles',
+    sticker: 'gift',
+    revealMode: 'instant',
+    aspect: 'portrait',
+    badge: 'HOLIDAY MAGIC',
+    dateTag: 'December 25',
+    subtitle: 'Cozy hearth, glowing tree & blessings',
+    messageTemplate:
+      'Sending cozy Christmas blessings to you and your family, {name}! May peace, joy, and bright smiles surround your hearth. 🎁✨',
+    popularityTag: 'New',
+    styleTag: 'Gold',
+    colorHex: '#10b981',
+    bgScene: 'xmas-fireplace-tree',
+    customHeadline: 'Merry Christmas!',
+  },
   {
     id: 'tpl-ny-luxury-gold',
     title: 'New Year 2027 Royal Gold',

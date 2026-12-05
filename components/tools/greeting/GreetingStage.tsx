@@ -21,6 +21,7 @@ import {
 import {
   CARD_ASPECT_SPECS,
   GREETING_OCCASIONS,
+  GREETING_SCENE_BACKDROPS,
   GREETING_THEMES,
 } from '@/data/greetingCards';
 import {
@@ -206,6 +207,11 @@ export function GreetingStage({
     () => GREETING_OCCASIONS.find((o) => o.id === card.occasion) ?? GREETING_OCCASIONS[0],
     [card.occasion]
   );
+  const currentScene = useMemo(
+    () => GREETING_SCENE_BACKDROPS.find((s) => s.id === card.bgScene) ?? GREETING_SCENE_BACKDROPS[0],
+    [card.bgScene]
+  );
+  const hasSceneBackdrop = Boolean(currentScene && currentScene.id !== 'none' && currentScene.imageSrc);
   const aspectSpec = CARD_ASPECT_SPECS[card.aspect] ?? CARD_ASPECT_SPECS.portrait;
 
   const displayPhotos = useMemo(() => {
@@ -364,15 +370,39 @@ export function GreetingStage({
                 scale: 0.96,
               }}
               transition={{ duration: 0.28 }}
-              className={`relative flex w-full flex-col items-center overflow-hidden rounded-2xl px-6 pb-8 pt-9 text-center shadow-sm sm:px-7 ${borderClass} ${currentTheme.cardBgClass} ${currentTheme.cardBorderClass}`}
+              className={`relative flex w-full flex-col items-center overflow-hidden rounded-2xl px-6 pt-9 text-center shadow-sm sm:px-7 ${
+                hasSceneBackdrop ? 'min-h-[430px] justify-center pb-16' : 'pb-8'
+              } ${borderClass} ${currentTheme.cardBgClass} ${currentTheme.cardBorderClass}`}
             >
-              <FestivalCardDecor
-                occasion={card.occasion}
-                effect={card.effect}
-                accentHex={currentTheme.swatchHex}
-                isOpened={false}
-              />
-              <p className={`text-xs font-semibold uppercase tracking-widest ${currentTheme.mutedTextClass}`}>
+              {hasSceneBackdrop && (
+                <>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={currentScene.imageSrc}
+                    alt=""
+                    aria-hidden="true"
+                    referrerPolicy="no-referrer"
+                    className="pointer-events-none absolute inset-0 h-full w-full object-cover"
+                  />
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0 bg-gradient-to-b from-slate-950/55 via-slate-950/60 to-slate-950/45"
+                  />
+                </>
+              )}
+              {!hasSceneBackdrop && (
+                <FestivalCardDecor
+                  occasion={card.occasion}
+                  effect={card.effect}
+                  accentHex={currentTheme.swatchHex}
+                  isOpened={false}
+                />
+              )}
+              <p
+                className={`relative z-10 text-xs font-semibold uppercase tracking-widest ${
+                  hasSceneBackdrop ? 'text-amber-200/90' : currentTheme.mutedTextClass
+                }`}
+              >
                 {currentOccasion.shortLabel}
                 {card.badge.trim() ? ` · ${card.badge.trim()}` : ''}
               </p>
@@ -414,12 +444,18 @@ export function GreetingStage({
                   </div>
 
                   <h2
-                    className={`mt-5 text-2xl font-bold tracking-tight sm:text-3xl ${fontClass} ${currentTheme.titleTextClass}`}
+                    className={`relative z-10 mt-5 text-2xl font-bold tracking-tight sm:text-3xl ${fontClass} ${
+                      hasSceneBackdrop ? 'text-white' : currentTheme.titleTextClass
+                    }`}
                   >
                     {card.recipient.trim() ? `For ${card.recipient.trim()}` : 'For Someone Special'}
                   </h2>
 
-                  <p className={`mt-2 text-sm ${currentTheme.mutedTextClass}`}>
+                  <p
+                    className={`relative z-10 mt-2 text-sm ${
+                      hasSceneBackdrop ? 'text-amber-100/85' : currentTheme.mutedTextClass
+                    }`}
+                  >
                     {card.subtitle.trim() || 'A special surprise awaits you'}
                   </p>
 
@@ -514,14 +550,33 @@ export function GreetingStage({
               animate={{ opacity: 1, scale: 1, y: 0, rotateY: 0 }}
               exit={{ opacity: 0, scale: 0.96, y: -8 }}
               transition={{ duration: 0.3 }}
-              className={`relative flex w-full flex-col overflow-hidden rounded-2xl px-6 pb-11 pt-9 shadow-sm sm:px-7 sm:pb-12 ${borderClass} ${alignClass} ${currentTheme.cardBgClass} ${currentTheme.cardBorderClass}`}
+              className={`relative flex w-full flex-col overflow-hidden rounded-2xl px-6 pt-9 shadow-sm sm:px-7 ${
+                hasSceneBackdrop ? 'min-h-[470px] pb-20 sm:pb-24' : 'pb-11 sm:pb-12'
+              } ${borderClass} ${alignClass} ${currentTheme.cardBgClass} ${currentTheme.cardBorderClass}`}
             >
-              <FestivalCardDecor
-                occasion={card.occasion}
-                effect={card.effect}
-                accentHex={currentTheme.swatchHex}
-                isOpened={true}
-              />
+              {hasSceneBackdrop ? (
+                <>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={currentScene.imageSrc}
+                    alt=""
+                    aria-hidden="true"
+                    referrerPolicy="no-referrer"
+                    className="pointer-events-none absolute inset-0 h-full w-full object-cover"
+                  />
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0 bg-gradient-to-b from-slate-950/60 via-slate-950/50 to-slate-950/40"
+                  />
+                </>
+              ) : (
+                <FestivalCardDecor
+                  occasion={card.occasion}
+                  effect={card.effect}
+                  accentHex={currentTheme.swatchHex}
+                  isOpened={true}
+                />
+              )}
               {/* Floating Draggable Stickers */}
               {card.floatingStickers.map((st) => (
                 <div
@@ -557,8 +612,12 @@ export function GreetingStage({
                 </div>
               ))}
 
-              <div className="flex w-full items-center justify-between gap-2">
-                <span className={`text-[11px] font-semibold uppercase tracking-wider ${currentTheme.mutedTextClass}`}>
+              <div className="relative z-10 flex w-full items-center justify-between gap-2">
+                <span
+                  className={`text-[11px] font-semibold uppercase tracking-wider ${
+                    hasSceneBackdrop ? 'text-amber-200/90' : currentTheme.mutedTextClass
+                  }`}
+                >
                   {currentOccasion.shortLabel}
                   {card.badge.trim() ? ` · ${card.badge.trim()}` : ''}
                   {card.dateTag.trim() ? ` · ${card.dateTag.trim()}` : ''}
@@ -567,7 +626,9 @@ export function GreetingStage({
                   <button
                     type="button"
                     onClick={() => setIsOpened(false)}
-                    className={`inline-flex items-center gap-1 rounded-lg px-2 py-1 text-[11px] font-medium hover:underline ${currentTheme.mutedTextClass}`}
+                    className={`inline-flex items-center gap-1 rounded-lg px-2 py-1 text-[11px] font-medium hover:underline ${
+                      hasSceneBackdrop ? 'text-amber-100/80' : currentTheme.mutedTextClass
+                    }`}
                   >
                     <MailOpen className="h-3 w-3" aria-hidden="true" />
                     Reset Reveal
@@ -582,10 +643,12 @@ export function GreetingStage({
                     occasion={card.occasion}
                     sticker={card.sticker}
                     accentHex={currentTheme.swatchHex}
-                    accentTextClass={currentTheme.accentTextClass}
+                    accentTextClass={hasSceneBackdrop ? 'text-amber-200' : currentTheme.accentTextClass}
+                    customHeadline={card.customHeadline}
+                    sceneMode={hasSceneBackdrop}
                     showEmblem={false}
                   />
-                  <div className="mt-3 w-full">
+                  <div className="relative z-10 mt-3 w-full">
                     {displayPhotos.length === 1 ? (
                       <div
                         className={`mx-auto overflow-hidden ${
@@ -644,20 +707,35 @@ export function GreetingStage({
                   occasion={card.occasion}
                   sticker={card.sticker}
                   accentHex={currentTheme.swatchHex}
-                  accentTextClass={currentTheme.accentTextClass}
-                  showEmblem={true}
+                  accentTextClass={hasSceneBackdrop ? 'text-amber-200' : currentTheme.accentTextClass}
+                  customHeadline={card.customHeadline}
+                  sceneMode={hasSceneBackdrop}
+                  showEmblem={!hasSceneBackdrop}
                 />
               )}
 
               <h3
-                className={`mt-4 w-full text-xl font-bold sm:text-2xl ${fontClass} ${trackingClass} ${currentTheme.titleTextClass}`}
-                style={card.textShadow ? { textShadow: '0 2px 10px rgba(0,0,0,0.22)' } : undefined}
+                className={`relative z-10 mt-4 w-full text-xl font-bold sm:text-2xl ${fontClass} ${trackingClass} ${
+                  hasSceneBackdrop ? 'text-white' : currentTheme.titleTextClass
+                }`}
+                style={
+                  card.textShadow || hasSceneBackdrop
+                    ? { textShadow: '0 2px 12px rgba(0,0,0,0.75)' }
+                    : undefined
+                }
               >
                 {card.recipient.trim() ? `Dear ${card.recipient.trim()},` : 'Warm Wishes,'}
               </h3>
 
               <p
-                className={`mt-3 w-full whitespace-pre-wrap break-words leading-relaxed ${bodySizeClass} ${fontClass} ${trackingClass} ${currentTheme.bodyTextClass}`}
+                className={`relative z-10 mt-3 w-full whitespace-pre-wrap break-words leading-relaxed ${bodySizeClass} ${fontClass} ${trackingClass} ${
+                  hasSceneBackdrop ? 'text-amber-50/95' : currentTheme.bodyTextClass
+                }`}
+                style={
+                  hasSceneBackdrop
+                    ? { textShadow: '0 2px 10px rgba(0,0,0,0.8)' }
+                    : undefined
+                }
               >
                 {card.textAnim === 'typewriter' ? (
                   <TypewriterText
@@ -740,7 +818,12 @@ export function GreetingStage({
               )}
 
               {card.sender.trim() && (
-                <p className={`mt-5 w-full text-sm font-semibold ${fontClass} ${currentTheme.accentTextClass}`}>
+                <p
+                  className={`relative z-10 mt-5 w-full text-sm font-semibold ${fontClass} ${
+                    hasSceneBackdrop ? 'text-amber-300' : currentTheme.accentTextClass
+                  }`}
+                  style={hasSceneBackdrop ? { textShadow: '0 2px 8px rgba(0,0,0,0.85)' } : undefined}
+                >
                   With love, {card.sender.trim()}
                 </p>
               )}

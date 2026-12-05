@@ -3,11 +3,15 @@
 import React, { useMemo, useState } from 'react';
 import { Check, Flame, Pencil, Search, Sparkles, Star } from 'lucide-react';
 import {
+  GREETING_SCENE_BACKDROPS,
   GREETING_STICKERS,
   GREETING_THEMES,
   ReadyMadeTemplate,
 } from '@/data/greetingCards';
-import { ALL_READY_MADE_TEMPLATES } from '@/data/greetingTemplates';
+import {
+  ALL_READY_MADE_TEMPLATES,
+  NEW_YEAR_2027_GALLERY,
+} from '@/data/greetingTemplates';
 import { personalizeWish } from '@/lib/generators/greetingCard';
 
 interface TemplateLibraryPanelProps {
@@ -22,7 +26,7 @@ const GROUP_FILTERS: Array<{
   label: string;
 }> = [
   { id: 'all', label: `All (${ALL_READY_MADE_TEMPLATES.length})` },
-  { id: 'new-year-2027', label: 'New Year 2027 (55)' },
+  { id: 'new-year-2027', label: `New Year 2027 (${NEW_YEAR_2027_GALLERY.length})` },
   { id: 'usa-global', label: 'USA & Global' },
   { id: 'india-festive', label: 'India Festive' },
   { id: 'celebration', label: 'Birthday, Love & More' },
@@ -113,7 +117,7 @@ export function TemplateLibraryPanel({
               setQuery(e.target.value);
               setVisibleCount(18);
             }}
-            placeholder="Search New Year 2027, Thanksgiving, Halloween, Diwali, Shayari..."
+            placeholder="Search New Year 2027, Christmas, Diwali, Shayari..."
             aria-label="Search ready-made templates"
             className="h-9 w-full rounded-xl border border-zinc-200 bg-zinc-50 pl-8 pr-3 text-xs text-zinc-950 placeholder-zinc-400 focus:border-indigo-500 focus:bg-white focus:outline-none dark:border-zinc-800 dark:bg-zinc-950 dark:text-white dark:placeholder-zinc-500 dark:focus:bg-zinc-950"
           />
@@ -172,6 +176,11 @@ export function TemplateLibraryPanel({
               const theme = GREETING_THEMES.find((t) => t.id === tpl.theme) ?? GREETING_THEMES[0];
               const sticker =
                 GREETING_STICKERS.find((s) => s.id === tpl.sticker) ?? GREETING_STICKERS[0];
+              const scene =
+                tpl.bgScene && tpl.bgScene !== 'none'
+                  ? GREETING_SCENE_BACKDROPS.find((s) => s.id === tpl.bgScene)
+                  : undefined;
+              const hasScene = Boolean(scene?.imageSrc);
               const active = activeTemplateId === tpl.id;
               const previewMsg = personalizeWish(tpl.messageTemplate, recipientName || 'Friend');
 
@@ -189,24 +198,46 @@ export function TemplateLibraryPanel({
                       className="relative overflow-hidden rounded-lg border p-3 text-center"
                       style={{
                         background: `linear-gradient(135deg, ${theme.pngBgStart}, ${theme.pngBgEnd})`,
-                        borderColor: theme.pngCardBorder,
+                        borderColor: hasScene ? '#f59e0b80' : theme.pngCardBorder,
                       }}
                     >
-                      <div className="flex items-center justify-between gap-1">
+                      {hasScene && scene && (
+                        <>
+                          <img
+                            src={scene.imageSrc}
+                            alt=""
+                            aria-hidden="true"
+                            referrerPolicy="no-referrer"
+                            className="pointer-events-none absolute inset-0 h-full w-full object-cover"
+                          />
+                          <div
+                            aria-hidden="true"
+                            className="pointer-events-none absolute inset-0 bg-gradient-to-b from-slate-950/75 via-slate-950/50 to-slate-950/85"
+                          />
+                        </>
+                      )}
+
+                      <div className="relative z-10 flex items-center justify-between gap-1">
                         <span
                           className="rounded px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wider"
                           style={{
-                            backgroundColor: theme.pngAccentColor,
-                            color: theme.pngAccentTextColor,
+                            backgroundColor: hasScene ? '#f59e0b' : theme.pngAccentColor,
+                            color: hasScene ? '#09090b' : theme.pngAccentTextColor,
                           }}
                         >
-                          {tpl.badge}
+                          {hasScene ? `LUXE · ${tpl.badge}` : tpl.badge}
                         </span>
-                        <span className="inline-flex items-center gap-0.5 rounded bg-black/10 px-1.5 py-0.5 text-[10px] font-semibold text-zinc-900 dark:bg-white/15 dark:text-white">
+                        <span
+                          className={`inline-flex items-center gap-0.5 rounded px-1.5 py-0.5 text-[10px] font-semibold ${
+                            hasScene
+                              ? 'bg-black/55 text-amber-200'
+                              : 'bg-black/10 text-zinc-900 dark:bg-white/15 dark:text-white'
+                          }`}
+                        >
                           {tpl.popularityTag === 'Trending' ? (
                             <Flame className="h-2.5 w-2.5 text-amber-500" />
                           ) : tpl.popularityTag === 'New' ? (
-                            <Sparkles className="h-2.5 w-2.5 text-indigo-500" />
+                            <Sparkles className="h-2.5 w-2.5 text-indigo-400" />
                           ) : (
                             <Star className="h-2.5 w-2.5 text-rose-500" />
                           )}
@@ -215,24 +246,32 @@ export function TemplateLibraryPanel({
                       </div>
 
                       <div
-                        className="mt-2 rounded-md border px-2.5 py-2"
+                        className="relative z-10 mt-2 rounded-md border px-2.5 py-2 backdrop-blur-[2px]"
                         style={{
-                          backgroundColor: theme.pngCardBg,
-                          borderColor: theme.pngCardBorder,
+                          backgroundColor: hasScene ? 'rgba(9, 12, 24, 0.55)' : theme.pngCardBg,
+                          borderColor: hasScene ? 'rgba(251, 191, 36, 0.35)' : theme.pngCardBorder,
                         }}
                       >
-                        <div className="text-xl leading-none" aria-hidden="true">
-                          {sticker.emoji}
-                        </div>
-                        <p
-                          className="mt-1 truncate text-xs font-bold"
-                          style={{ color: theme.pngTitleColor }}
-                        >
-                          {tpl.title}
-                        </p>
+                        {hasScene ? (
+                          <p className="font-serif text-sm font-bold italic text-amber-300 drop-shadow">
+                            {tpl.customHeadline || tpl.title}
+                          </p>
+                        ) : (
+                          <>
+                            <div className="text-xl leading-none" aria-hidden="true">
+                              {sticker.emoji}
+                            </div>
+                            <p
+                              className="mt-1 truncate text-xs font-bold"
+                              style={{ color: theme.pngTitleColor }}
+                            >
+                              {tpl.title}
+                            </p>
+                          </>
+                        )}
                         <p
                           className="mt-0.5 line-clamp-2 text-[10px] leading-snug"
-                          style={{ color: theme.pngBodyColor }}
+                          style={{ color: hasScene ? '#f4f4f5' : theme.pngBodyColor }}
                         >
                           {previewMsg}
                         </p>
@@ -243,7 +282,9 @@ export function TemplateLibraryPanel({
                       <span>
                         {tpl.styleTag} · {tpl.aspect}
                       </span>
-                      <span className="capitalize">Reveal: {tpl.revealMode}</span>
+                      <span className="capitalize">
+                        {hasScene ? 'Scene Photo' : `Reveal: ${tpl.revealMode}`}
+                      </span>
                     </div>
                   </div>
 

@@ -1,6 +1,7 @@
 import {
   CARD_ASPECT_SPECS,
   GREETING_OCCASIONS,
+  GREETING_SCENE_BACKDROPS,
   GREETING_THEMES,
   GreetingPhotoFilterId,
 } from '@/data/greetingCards';
@@ -21,6 +22,7 @@ export interface GreetingCanvasLayout {
   cardH: number;
   centerX: number;
   hasPhoto: boolean;
+  hasSceneBackdrop: boolean;
   emblemY: number;
   emblemSize: number;
   bannerY: number;
@@ -269,16 +271,55 @@ export function drawFestivalBannerCanvas(
   layout: GreetingCanvasLayout,
   timeSec: number
 ) {
-  const { centerX, bannerY, bannerW, bannerH, headline, accentColor, titleColor } = layout;
+  const { centerX, bannerY, bannerW, bannerH, headline, accentColor, titleColor, hasSceneBackdrop } =
+    layout;
   const x = centerX - bannerW / 2;
   const y = bannerY;
 
   ctx.save();
-  // Gentle breathing scale for animated festival headline pill
   const pulse = 1 + Math.sin(timeSec * 2.4) * 0.018;
   ctx.translate(centerX, y + bannerH / 2);
   ctx.scale(pulse, pulse);
   ctx.translate(-centerX, -(y + bannerH / 2));
+
+  if (hasSceneBackdrop) {
+    // Luxury golden metallic calligraphic lettering directly over night sky
+    const sweepShift = Math.sin(timeSec * 2.2) * 0.15;
+    const goldGrad = ctx.createLinearGradient(
+      centerX - bannerW / 2,
+      y,
+      centerX + bannerW / 2,
+      y + bannerH
+    );
+    goldGrad.addColorStop(0, '#FEF3C7');
+    goldGrad.addColorStop(Math.max(0.1, Math.min(0.9, 0.45 + sweepShift)), '#FDE047');
+    goldGrad.addColorStop(1, '#F59E0B');
+
+    ctx.shadowColor = 'rgba(245, 158, 11, 0.72)';
+    ctx.shadowBlur = 18;
+    ctx.shadowOffsetY = 4;
+    ctx.fillStyle = goldGrad;
+    ctx.font = 'italic 800 50px Georgia, "Times New Roman", serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(headline, centerX, y + bannerH / 2, layout.cardW - 80);
+
+    // Subtle gold underline accent
+    ctx.shadowBlur = 0;
+    const lineGrad = ctx.createLinearGradient(centerX - 130, 0, centerX + 130, 0);
+    lineGrad.addColorStop(0, 'rgba(251, 191, 36, 0)');
+    lineGrad.addColorStop(0.5, 'rgba(253, 224, 71, 0.9)');
+    lineGrad.addColorStop(1, 'rgba(251, 191, 36, 0)');
+    ctx.strokeStyle = lineGrad;
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.moveTo(centerX - 125, y + bannerH + 6);
+    ctx.lineTo(centerX + 125, y + bannerH + 6);
+    ctx.stroke();
+
+    ctx.restore();
+    return;
+  }
 
   // Soft tinted gradient pill matching theme accent
   const bgGrad = ctx.createLinearGradient(x, y, x + bannerW, y);
@@ -373,9 +414,39 @@ export async function renderGreetingCardBase(
   ctx.fill();
   ctx.restore();
 
+  const sceneSpec = GREETING_SCENE_BACKDROPS.find((s) => s.id === card.bgScene);
+  const sceneImg =
+    sceneSpec && sceneSpec.id !== 'none' && sceneSpec.imageSrc
+      ? await loadCanvasImage(sceneSpec.imageSrc)
+      : null;
+  const hasSceneBackdrop = Boolean(sceneImg);
+
+  if (sceneImg) {
+    ctx.save();
+    drawRoundedRect(ctx, padX, padY, cardW, cardH, 42);
+    ctx.clip();
+    const sc = Math.max(cardW / sceneImg.width, cardH / sceneImg.height);
+    const sw = sceneImg.width * sc;
+    const sh = sceneImg.height * sc;
+    ctx.drawImage(sceneImg, padX + (cardW - sw) / 2, padY + (cardH - sh) / 2, sw, sh);
+
+    const scrim = ctx.createLinearGradient(0, padY, 0, padY + cardH);
+    scrim.addColorStop(0, 'rgba(7, 11, 24, 0.56)');
+    scrim.addColorStop(0.45, 'rgba(7, 11, 24, 0.48)');
+    scrim.addColorStop(1, 'rgba(7, 11, 24, 0.42)');
+    ctx.fillStyle = scrim;
+    ctx.fillRect(padX, padY, cardW, cardH);
+    ctx.restore();
+  }
+
+  const effectiveTitleColor = hasSceneBackdrop ? '#ffffff' : theme.pngTitleColor;
+  const effectiveBodyColor = hasSceneBackdrop ? '#fef3c7' : theme.pngBodyColor;
+  const effectiveMutedColor = hasSceneBackdrop ? '#fde68a' : theme.pngMutedColor;
+  const effectiveAccentColor = hasSceneBackdrop ? '#f59e0b' : theme.pngAccentColor;
+
   if (card.borderStyle !== 'none') {
     ctx.save();
-    ctx.strokeStyle = theme.pngCardBorder;
+    ctx.strokeStyle = hasSceneBackdrop ? 'rgba(251, 191, 36, 0.65)' : theme.pngCardBorder;
     if (card.borderStyle === 'dashed') {
       ctx.setLineDash([14, 10]);
       ctx.lineWidth = 4;
@@ -471,10 +542,12 @@ export async function renderGreetingCardBase(
     if (im) loadedImgs.push(im);
   }
 
-  const headline = getFestivalHeadline(card.occasion);
-  ctx.font = '800 30px system-ui, -apple-system, sans-serif';
+  const headline = getFestivalHeadline(card.occasion, card.customHeadline);
+  ctx.font = hasSceneBackdrop
+    ? 'italic 800 50px Georgia, "Times New Roman", serif'
+    : '800 30px system-ui, -apple-system, sans-serif';
   const headlineW = Math.min(cardW - 110, Math.max(260, ctx.measureText(headline).width + 76));
-  const bannerH = 50;
+  const bannerH = hasSceneBackdrop ? 64 : 50;
 
   let emblemY = cursorY + 80;
   const emblemSize = card.aspect === 'landscape' ? 148 : 196;
@@ -591,6 +664,10 @@ export async function renderGreetingCardBase(
     }
 
     cursorY += boxH + (isPolaroid ? 72 : 38);
+  } else if (hasSceneBackdrop) {
+    emblemY = cursorY + 24;
+    bannerY = cursorY + (card.aspect === 'landscape' ? 14 : 24);
+    cursorY = bannerY + bannerH + (card.aspect === 'landscape' ? 18 : 26);
   } else {
     emblemY = cursorY + (card.aspect === 'landscape' ? 68 : 96);
     bannerY = emblemY + (card.aspect === 'landscape' ? 56 : 74);
@@ -602,12 +679,12 @@ export async function renderGreetingCardBase(
     ? `For ${card.recipient.trim()}`
     : 'A Special Surprise';
   ctx.save();
-  if (card.textShadow) {
-    ctx.shadowColor = 'rgba(0,0,0,0.22)';
-    ctx.shadowBlur = 10;
+  if (card.textShadow || hasSceneBackdrop) {
+    ctx.shadowColor = 'rgba(0,0,0,0.68)';
+    ctx.shadowBlur = 12;
     ctx.shadowOffsetY = 4;
   }
-  ctx.fillStyle = theme.pngTitleColor;
+  ctx.fillStyle = effectiveTitleColor;
   ctx.font = `700 ${card.fontSize === 'lg' ? 54 : card.fontSize === 'sm' ? 42 : 48}px ${fontFamily}`;
   ctx.textAlign = card.textAlign;
   ctx.textBaseline = 'top';
@@ -617,17 +694,23 @@ export async function renderGreetingCardBase(
 
   // Subtitle
   if (card.subtitle.trim()) {
-    ctx.fillStyle = theme.pngMutedColor;
+    ctx.save();
+    if (hasSceneBackdrop) {
+      ctx.shadowColor = 'rgba(0,0,0,0.72)';
+      ctx.shadowBlur = 8;
+    }
+    ctx.fillStyle = effectiveMutedColor;
     ctx.font = `500 24px system-ui, -apple-system, sans-serif`;
     ctx.textAlign = card.textAlign;
     ctx.fillText(card.subtitle.trim(), alignX, cursorY, cardW - 140);
+    ctx.restore();
     cursorY += 44;
   } else {
     cursorY += 16;
   }
 
   // Divider line
-  ctx.strokeStyle = theme.pngCardBorder;
+  ctx.strokeStyle = hasSceneBackdrop ? 'rgba(253, 224, 71, 0.5)' : theme.pngCardBorder;
   ctx.lineWidth = 2;
   ctx.beginPath();
   ctx.moveTo(centerX - 110, cursorY);
@@ -640,8 +723,14 @@ export async function renderGreetingCardBase(
   const baseBody = card.fontSize === 'lg' ? 35 : card.fontSize === 'sm' ? 27 : 31;
   const bodyFontSize = card.message.length > 260 ? Math.max(23, baseBody - 5) : baseBody;
   const lineHeight = bodyFontSize * 1.46;
+  ctx.save();
+  if (hasSceneBackdrop) {
+    ctx.shadowColor = 'rgba(0,0,0,0.78)';
+    ctx.shadowBlur = 10;
+    ctx.shadowOffsetY = 2;
+  }
   ctx.font = `500 ${bodyFontSize}px ${fontFamily}`;
-  ctx.fillStyle = theme.pngBodyColor;
+  ctx.fillStyle = effectiveBodyColor;
   ctx.textAlign = card.textAlign;
 
   const lines = wrapTextLines(ctx, card.message.trim(), textMaxW).slice(
@@ -652,6 +741,7 @@ export async function renderGreetingCardBase(
     ctx.fillText(line, alignX, cursorY, textMaxW);
     cursorY += lineHeight;
   }
+  ctx.restore();
 
   // 7. Secret Link / Coupon Callout
   if (card.surpriseType === 'link' && card.secretLink.trim()) {
@@ -687,18 +777,30 @@ export async function renderGreetingCardBase(
   // 9. Sender Footer + CopyTara Signature
   const footerY = padY + cardH - 102;
   if (card.sender.trim()) {
-    ctx.fillStyle = theme.pngTitleColor;
+    ctx.save();
+    if (hasSceneBackdrop) {
+      ctx.shadowColor = 'rgba(0,0,0,0.85)';
+      ctx.shadowBlur = 10;
+    }
+    ctx.fillStyle = hasSceneBackdrop ? '#FCD34D' : theme.pngTitleColor;
     ctx.font = `700 28px ${fontFamily}`;
     ctx.textAlign = 'center';
     ctx.textBaseline = 'top';
     ctx.fillText(`With love, ${card.sender.trim()}`, centerX, footerY - 24, cardW - 120);
+    ctx.restore();
   }
 
-  ctx.fillStyle = theme.pngMutedColor;
+  ctx.save();
+  if (hasSceneBackdrop) {
+    ctx.shadowColor = 'rgba(0,0,0,0.85)';
+    ctx.shadowBlur = 8;
+  }
+  ctx.fillStyle = effectiveMutedColor;
   ctx.font = '600 18px system-ui, -apple-system, sans-serif';
   ctx.textAlign = 'center';
   ctx.textBaseline = 'top';
   ctx.fillText('Created free on CopyTara · copytara.pdftara.com', centerX, footerY + 26);
+  ctx.restore();
 
   const layout: GreetingCanvasLayout = {
     width,
@@ -709,19 +811,20 @@ export async function renderGreetingCardBase(
     cardH,
     centerX,
     hasPhoto,
+    hasSceneBackdrop,
     emblemY,
     emblemSize,
     bannerY,
     bannerW: headlineW,
     bannerH,
     headline,
-    accentColor: theme.pngAccentColor,
+    accentColor: effectiveAccentColor,
     accentTextColor: theme.pngAccentTextColor,
-    titleColor: theme.pngTitleColor,
+    titleColor: effectiveTitleColor,
   };
 
   if (!options?.omitLiveCenterpiece) {
-    if (!hasPhoto) {
+    if (!hasPhoto && !hasSceneBackdrop) {
       drawFestivalCenterpiece(
         ctx,
         centerX,

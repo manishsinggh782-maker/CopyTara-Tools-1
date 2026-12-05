@@ -36,6 +36,7 @@ import {
 import {
   CARD_ASPECT_SPECS,
   GREETING_OCCASIONS,
+  GREETING_SCENE_BACKDROPS,
   GREETING_STICKERS,
   GREETING_THEMES,
   GREETING_WISHES,
@@ -283,6 +284,8 @@ export function GreetingCardTool({
           badge: found.badge,
           dateTag: found.dateTag,
           subtitle: found.subtitle,
+          bgScene: found.bgScene ?? 'none',
+          customHeadline: found.customHeadline ?? '',
           message: personalizeWish(found.messageTemplate, prev.recipient),
           quizQuestion: found.quizQuestion ?? '',
           quizAnswer: found.quizAnswer ?? '',
@@ -314,6 +317,8 @@ export function GreetingCardTool({
         badge: tpl.badge,
         dateTag: tpl.dateTag,
         subtitle: tpl.subtitle,
+        bgScene: tpl.bgScene ?? 'none',
+        customHeadline: tpl.customHeadline ?? '',
         message: personalizeWish(tpl.messageTemplate, prev.recipient),
         quizQuestion: tpl.quizQuestion ?? '',
         quizAnswer: tpl.quizAnswer ?? '',
@@ -409,6 +414,8 @@ export function GreetingCardTool({
       theme: occ.defaultTheme,
       effect: occ.defaultEffect,
       sticker: occ.defaultSticker,
+      bgScene: 'none',
+      customHeadline: '',
       message: personalizeWish(occ.defaultMessage, card.recipient),
     });
   };
@@ -430,6 +437,8 @@ export function GreetingCardTool({
       badge: tpl.badge,
       dateTag: tpl.dateTag,
       subtitle: tpl.subtitle,
+      bgScene: tpl.bgScene ?? 'none',
+      customHeadline: tpl.customHeadline ?? '',
       message: personalizeWish(tpl.messageTemplate, card.recipient),
       quizQuestion: tpl.quizQuestion ?? '',
       quizAnswer: tpl.quizAnswer ?? '',
@@ -817,7 +826,7 @@ export function GreetingCardTool({
             onClick={() => setActiveTab('templates')}
             className="ml-auto text-xs font-semibold text-indigo-600 hover:underline dark:text-indigo-400"
           >
-            Browse All 135 Editable Templates →
+            Browse All Editable Templates →
           </button>
         </div>
       </div>
@@ -1172,6 +1181,20 @@ export function GreetingCardTool({
                   />
                 </div>
                 <div className="sm:col-span-2">
+                  <label htmlFor="gc-headline" className="mb-1 block text-xs font-medium text-zinc-700 dark:text-zinc-300">
+                    Golden Banner Headline (Editable)
+                  </label>
+                  <input
+                    id="gc-headline"
+                    type="text"
+                    maxLength={64}
+                    value={card.customHeadline}
+                    onChange={(e) => updateCard({ customHeadline: e.target.value })}
+                    placeholder="e.g. Happy New Year! / Merry Christmas! / Shubh Diwali!"
+                    className="h-10 w-full rounded-xl border border-zinc-200 bg-zinc-50 px-3.5 text-sm text-zinc-950 focus:border-indigo-500 focus:bg-white focus:outline-none dark:border-zinc-800 dark:bg-zinc-950 dark:text-white dark:focus:bg-zinc-950"
+                  />
+                </div>
+                <div className="sm:col-span-2">
                   <label htmlFor="gc-subtitle" className="mb-1 block text-xs font-medium text-zinc-700 dark:text-zinc-300">
                     Envelope / Cover Subtitle
                   </label>
@@ -1502,6 +1525,62 @@ export function GreetingCardTool({
           {/* TAB 4: DESIGN, CANVAS, TYPOGRAPHY, STICKERS & EFFECTS */}
           {activeTab === 'design' && (
             <div className="mt-5 space-y-5">
+              {/* Luxury Photographic Scene Backdrop Picker */}
+              <div>
+                <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+                  <span className="text-xs font-semibold uppercase tracking-wider text-zinc-500 dark:text-zinc-400">
+                    Luxury Festive Scene Backdrop (Optional)
+                  </span>
+                  {card.bgScene !== 'none' && (
+                    <button
+                      type="button"
+                      onClick={() => updateCard({ bgScene: 'none' })}
+                      className="text-[11px] font-semibold text-rose-600 hover:underline dark:text-rose-400"
+                    >
+                      Clear Photo Scene
+                    </button>
+                  )}
+                </div>
+                <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+                  {GREETING_SCENE_BACKDROPS.map((sc) => {
+                    const active = card.bgScene === sc.id;
+                    return (
+                      <button
+                        key={sc.id}
+                        type="button"
+                        onClick={() => {
+                          updateCard({ bgScene: sc.id });
+                          if (sc.id !== 'none') setIsOpened(true);
+                        }}
+                        className={`group relative overflow-hidden rounded-xl border text-left transition-all ${
+                          active
+                            ? 'border-amber-500 ring-1 ring-amber-500'
+                            : 'border-zinc-200 hover:border-indigo-400 dark:border-zinc-800'
+                        }`}
+                      >
+                        <div className="relative h-14 w-full bg-zinc-100 dark:bg-zinc-950">
+                          {sc.imageSrc ? (
+                            <img
+                              src={sc.imageSrc}
+                              alt={sc.label}
+                              referrerPolicy="no-referrer"
+                              className="h-full w-full object-cover"
+                            />
+                          ) : (
+                            <div className="flex h-full w-full items-center justify-center text-[11px] font-semibold text-zinc-500">
+                              Classic
+                            </div>
+                          )}
+                        </div>
+                        <div className="bg-white px-2 py-1.5 text-[10px] font-semibold leading-tight text-zinc-800 dark:bg-zinc-950 dark:text-zinc-200">
+                          <span className="line-clamp-1">{sc.label}</span>
+                        </div>
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+
               {/* Theme Picker with Style Filter */}
               <div>
                 <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
