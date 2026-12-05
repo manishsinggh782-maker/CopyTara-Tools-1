@@ -21,7 +21,6 @@ import {
 import {
   CARD_ASPECT_SPECS,
   GREETING_OCCASIONS,
-  GREETING_STICKERS,
   GREETING_THEMES,
 } from '@/data/greetingCards';
 import {
@@ -32,6 +31,7 @@ import {
 import { buildCssFilterString } from '@/lib/generators/greetingCardPng';
 import { FestivalCanvasScene } from './FestivalCanvasScene';
 import { FestivalCardDecor } from './FestivalCardDecor';
+import { FestivalCenterpiece } from './FestivalCenterpiece';
 
 function ScratchRevealCover({
   accentHex,
@@ -205,10 +205,6 @@ export function GreetingStage({
   const currentOccasion = useMemo(
     () => GREETING_OCCASIONS.find((o) => o.id === card.occasion) ?? GREETING_OCCASIONS[0],
     [card.occasion]
-  );
-  const currentSticker = useMemo(
-    () => GREETING_STICKERS.find((s) => s.id === card.sticker) ?? GREETING_STICKERS[0],
-    [card.sticker]
   );
   const aspectSpec = CARD_ASPECT_SPECS[card.aspect] ?? CARD_ASPECT_SPECS.portrait;
 
@@ -579,65 +575,78 @@ export function GreetingStage({
                 )}
               </div>
 
-              {/* Photo Collage or Single Photo or Sticker */}
+              {/* Live Animated Festival Headline Banner & Photo Collage or Centerpiece */}
               {displayPhotos.length > 0 ? (
-                <div className="mt-4 w-full">
-                  {displayPhotos.length === 1 ? (
-                    <div
-                      className={`mx-auto overflow-hidden ${
-                        card.photoFrame === 'polaroid'
-                          ? 'max-w-[260px] rounded-md bg-white p-2.5 pb-6 shadow-md'
-                          : card.photoFrame === 'circle'
-                            ? 'h-44 w-44 rounded-full border-2 border-zinc-200 dark:border-zinc-700'
-                            : card.photoFrame === 'square'
-                              ? 'w-full border border-zinc-200 dark:border-zinc-800'
-                              : 'w-full rounded-xl border border-zinc-200 dark:border-zinc-800'
-                      }`}
-                      style={
-                        card.photoFrame === 'heart'
-                          ? { clipPath: 'polygon(50% 92%, 8% 52%, 4% 28%, 18% 10%, 36% 10%, 50% 26%, 64% 10%, 82% 10%, 96% 28%, 92% 52%)' }
-                          : undefined
-                      }
-                    >
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img
-                        src={displayPhotos[0]}
-                        alt={`Greeting card visual for ${card.recipient || 'recipient'}`}
-                        referrerPolicy="no-referrer"
-                        className={`w-full object-cover transition-transform ${
-                          card.photoFrame === 'circle' || card.photoFrame === 'heart'
-                            ? 'h-44'
-                            : 'h-44'
+                <>
+                  <FestivalCenterpiece
+                    occasion={card.occasion}
+                    sticker={card.sticker}
+                    accentHex={currentTheme.swatchHex}
+                    accentTextClass={currentTheme.accentTextClass}
+                    showEmblem={false}
+                  />
+                  <div className="mt-3 w-full">
+                    {displayPhotos.length === 1 ? (
+                      <div
+                        className={`mx-auto overflow-hidden ${
+                          card.photoFrame === 'polaroid'
+                            ? 'max-w-[260px] rounded-md bg-white p-2.5 pb-6 shadow-md'
+                            : card.photoFrame === 'circle'
+                              ? 'h-44 w-44 rounded-full border-2 border-zinc-200 dark:border-zinc-700'
+                              : card.photoFrame === 'square'
+                                ? 'w-full border border-zinc-200 dark:border-zinc-800'
+                                : 'w-full rounded-xl border border-zinc-200 dark:border-zinc-800'
                         }`}
-                        style={{
-                          filter: photoFilterStyle,
-                          transform: beforeAfterOriginal
-                            ? 'none'
-                            : `rotate(${card.photoRotate}deg) scaleX(${card.photoFlipX ? -1 : 1}) scale(${card.photoZoom / 100})`,
-                        }}
-                      />
-                    </div>
-                  ) : (
-                    <div className={`grid gap-2 ${displayPhotos.length === 2 ? 'grid-cols-2' : 'grid-cols-3'}`}>
-                      {displayPhotos.slice(0, 3).map((src, idx) => (
-                        <div key={idx} className="overflow-hidden rounded-xl border border-zinc-200 dark:border-zinc-800">
-                          {/* eslint-disable-next-line @next/next/no-img-element */}
-                          <img
-                            src={src}
-                            alt={`Collage photo ${idx + 1}`}
-                            referrerPolicy="no-referrer"
-                            className="h-32 w-full object-cover"
-                            style={{ filter: photoFilterStyle }}
-                          />
-                        </div>
-                      ))}
-                    </div>
-                  )}
-                </div>
+                        style={
+                          card.photoFrame === 'heart'
+                            ? { clipPath: 'polygon(50% 92%, 8% 52%, 4% 28%, 18% 10%, 36% 10%, 50% 26%, 64% 10%, 82% 10%, 96% 28%, 92% 52%)' }
+                            : undefined
+                        }
+                      >
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img
+                          src={displayPhotos[0]}
+                          alt={`Greeting card visual for ${card.recipient || 'recipient'}`}
+                          referrerPolicy="no-referrer"
+                          className={`w-full object-cover transition-transform ${
+                            card.photoFrame === 'circle' || card.photoFrame === 'heart'
+                              ? 'h-44'
+                              : 'h-44'
+                          }`}
+                          style={{
+                            filter: photoFilterStyle,
+                            transform: beforeAfterOriginal
+                              ? 'none'
+                              : `rotate(${card.photoRotate}deg) scaleX(${card.photoFlipX ? -1 : 1}) scale(${card.photoZoom / 100})`,
+                          }}
+                        />
+                      </div>
+                    ) : (
+                      <div className={`grid gap-2 ${displayPhotos.length === 2 ? 'grid-cols-2' : 'grid-cols-3'}`}>
+                        {displayPhotos.slice(0, 3).map((src, idx) => (
+                          <div key={idx} className="overflow-hidden rounded-xl border border-zinc-200 dark:border-zinc-800">
+                            {/* eslint-disable-next-line @next/next/no-img-element */}
+                            <img
+                              src={src}
+                              alt={`Collage photo ${idx + 1}`}
+                              referrerPolicy="no-referrer"
+                              className="h-32 w-full object-cover"
+                              style={{ filter: photoFilterStyle }}
+                            />
+                          </div>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                </>
               ) : (
-                <div className="mt-4 text-5xl leading-none select-none" aria-hidden="true">
-                  {currentSticker.emoji}
-                </div>
+                <FestivalCenterpiece
+                  occasion={card.occasion}
+                  sticker={card.sticker}
+                  accentHex={currentTheme.swatchHex}
+                  accentTextClass={currentTheme.accentTextClass}
+                  showEmblem={true}
+                />
               )}
 
               <h3

@@ -1,13 +1,36 @@
 import {
   CARD_ASPECT_SPECS,
   GREETING_OCCASIONS,
-  GREETING_STICKERS,
   GREETING_THEMES,
   GreetingPhotoFilterId,
 } from '@/data/greetingCards';
 import { GreetingCardPayload, isSafeHttpUrl } from './greetingCard';
+import {
+  drawFestivalCenterpiece,
+  getFestivalHeadline,
+} from './festivalEmblemCanvas';
 
-export type CardExportFormat = 'png' | 'jpg' | 'pdf';
+export type CardExportFormat = 'png' | 'jpg' | 'pdf' | 'gif' | 'video';
+
+export interface GreetingCanvasLayout {
+  width: number;
+  height: number;
+  cardX: number;
+  cardY: number;
+  cardW: number;
+  cardH: number;
+  centerX: number;
+  hasPhoto: boolean;
+  emblemY: number;
+  emblemSize: number;
+  bannerY: number;
+  bannerW: number;
+  bannerH: number;
+  headline: string;
+  accentColor: string;
+  accentTextColor: string;
+  titleColor: string;
+}
 
 function drawRoundedRect(
   ctx: CanvasRenderingContext2D,
@@ -241,15 +264,69 @@ function buildSinglePagePdfFromJpeg(
   return new Blob(chunks as BlobPart[], { type: 'application/pdf' });
 }
 
-export async function renderGreetingCardCanvas(
+export function drawFestivalBannerCanvas(
+  ctx: CanvasRenderingContext2D,
+  layout: GreetingCanvasLayout,
+  timeSec: number
+) {
+  const { centerX, bannerY, bannerW, bannerH, headline, accentColor, titleColor } = layout;
+  const x = centerX - bannerW / 2;
+  const y = bannerY;
+
+  ctx.save();
+  // Gentle breathing scale for animated festival headline pill
+  const pulse = 1 + Math.sin(timeSec * 2.4) * 0.018;
+  ctx.translate(centerX, y + bannerH / 2);
+  ctx.scale(pulse, pulse);
+  ctx.translate(-centerX, -(y + bannerH / 2));
+
+  // Soft tinted gradient pill matching theme accent
+  const bgGrad = ctx.createLinearGradient(x, y, x + bannerW, y);
+  bgGrad.addColorStop(0, `${accentColor}26`);
+  bgGrad.addColorStop(0.5, `${accentColor}45`);
+  bgGrad.addColorStop(1, `${accentColor}26`);
+
+  drawRoundedRect(ctx, x, y, bannerW, bannerH, bannerH / 2);
+  ctx.fillStyle = bgGrad;
+  ctx.fill();
+
+  ctx.strokeStyle = `${accentColor}88`;
+  ctx.lineWidth = 2;
+  ctx.stroke();
+
+  // Animated light sweep across pill
+  const sweepPhase = (timeSec * 0.55) % 1.4;
+  if (sweepPhase <= 1) {
+    ctx.save();
+    drawRoundedRect(ctx, x, y, bannerW, bannerH, bannerH / 2);
+    ctx.clip();
+    const sweepX = x - 80 + sweepPhase * (bannerW + 160);
+    const shimmer = ctx.createLinearGradient(sweepX - 50, y, sweepX + 50, y);
+    shimmer.addColorStop(0, 'rgba(255,255,255,0)');
+    shimmer.addColorStop(0.5, 'rgba(255,255,255,0.42)');
+    shimmer.addColorStop(1, 'rgba(255,255,255,0)');
+    ctx.fillStyle = shimmer;
+    ctx.fillRect(sweepX - 55, y, 110, bannerH);
+    ctx.restore();
+  }
+
+  ctx.fillStyle = titleColor;
+  ctx.font = '800 30px system-ui, -apple-system, sans-serif';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText(headline, centerX, y + bannerH / 2 + 1, bannerW - 36);
+  ctx.restore();
+}
+
+export async function renderGreetingCardBase(
   card: GreetingCardPayload,
-  localImages?: string[] | string | null
-): Promise<HTMLCanvasElement | null> {
+  localImages?: string[] | string | null,
+  options?: { omitLiveCenterpiece?: boolean }
+): Promise<{ canvas: HTMLCanvasElement; layout: GreetingCanvasLayout } | null> {
   if (typeof document === 'undefined') return null;
 
   const theme = GREETING_THEMES.find((t) => t.id === card.theme) ?? GREETING_THEMES[0];
   const occasion = GREETING_OCCASIONS.find((o) => o.id === card.occasion) ?? GREETING_OCCASIONS[0];
-  const sticker = GREETING_STICKERS.find((s) => s.id === card.sticker) ?? GREETING_STICKERS[0];
   const spec = CARD_ASPECT_SPECS[card.aspect] ?? CARD_ASPECT_SPECS.portrait;
 
   const width = spec.width;
@@ -319,6 +396,20 @@ export async function renderGreetingCardCanvas(
     ctx.restore();
   }
 
+  // Tricolor top ribbon inside card for Republic Day / Independence Day
+  if (card.occasion === 'republic-day' || card.occasion === 'independence-day') {
+    ctx.save();
+    drawRoundedRect(ctx, padX, padY, cardW, cardH, 42);
+    ctx.clip();
+    ctx.fillStyle = '#FF9933';
+    ctx.fillRect(padX, padY, cardW / 3, 10);
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillRect(padX + cardW / 3, padY, cardW / 3, 10);
+    ctx.fillStyle = '#138808';
+    ctx.fillRect(padX + (cardW * 2) / 3, padY, cardW / 3 + 2, 10);
+    ctx.restore();
+  }
+
   const centerX = width / 2;
   const alignX =
     card.textAlign === 'left'
@@ -339,7 +430,7 @@ export async function renderGreetingCardCanvas(
             : 'system-ui, -apple-system, "Segoe UI", sans-serif';
 
   // 3. Top Occasion & Badge + Optional Date Tag
-  let cursorY = padY + (card.aspect === 'landscape' ? 62 : 84);
+  let cursorY = padY + (card.aspect === 'landscape' ? 58 : 78);
   const badgeParts = [occasion.shortLabel.toUpperCase()];
   if (card.badge.trim()) badgeParts.push(card.badge.trim().toUpperCase());
   if (card.dateTag.trim()) badgeParts.push(card.dateTag.trim().toUpperCase());
@@ -348,18 +439,18 @@ export async function renderGreetingCardCanvas(
   ctx.font = `700 20px system-ui, -apple-system, sans-serif`;
   const badgeMetrics = ctx.measureText(badgeText);
   const pillW = Math.min(cardW - 96, badgeMetrics.width + 52);
-  const pillH = 44;
-  drawRoundedRect(ctx, centerX - pillW / 2, cursorY - 30, pillW, pillH, 22);
+  const pillH = 42;
+  drawRoundedRect(ctx, centerX - pillW / 2, cursorY - 28, pillW, pillH, 21);
   ctx.fillStyle = theme.pngAccentColor;
   ctx.fill();
 
   ctx.fillStyle = theme.pngAccentTextColor;
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
-  ctx.fillText(badgeText, centerX, cursorY - 8, pillW - 24);
-  cursorY += card.aspect === 'landscape' ? 50 : 64;
+  ctx.fillText(badgeText, centerX, cursorY - 7, pillW - 24);
+  cursorY += card.aspect === 'landscape' ? 40 : 48;
 
-  // 4. Sticker OR Uploaded/External Photos
+  // 4. Uploaded/External Photos OR Centerpiece Live Festival Emblem + Headline Banner
   const rawList: string[] = Array.isArray(localImages)
     ? localImages
     : localImages
@@ -380,24 +471,37 @@ export async function renderGreetingCardCanvas(
     if (im) loadedImgs.push(im);
   }
 
-  if (loadedImgs.length > 0) {
+  const headline = getFestivalHeadline(card.occasion);
+  ctx.font = '800 30px system-ui, -apple-system, sans-serif';
+  const headlineW = Math.min(cardW - 110, Math.max(260, ctx.measureText(headline).width + 76));
+  const bannerH = 50;
+
+  let emblemY = cursorY + 80;
+  const emblemSize = card.aspect === 'landscape' ? 148 : 196;
+  let bannerY = cursorY;
+
+  const hasPhoto = loadedImgs.length > 0;
+  if (hasPhoto) {
+    bannerY = cursorY;
+    cursorY += bannerH + 22;
+
     const isPolaroid = card.photoFrame === 'polaroid';
     const boxW =
       loadedImgs.length > 1
         ? cardW - 140
         : card.photoFrame === 'circle' || card.photoFrame === 'heart'
-          ? 270
+          ? 250
           : card.aspect === 'landscape'
-            ? 320
-            : 400;
+            ? 300
+            : 380;
     const boxH =
       loadedImgs.length > 1
-        ? 230
+        ? 210
         : card.photoFrame === 'circle' || card.photoFrame === 'heart'
-          ? 270
+          ? 250
           : card.aspect === 'landscape'
-            ? 200
-            : 260;
+            ? 185
+            : 240;
 
     const startX = centerX - boxW / 2;
     const startY = cursorY;
@@ -464,7 +568,6 @@ export async function renderGreetingCardCanvas(
         ctx.restore();
       }
     } else {
-      // Multi-photo Collage
       const cols = loadedImgs.length;
       const gap = 16;
       const cellW = (boxW - gap * (cols - 1)) / cols;
@@ -487,13 +590,11 @@ export async function renderGreetingCardCanvas(
       });
     }
 
-    cursorY += boxH + (isPolaroid ? 78 : 44);
+    cursorY += boxH + (isPolaroid ? 72 : 38);
   } else {
-    ctx.font = '82px system-ui, "Apple Color Emoji", "Segoe UI Emoji", sans-serif';
-    ctx.textAlign = 'center';
-    ctx.textBaseline = 'middle';
-    ctx.fillText(sticker.emoji, centerX, cursorY + 38);
-    cursorY += card.aspect === 'landscape' ? 96 : 114;
+    emblemY = cursorY + (card.aspect === 'landscape' ? 68 : 96);
+    bannerY = emblemY + (card.aspect === 'landscape' ? 56 : 74);
+    cursorY = bannerY + bannerH + (card.aspect === 'landscape' ? 22 : 30);
   }
 
   // 5. Recipient Heading
@@ -507,22 +608,22 @@ export async function renderGreetingCardCanvas(
     ctx.shadowOffsetY = 4;
   }
   ctx.fillStyle = theme.pngTitleColor;
-  ctx.font = `700 ${card.fontSize === 'lg' ? 58 : card.fontSize === 'sm' ? 44 : 52}px ${fontFamily}`;
+  ctx.font = `700 ${card.fontSize === 'lg' ? 54 : card.fontSize === 'sm' ? 42 : 48}px ${fontFamily}`;
   ctx.textAlign = card.textAlign;
   ctx.textBaseline = 'top';
   ctx.fillText(recipientTitle, alignX, cursorY, cardW - 140);
   ctx.restore();
-  cursorY += 68;
+  cursorY += 62;
 
   // Subtitle
   if (card.subtitle.trim()) {
     ctx.fillStyle = theme.pngMutedColor;
-    ctx.font = `500 25px system-ui, -apple-system, sans-serif`;
+    ctx.font = `500 24px system-ui, -apple-system, sans-serif`;
     ctx.textAlign = card.textAlign;
     ctx.fillText(card.subtitle.trim(), alignX, cursorY, cardW - 140);
-    cursorY += 48;
+    cursorY += 44;
   } else {
-    cursorY += 18;
+    cursorY += 16;
   }
 
   // Divider line
@@ -532,20 +633,20 @@ export async function renderGreetingCardCanvas(
   ctx.moveTo(centerX - 110, cursorY);
   ctx.lineTo(centerX + 110, cursorY);
   ctx.stroke();
-  cursorY += 42;
+  cursorY += 36;
 
   // 6. Message Body
   const textMaxW = cardW - 152;
-  const baseBody = card.fontSize === 'lg' ? 37 : card.fontSize === 'sm' ? 28 : 33;
-  const bodyFontSize = card.message.length > 260 ? Math.max(24, baseBody - 5) : baseBody;
-  const lineHeight = bodyFontSize * 1.48;
+  const baseBody = card.fontSize === 'lg' ? 35 : card.fontSize === 'sm' ? 27 : 31;
+  const bodyFontSize = card.message.length > 260 ? Math.max(23, baseBody - 5) : baseBody;
+  const lineHeight = bodyFontSize * 1.46;
   ctx.font = `500 ${bodyFontSize}px ${fontFamily}`;
   ctx.fillStyle = theme.pngBodyColor;
   ctx.textAlign = card.textAlign;
 
   const lines = wrapTextLines(ctx, card.message.trim(), textMaxW).slice(
     0,
-    card.aspect === 'story' ? 14 : card.aspect === 'landscape' ? 6 : 9
+    card.aspect === 'story' ? 13 : card.aspect === 'landscape' ? 5 : 8
   );
   for (const line of lines) {
     ctx.fillText(line, alignX, cursorY, textMaxW);
@@ -554,9 +655,9 @@ export async function renderGreetingCardCanvas(
 
   // 7. Secret Link / Coupon Callout
   if (card.surpriseType === 'link' && card.secretLink.trim()) {
-    const giftY = Math.min(padY + cardH - 210, cursorY + 24);
+    const giftY = Math.min(padY + cardH - 205, cursorY + 22);
     const boxW = cardW - 180;
-    const boxH = 82;
+    const boxH = 78;
     drawRoundedRect(ctx, centerX - boxW / 2, giftY, boxW, boxH, 20);
     ctx.fillStyle = theme.pngAccentColor;
     ctx.fill();
@@ -564,7 +665,7 @@ export async function renderGreetingCardCanvas(
     ctx.fillStyle = theme.pngAccentTextColor;
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
-    ctx.font = '700 24px system-ui, -apple-system, sans-serif';
+    ctx.font = '700 23px system-ui, -apple-system, sans-serif';
     const labelStr = `${card.linkLabel.trim() || 'Gift Code'}: ${card.secretLink.trim().slice(0, 44)}`;
     ctx.fillText(labelStr, centerX, giftY + boxH / 2, boxW - 44);
   }
@@ -584,27 +685,71 @@ export async function renderGreetingCardCanvas(
   }
 
   // 9. Sender Footer + CopyTara Signature
-  const footerY = padY + cardH - 104;
+  const footerY = padY + cardH - 102;
   if (card.sender.trim()) {
     ctx.fillStyle = theme.pngTitleColor;
-    ctx.font = `700 29px ${fontFamily}`;
+    ctx.font = `700 28px ${fontFamily}`;
     ctx.textAlign = 'center';
     ctx.textBaseline = 'top';
-    ctx.fillText(`With love, ${card.sender.trim()}`, centerX, footerY - 26, cardW - 120);
+    ctx.fillText(`With love, ${card.sender.trim()}`, centerX, footerY - 24, cardW - 120);
   }
 
   ctx.fillStyle = theme.pngMutedColor;
   ctx.font = '600 18px system-ui, -apple-system, sans-serif';
   ctx.textAlign = 'center';
   ctx.textBaseline = 'top';
-  ctx.fillText('Created free on CopyTara · copytara.pdftara.com', centerX, footerY + 28);
+  ctx.fillText('Created free on CopyTara · copytara.pdftara.com', centerX, footerY + 26);
 
-  return canvas;
+  const layout: GreetingCanvasLayout = {
+    width,
+    height,
+    cardX: padX,
+    cardY: padY,
+    cardW,
+    cardH,
+    centerX,
+    hasPhoto,
+    emblemY,
+    emblemSize,
+    bannerY,
+    bannerW: headlineW,
+    bannerH,
+    headline,
+    accentColor: theme.pngAccentColor,
+    accentTextColor: theme.pngAccentTextColor,
+    titleColor: theme.pngTitleColor,
+  };
+
+  if (!options?.omitLiveCenterpiece) {
+    if (!hasPhoto) {
+      drawFestivalCenterpiece(
+        ctx,
+        centerX,
+        emblemY,
+        emblemSize,
+        card.occasion,
+        card.sticker,
+        0.65,
+        theme.pngAccentColor
+      );
+    }
+    drawFestivalBannerCanvas(ctx, layout, 0.5);
+  }
+
+  return { canvas, layout };
+}
+
+export async function renderGreetingCardCanvas(
+  card: GreetingCardPayload,
+  localImages?: string[] | string | null
+): Promise<HTMLCanvasElement | null> {
+  const result = await renderGreetingCardBase(card, localImages, { omitLiveCenterpiece: false });
+  return result ? result.canvas : null;
 }
 
 export async function exportGreetingCardFile(
   card: GreetingCardPayload,
-  format: CardExportFormat,
+  format: 'png' | 'jpg' | 'pdf',
   localImages?: string[] | string | null
 ): Promise<boolean> {
   const canvas = await renderGreetingCardCanvas(card, localImages);

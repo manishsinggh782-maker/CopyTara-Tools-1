@@ -6,13 +6,16 @@ import {
   Check,
   Copy,
   Download,
+  Film,
   Mail,
   QrCode,
   Send,
   Share2,
   ShieldCheck,
+  Video,
   X,
 } from 'lucide-react';
+import { CardExportFormat } from '@/lib/generators/greetingCardPng';
 
 interface ShareQrPanelProps {
   open: boolean;
@@ -22,6 +25,9 @@ interface ShareQrPanelProps {
   occasionLabel: string;
   hasLocalMedia: boolean;
   onCopyLink: () => void;
+  onShareAnimated?: (format: 'gif' | 'video') => void;
+  exportBusy?: CardExportFormat | null;
+  exportProgress?: number;
 }
 
 export function ShareQrPanel({
@@ -32,6 +38,9 @@ export function ShareQrPanel({
   occasionLabel,
   hasLocalMedia,
   onCopyLink,
+  onShareAnimated,
+  exportBusy,
+  exportProgress = 0,
 }: ShareQrPanelProps) {
   const qrCanvasRef = useRef<HTMLCanvasElement | null>(null);
   const [copied, setCopied] = useState(false);
@@ -120,9 +129,42 @@ export function ShareQrPanel({
               <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0" />
               <span>
                 Your local uploaded photos &amp; voice audio never leave your device, so share links
-                carry your card text, theme, stickers &amp; surprise unlock mode. To send your
-                photo card directly, download <strong>PNG, JPG, or PDF</strong>.
+                carry your card text, theme, stickers &amp; live festival effects. To send your
+                photo card directly with live flames &amp; animations, share or download{' '}
+                <strong>Animated GIF / Live Video</strong> below!
               </span>
+            </div>
+          )}
+
+          {onShareAnimated && (
+            <div className="rounded-xl border border-indigo-200/80 bg-indigo-50/60 p-3 dark:border-indigo-900/50 dark:bg-indigo-950/30">
+              <p className="mb-2 text-[11px] font-bold uppercase tracking-wider text-indigo-700 dark:text-indigo-300">
+                Share Moving Card (WhatsApp Status / Gallery / Reels)
+              </p>
+              <div className="grid grid-cols-2 gap-2">
+                <button
+                  type="button"
+                  disabled={exportBusy !== null && exportBusy !== undefined}
+                  onClick={() => onShareAnimated('gif')}
+                  className="inline-flex h-9 items-center justify-center gap-1.5 rounded-xl bg-indigo-600 px-3 text-xs font-semibold text-white hover:bg-indigo-700 disabled:opacity-60"
+                >
+                  <Film className="h-3.5 w-3.5" />
+                  {exportBusy === 'gif'
+                    ? `GIF ${exportProgress}%`
+                    : 'Share Live GIF'}
+                </button>
+                <button
+                  type="button"
+                  disabled={exportBusy !== null && exportBusy !== undefined}
+                  onClick={() => onShareAnimated('video')}
+                  className="inline-flex h-9 items-center justify-center gap-1.5 rounded-xl border border-indigo-300 bg-white px-3 text-xs font-semibold text-indigo-700 hover:bg-indigo-50 disabled:opacity-60 dark:border-indigo-700 dark:bg-zinc-900 dark:text-indigo-300"
+                >
+                  <Video className="h-3.5 w-3.5" />
+                  {exportBusy === 'video'
+                    ? `Video ${exportProgress}%`
+                    : 'Share Live Video'}
+                </button>
+              </div>
             </div>
           )}
 

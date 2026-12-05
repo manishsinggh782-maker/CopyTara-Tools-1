@@ -8,6 +8,7 @@ import {
   Copy,
   Download,
   FileText,
+  Film,
   FolderOpen,
   Heart,
   Image as ImageIcon,
@@ -28,6 +29,7 @@ import {
   Trash2,
   Type,
   Undo2,
+  Video,
   Wand2,
   X,
 } from 'lucide-react';
@@ -65,6 +67,10 @@ import {
   personalizeWish,
 } from '@/lib/generators/greetingCard';
 import { CardExportFormat, exportGreetingCardFile } from '@/lib/generators/greetingCardPng';
+import {
+  exportAnimatedGreetingGif,
+  exportAnimatedGreetingVideo,
+} from '@/lib/generators/greetingCardAnimatedExport';
 import {
   SavedGreetingDraft,
   deleteGreetingDraft,
@@ -189,6 +195,7 @@ export function GreetingCardTool({
 
   const [exportBusy, setExportBusy] = useState<CardExportFormat | null>(null);
   const [exportDone, setExportDone] = useState<CardExportFormat | null>(null);
+  const [exportProgress, setExportProgress] = useState<number>(0);
 
   const [localPhotos, setLocalPhotos] = useState<string[]>([]);
   const [beforeAfterOriginal, setBeforeAfterOriginal] = useState(false);
@@ -450,14 +457,78 @@ export function GreetingCardTool({
 
   const handleExport = async (format: CardExportFormat) => {
     setExportBusy(format);
+    setExportProgress(0);
     try {
-      const ok = await exportGreetingCardFile(card, format, localPhotos);
+      let ok = false;
+      if (format === 'gif') {
+        const res = await exportAnimatedGreetingGif(card, localPhotos, (p) => setExportProgress(p));
+        ok = res.ok;
+      } else if (format === 'video') {
+        const res = await exportAnimatedGreetingVideo(card, localPhotos, (p) => setExportProgress(p));
+        ok = res.ok;
+      } else {
+        ok = await exportGreetingCardFile(card, format, localPhotos);
+      }
       if (ok) {
         setExportDone(format);
         window.setTimeout(() => setExportDone(null), 2400);
       }
     } finally {
       setExportBusy(null);
+      setExportProgress(0);
+    }
+  };
+
+  const handleShareAnimatedFile = async (format: 'gif' | 'video') => {
+    setExportBusy(format);
+    setExportProgress(0);
+    try {
+      const res =
+        format === 'gif'
+          ? await exportAnimatedGreetingGif(card, localPhotos, (p) => setExportProgress(p), {
+              download: false,
+            })
+          : await exportAnimatedGreetingVideo(card, localPhotos, (p) => setExportProgress(p), {
+              download: false,
+            });
+      if (!res.ok || !res.blob || !res.fileName) return;
+
+      const file = new File([res.blob], res.fileName, {
+        type: res.mimeType || (format === 'gif' ? 'image/gif' : 'video/webm'),
+      });
+
+      if (
+        typeof navigator !== 'undefined' &&
+        typeof navigator.canShare === 'function' &&
+        navigator.canShare({ files: [file] })
+      ) {
+        try {
+          await navigator.share({
+            files: [file],
+            title: `${currentOccasion.shortLabel} Greeting Card`,
+            text: `${card.recipient ? `For ${card.recipient} — ` : ''}Made on CopyTara`,
+          });
+          setExportDone(format);
+          window.setTimeout(() => setExportDone(null), 2400);
+          return;
+        } catch {
+          // Fall back to direct download if user canceled share sheet or browser refused
+        }
+      }
+
+      const url = URL.createObjectURL(res.blob);
+      const a = document.createElement('a');
+      a.download = res.fileName;
+      a.href = url;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      window.setTimeout(() => URL.revokeObjectURL(url), 2500);
+      setExportDone(format);
+      window.setTimeout(() => setExportDone(null), 2400);
+    } finally {
+      setExportBusy(null);
+      setExportProgress(0);
     }
   };
 
@@ -605,6 +676,40 @@ export function GreetingCardTool({
             <button
               type="button"
               disabled={exportBusy !== null}
+              onClick={() => void handleExport('gif')}
+              className="inline-flex h-10 items-center gap-1.5 rounded-xl bg-indigo-600 px-4 text-xs font-semibold text-white hover:bg-indigo-700 disabled:opacity-50"
+            >
+              {exportDone === 'gif' ? (
+                <Check className="h-3.5 w-3.5" />
+              ) : (
+                <Film className="h-3.5 w-3.5" />
+              )}
+              {exportBusy === 'gif'
+                ? `GIF ${exportProgress}%`
+                : exportDone === 'gif'
+                  ? 'Downloaded GIF'
+                  : 'Download GIF'}
+            </button>
+            <button
+              type="button"
+              disabled={exportBusy !== null}
+              onClick={() => void handleExport('video')}
+              className="inline-flex h-10 items-center gap-1.5 rounded-xl border border-indigo-200 bg-indigo-50 px-4 text-xs font-semibold text-indigo-700 hover:bg-indigo-100 disabled:opacity-50 dark:border-indigo-800 dark:bg-indigo-950/50 dark:text-indigo-300"
+            >
+              {exportDone === 'video' ? (
+                <Check className="h-3.5 w-3.5" />
+              ) : (
+                <Video className="h-3.5 w-3.5" />
+              )}
+              {exportBusy === 'video'
+                ? `Video ${exportProgress}%`
+                : exportDone === 'video'
+                  ? 'Saved Video'
+                  : 'Save Video'}
+            </button>
+            <button
+              type="button"
+              disabled={exportBusy !== null}
               onClick={() => void handleExport('png')}
               className="inline-flex h-10 items-center gap-1.5 rounded-xl border border-zinc-200 bg-white px-4 text-xs font-semibold text-zinc-800 hover:bg-zinc-50 disabled:opacity-50 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-100 dark:hover:bg-zinc-800"
             >
@@ -655,7 +760,7 @@ export function GreetingCardTool({
           </div>
           <div className="flex flex-wrap items-center gap-2 text-xs text-emerald-700 dark:text-emerald-400">
             <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>100% Browser Private · No uploads · PNG / JPG / PDF / QR</span>
+            <span>100% Browser Private · No uploads · Live GIF / Video / PNG / PDF</span>
           </div>
         </div>
         <div className="flex flex-wrap gap-1.5" role="group" aria-label="Occasion presets">
@@ -835,7 +940,46 @@ export function GreetingCardTool({
             }
           />
 
-          {/* Multi-Format Export & Share Action Grid */}
+          {/* Primary Live Animated Exports (GIF & Video) */}
+          <div className="grid grid-cols-2 gap-2">
+            <button
+              type="button"
+              disabled={exportBusy !== null}
+              onClick={() => void handleExport('gif')}
+              className="inline-flex h-10 items-center justify-center gap-1.5 rounded-xl bg-indigo-600 px-3 text-xs font-semibold text-white shadow-xs hover:bg-indigo-700 disabled:opacity-60"
+            >
+              {exportDone === 'gif' ? (
+                <Check className="h-3.5 w-3.5" />
+              ) : (
+                <Film className="h-3.5 w-3.5" />
+              )}
+              {exportBusy === 'gif'
+                ? `Creating GIF ${exportProgress}%`
+                : exportDone === 'gif'
+                  ? 'Saved Live GIF!'
+                  : 'Download Live GIF'}
+            </button>
+
+            <button
+              type="button"
+              disabled={exportBusy !== null}
+              onClick={() => void handleExport('video')}
+              className="inline-flex h-10 items-center justify-center gap-1.5 rounded-xl border border-indigo-200 bg-indigo-50 px-3 text-xs font-semibold text-indigo-700 hover:bg-indigo-100 disabled:opacity-60 dark:border-indigo-800 dark:bg-indigo-950/50 dark:text-indigo-300 dark:hover:bg-indigo-950"
+            >
+              {exportDone === 'video' ? (
+                <Check className="h-3.5 w-3.5" />
+              ) : (
+                <Video className="h-3.5 w-3.5" />
+              )}
+              {exportBusy === 'video'
+                ? `Recording ${exportProgress}%`
+                : exportDone === 'video'
+                  ? 'Saved Live Video!'
+                  : 'Download Video'}
+            </button>
+          </div>
+
+          {/* Static Export Action Grid */}
           <div className="grid grid-cols-3 gap-2">
             <button
               type="button"
@@ -1944,6 +2088,9 @@ export function GreetingCardTool({
           occasionLabel={currentOccasion.shortLabel}
           hasLocalMedia={localPhotos.length > 0 || Boolean(audioDataUrl)}
           onCopyLink={() => void handleCopyShareLink()}
+          onShareAnimated={(fmt) => void handleShareAnimatedFile(fmt)}
+          exportBusy={exportBusy}
+          exportProgress={exportProgress}
         />
       )}
     </div>
