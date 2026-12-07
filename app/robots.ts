@@ -7,15 +7,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: '*',
         allow: '/',
-        disallow: [
-          '/api/',
-          '/search?',
-          '/*/search?',
-          '/favorites',
-          '/*/favorites',
-          '/recently-used',
-          '/*/recently-used',
-        ],
+        disallow: ['/api/'],
       },
       {
         userAgent: 'Mediapartners-Google',

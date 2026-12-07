@@ -283,4 +283,7 @@ export const INDEXABLE_SLUGS: AnySlug[] = [
   'tools',
   'faq',
   'cookies-policy',
+  'search',
+  'favorites',
+  'recently-used',
 ];

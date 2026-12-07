@@ -245,7 +245,7 @@ export const UI_TRANSLATIONS: Record<Language, UITranslations> = {
       cookies: 'Cookies Policy',
       sitemap: 'Sitemap',
       copyright: 'All rights reserved.',
-      partOf: 'Part of',
+      partOf: 'Powered by',
     },
   },
   hi: {
@@ -369,7 +369,7 @@ export const UI_TRANSLATIONS: Record<Language, UITranslations> = {
       cookies: 'कुकीज़ नीति',
       sitemap: 'साइटमैप',
       copyright: 'सर्वाधिकार सुरक्षित।',
-      partOf: 'का हिस्सा',
+      partOf: 'Powered by',
     },
   },
   es: {
@@ -494,7 +494,7 @@ export const UI_TRANSLATIONS: Record<Language, UITranslations> = {
       cookies: 'Política de Cookies',
       sitemap: 'Mapa del Sitio',
       copyright: 'Todos los derechos reservados.',
-      partOf: 'Parte de',
+      partOf: 'Impulsado por',
     },
   },
   pt: {
@@ -619,7 +619,7 @@ export const UI_TRANSLATIONS: Record<Language, UITranslations> = {
       cookies: 'Política de Cookies',
       sitemap: 'Mapa do Site',
       copyright: 'Todos os direitos reservados.',
-      partOf: 'Parte da',
+      partOf: 'Desenvolvido por',
     },
   },
   id: {
@@ -744,7 +744,7 @@ export const UI_TRANSLATIONS: Record<Language, UITranslations> = {
       cookies: 'Kebijakan Cookie',
       sitemap: 'Peta Situs',
       copyright: 'Hak cipta dilindungi.',
-      partOf: 'Bagian dari',
+      partOf: 'Didukung oleh',
     },
   },
   ja: {
@@ -865,7 +865,7 @@ export const UI_TRANSLATIONS: Record<Language, UITranslations> = {
       cookies: 'クッキーポリシー',
       sitemap: 'サイトマップ',
       copyright: 'Copyright. All rights reserved.',
-      partOf: 'PDFTaraの一部',
+      partOf: 'Powered by',
     },
   },
   zh: {
@@ -986,7 +986,7 @@ export const UI_TRANSLATIONS: Record<Language, UITranslations> = {
       cookies: 'Cookie 政策',
       sitemap: '网站地图',
       copyright: '版权所有。',
-      partOf: 'PDFTara 旗下项目',
+      partOf: 'Powered by',
     },
   },
   fr: {
@@ -1107,7 +1107,7 @@ export const UI_TRANSLATIONS: Record<Language, UITranslations> = {
       cookies: 'Politique des Cookies',
       sitemap: 'Plan du Site',
       copyright: 'Tous droits réservés.',
-      partOf: 'Fait partie de',
+      partOf: 'Propulsé par',
     },
   },
   de: {
@@ -1228,7 +1228,7 @@ export const UI_TRANSLATIONS: Record<Language, UITranslations> = {
       cookies: 'Cookie-Richtlinie',
       sitemap: 'Sitemap',
       copyright: 'Alle Rechte vorbehalten.',
-      partOf: 'Ein Teil von',
+      partOf: 'Bereitgestellt von',
     },
   },
   ar: {
@@ -1349,7 +1349,7 @@ export const UI_TRANSLATIONS: Record<Language, UITranslations> = {
       cookies: 'سياسة ملفات تعريف الارتباط',
       sitemap: 'خريطة الموقع',
       copyright: 'جميع الحقوق محفوظة.',
-      partOf: 'جزء من',
+      partOf: 'مدعوم من',
     },
   },
   it: {
@@ -1470,7 +1470,7 @@ export const UI_TRANSLATIONS: Record<Language, UITranslations> = {
       cookies: 'Informativa sui Cookie',
       sitemap: 'Mappa del Sito',
       copyright: 'Tutti i diritti riservati.',
-      partOf: 'Parte di',
+      partOf: 'Offerto da',
     },
   },
   ru: {
@@ -1591,7 +1591,7 @@ export const UI_TRANSLATIONS: Record<Language, UITranslations> = {
       cookies: 'Политика файлов cookie',
       sitemap: 'Карта сайта',
       copyright: 'Все права защищены.',
-      partOf: 'Часть проекта',
+      partOf: 'При поддержке',
     },
   },
 };

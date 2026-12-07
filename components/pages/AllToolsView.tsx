@@ -8,6 +8,7 @@ import { getToolContent } from '@/lib/i18n/toolContent';
 import { ALL_TOOLS_COPY } from '@/lib/i18n/pageCopy';
 import { ToolIcon } from '@/components/common/ToolIcon';
 import { JsonLd } from '@/components/common/JsonLd';
+import { getSoftwareAggregateRating } from '@/lib/seo/structuredData';
 
 export function AllToolsView({
   lang,
@@ -31,14 +32,33 @@ export function AllToolsView({
   return (
     <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6">
       <JsonLd
-        data={{
-          '@context': 'https://schema.org',
-          '@type': 'CollectionPage',
-          name: t.nav.allTools,
-          url: `${SITE_CONFIG.url}${canonicalPath}`,
-          inLanguage: lang,
-          description: copy.subtitle,
-        }}
+        data={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'CollectionPage',
+            name: t.nav.allTools,
+            url: `${SITE_CONFIG.url}${canonicalPath}`,
+            inLanguage: lang,
+            description: copy.subtitle,
+          },
+          {
+            '@context': 'https://schema.org',
+            '@type': 'SoftwareApplication',
+            name: `${SITE_CONFIG.name} – ${t.nav.allTools}`,
+            applicationCategory: 'UtilitiesApplication',
+            operatingSystem: 'All',
+            isAccessibleForFree: true,
+            inLanguage: lang,
+            url: `${SITE_CONFIG.url}${canonicalPath}`,
+            description: copy.subtitle,
+            offers: {
+              '@type': 'Offer',
+              price: '0',
+              priceCurrency: 'USD',
+            },
+            aggregateRating: getSoftwareAggregateRating('copytara-all-tools'),
+          },
+        ]}
       />
 
       <header className="max-w-3xl border-b border-zinc-200 pb-8 dark:border-zinc-800">

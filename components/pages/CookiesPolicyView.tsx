@@ -107,7 +107,7 @@ export function CookiesPolicyView({
           Cookies &amp; Local Storage Policy
         </h1>
         <p className="mt-2 text-xs text-zinc-500 dark:text-zinc-400">
-          Last updated: December 2026 · {SITE_CONFIG.name} ({SITE_CONFIG.domain}) · Part of {SITE_CONFIG.parentBrand}
+          Last updated: December 2026 · {SITE_CONFIG.name} ({SITE_CONFIG.domain}) · Powered by {SITE_CONFIG.parentBrand}
         </p>
         <p className="mt-4 text-base leading-relaxed text-zinc-600 dark:text-zinc-300">
           CopyTara is built on a privacy-first, zero-server-upload foundation. We do not use intrusive tracking cookies, nor do we build personal behavioral dossiers. This policy transparently explains our use of browser LocalStorage, IndexedDB, technical cookies, and Google AdSense advertising controls so you retain 100% control over your data.

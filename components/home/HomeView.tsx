@@ -29,6 +29,7 @@ import { useCopyTara } from '@/components/providers/CopyTaraProvider';
 import { ToolIcon } from '@/components/common/ToolIcon';
 import { AdSlot } from '@/components/common/AdSlot';
 import { JsonLd } from '@/components/common/JsonLd';
+import { getSoftwareAggregateRating } from '@/lib/seo/structuredData';
 import { SavedStrip } from '@/components/tools/SavedStrip';
 import { EMOJIS } from '@/data/emojis';
 import { HEART_SYMBOLS } from '@/data/heartSymbols';
@@ -43,7 +44,16 @@ interface HomeViewProps {
   useLangPrefix?: boolean;
 }
 
-const HERO_SUGGESTIONS = ['ai privacy', 'discord timestamp', 'email signature', 'dead pixel', 'keyboard test', 'speaker cleaner', 'greeting card', 'em dash'];
+const HERO_SUGGESTIONS: { label: string; slug: string }[] = [
+  { label: 'ai privacy', slug: 'ai-privacy-scrubber' },
+  { label: 'discord timestamp', slug: 'discord-timestamp-generator' },
+  { label: 'email signature', slug: 'email-signature-generator' },
+  { label: 'dead pixel', slug: 'dead-pixel-screen-test' },
+  { label: 'keyboard test', slug: 'keyboard-tester' },
+  { label: 'speaker cleaner', slug: 'speaker-cleaner' },
+  { label: 'greeting card', slug: 'greeting-card-maker' },
+  { label: 'em dash', slug: 'keyboard-symbols' },
+];
 
 type ToolFilterTab = 'all' | ToolMeta['category'];
 
@@ -83,7 +93,7 @@ export function HomeView({ lang, useLangPrefix = false }: HomeViewProps) {
       setSearchOpen(true);
       return;
     }
-    router.push(`${href('search')}?q=${encodeURIComponent(q)}`);
+    router.push(`${href('search')}#q=${encodeURIComponent(q)}`);
   };
 
   const canonicalUrl = lang === 'en' ? SITE_CONFIG.url : `${SITE_CONFIG.url}/${lang}`;
@@ -95,11 +105,6 @@ export function HomeView({ lang, useLangPrefix = false }: HomeViewProps) {
       name: SITE_CONFIG.name,
       url: SITE_CONFIG.url,
       description: t.home.seoDescription,
-      potentialAction: {
-        '@type': 'SearchAction',
-        target: `${SITE_CONFIG.url}/search?q={search_term_string}`,
-        'query-input': 'required name=search_term_string',
-      },
     },
     {
       '@context': 'https://schema.org',
@@ -126,6 +131,23 @@ export function HomeView({ lang, useLangPrefix = false }: HomeViewProps) {
       description: t.home.seoDescription,
       url: canonicalUrl,
       inLanguage: lang,
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'SoftwareApplication',
+      name: `${SITE_CONFIG.name} – ${t.home.seoTitle}`,
+      applicationCategory: 'UtilitiesApplication',
+      operatingSystem: 'All',
+      isAccessibleForFree: true,
+      inLanguage: lang,
+      url: canonicalUrl,
+      description: t.home.seoDescription,
+      offers: {
+        '@type': 'Offer',
+        price: '0',
+        priceCurrency: 'USD',
+      },
+      aggregateRating: getSoftwareAggregateRating('copytara-home'),
     },
     {
       '@context': 'https://schema.org',
@@ -213,11 +235,11 @@ export function HomeView({ lang, useLangPrefix = false }: HomeViewProps) {
                   </span>
                   {HERO_SUGGESTIONS.map((s) => (
                     <Link
-                      key={s}
-                      href={`${href('search')}?q=${encodeURIComponent(s)}`}
+                      key={s.label}
+                      href={href(s.slug)}
                       className="rounded-lg border border-zinc-200 bg-white/80 px-3 py-1 font-medium text-zinc-700 shadow-2xs backdrop-blur-xs transition-all hover:border-indigo-400 hover:bg-indigo-50/50 hover:text-indigo-600 dark:border-zinc-800 dark:bg-zinc-900/80 dark:text-zinc-300 dark:hover:border-indigo-500"
                     >
-                      {s}
+                      {s.label}
                     </Link>
                   ))}
                 </div>

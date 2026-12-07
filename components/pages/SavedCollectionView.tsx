@@ -86,10 +86,19 @@ export function SavedCollectionView({
       )}
 
       {!mounted ? (
-        <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2">
-          {[1, 2, 3, 4].map((n) => (
-            <div key={n} className="h-20 animate-pulse rounded-2xl bg-zinc-200 dark:bg-zinc-800" />
-          ))}
+        <div className="mt-8 rounded-2xl border border-dashed border-zinc-300 bg-white p-10 text-center dark:border-zinc-800 dark:bg-zinc-900">
+          <p className="text-base font-semibold text-zinc-950 dark:text-white">
+            Your browser-saved {title.toLowerCase()} appear here automatically
+          </p>
+          <p className="mx-auto mt-2 max-w-xl text-sm text-zinc-600 dark:text-zinc-300">
+            Copy any emoji, symbol, text style, or greeting template across CopyTara and it is saved privately on this device with zero sign-up required.
+          </p>
+          <Link
+            href={href('tools')}
+            className="mt-5 inline-flex h-10 items-center rounded-xl bg-indigo-600 px-5 text-xs font-semibold text-white hover:bg-indigo-700"
+          >
+            {t.home.exploreToolsCta}
+          </Link>
         </div>
       ) : filtered.length === 0 ? (
         <div className="mt-8 rounded-2xl border border-dashed border-zinc-300 bg-white p-12 text-center dark:border-zinc-800 dark:bg-zinc-900">

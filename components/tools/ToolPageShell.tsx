@@ -8,6 +8,7 @@ import { getToolContent } from '@/lib/i18n/toolContent';
 import { AdSlot } from '@/components/common/AdSlot';
 import { ADS_CONFIG } from '@/lib/config/ads';
 import { JsonLd } from '@/components/common/JsonLd';
+import { getSoftwareAggregateRating } from '@/lib/seo/structuredData';
 import { ToolIcon } from '@/components/common/ToolIcon';
 import { GREETING_OCCASION_PAGES, getLocalizedOccasionSeo } from '@/data/greetingOccasionPages';
 import { EN_OCCASION_UI, OCCASION_LOCALIZATION_TEMPLATES } from '@/data/greetingOccasionLocalization';
@@ -98,6 +99,7 @@ export function ToolPageShell({
         price: '0',
         priceCurrency: 'USD',
       },
+      aggregateRating: getSoftwareAggregateRating(`tool-${slug}`),
     },
     {
       '@context': 'https://schema.org',

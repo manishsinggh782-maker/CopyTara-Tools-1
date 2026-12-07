@@ -14,6 +14,7 @@ import { SiteShell } from '@/components/layout/SiteShell';
 import { AdSlot } from '@/components/common/AdSlot';
 import { ADS_CONFIG } from '@/lib/config/ads';
 import { JsonLd } from '@/components/common/JsonLd';
+import { getSoftwareAggregateRating } from '@/lib/seo/structuredData';
 import { GreetingCardTool } from '@/components/tools/GreetingCardTool';
 
 const NewYearGallerySection = dynamic(
@@ -95,6 +96,7 @@ export function OccasionSeoView({
         price: '0',
         priceCurrency: 'USD',
       },
+      aggregateRating: getSoftwareAggregateRating(`card-${page.slug}`),
     },
     {
       '@context': 'https://schema.org',
@@ -158,7 +160,7 @@ export function OccasionSeoView({
         />
 
         {/* Pre-configured Interactive Greeting Studio */}
-        <section aria-label={localized.h1}>
+        <section id="card-studio" aria-label={localized.h1}>
           <GreetingCardTool lang={lang} initialOccasion={page.occasionId} />
         </section>
 
@@ -233,14 +235,13 @@ export function OccasionSeoView({
             </h2>
             <div className="mt-3 flex flex-wrap gap-2">
               {localized.keywords.map((kw) => (
-                <Link
+                <a
                   key={kw}
-                  rel="nofollow"
-                  href={href(`search?q=${encodeURIComponent(kw)}`)}
+                  href="#card-studio"
                   className="rounded-lg border border-zinc-200 bg-zinc-50 px-3 py-1.5 text-xs font-medium text-zinc-700 transition-colors hover:border-indigo-400 hover:text-indigo-600 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300"
                 >
                   {kw}
-                </Link>
+                </a>
               ))}
             </div>
           </div>

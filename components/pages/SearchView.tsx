@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useMemo, useState } from 'react';
+import React, { useMemo, useState, useSyncExternalStore } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { Search, Copy, ArrowUpRight, X } from 'lucide-react';
@@ -8,6 +8,30 @@ import { searchCopyTara, SearchItemType } from '@/lib/search/searchEngine';
 import { useCopyTara } from '@/components/providers/CopyTaraProvider';
 import { Language, getLocalizedHref } from '@/lib/i18n/languages';
 import { UI_TRANSLATIONS } from '@/lib/i18n/translations';
+
+function subscribeHash(callback: () => void) {
+  window.addEventListener('hashchange', callback);
+  window.addEventListener('popstate', callback);
+  return () => {
+    window.removeEventListener('hashchange', callback);
+    window.removeEventListener('popstate', callback);
+  };
+}
+
+function getHashQuerySnapshot(): string {
+  if (typeof window === 'undefined') return '';
+  const hash = window.location.hash;
+  if (!hash.startsWith('#q=')) return '';
+  try {
+    return decodeURIComponent(hash.slice(3)).replace(/-/g, ' ');
+  } catch {
+    return hash.slice(3).replace(/-/g, ' ');
+  }
+}
+
+function getServerHashQuerySnapshot(): string {
+  return '';
+}
 
 function HighlightText({ text, query }: { text: string; query: string }) {
   const q = query.trim().replace(/-/g, ' ');
@@ -40,18 +64,25 @@ export function SearchView({
   useLangPrefix?: boolean;
 }) {
   const searchParams = useSearchParams();
-  const initialQ = (searchParams.get('q') ?? '').replace(/-/g, ' ');
+  const hashQ = useSyncExternalStore(
+    subscribeHash,
+    getHashQuerySnapshot,
+    getServerHashQuerySnapshot
+  );
+  const paramQ = (searchParams.get('q') ?? '').replace(/-/g, ' ');
+  const externalQ = hashQ || paramQ;
+
   const { copyText, addSearchHistory } = useCopyTara();
   const t = UI_TRANSLATIONS[lang];
   const href = (slug: string = '') => getLocalizedHref(lang, slug, useLangPrefix);
 
-  const [query, setQuery] = useState(initialQ);
-  const [prevInitialQ, setPrevInitialQ] = useState(initialQ);
+  const [query, setQuery] = useState('');
+  const [prevExternalQ, setPrevExternalQ] = useState('');
   const [typeFilter, setTypeFilter] = useState<SearchItemType | 'all'>('all');
 
-  if (initialQ !== prevInitialQ) {
-    setPrevInitialQ(initialQ);
-    setQuery(initialQ);
+  if (externalQ !== prevExternalQ) {
+    setPrevExternalQ(externalQ);
+    setQuery(externalQ);
   }
 
   const rawResults = useMemo(() => searchCopyTara(query, 90), [query]);
