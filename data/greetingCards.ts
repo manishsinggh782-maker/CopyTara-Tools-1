@@ -48,7 +48,8 @@ export type GreetingOccasionId =
   | 'bonfire-night'
   | 'australia-day'
   | 'anzac-day'
-  | 'harmony-day';
+  | 'harmony-day'
+  | 'magh-mela-2027';
 
 export type GreetingMessageCategory =
   | 'new-year'
@@ -149,7 +150,11 @@ export type GreetingSceneId =
   | 'uk-bonfire-night-fireworks'
   | 'au-australia-day-harbour'
   | 'au-anzac-dawn-poppy'
-  | 'au-harmony-day-orange';
+  | 'au-harmony-day-orange'
+  | 'in-magh-mela-sangam'
+  | 'in-magh-mela-aarti'
+  | 'in-magh-mela-diyas'
+  | 'in-magh-mela-tentcity';
 
 export interface GreetingSceneBackdrop {
   id: GreetingSceneId;
@@ -315,6 +320,30 @@ export const GREETING_SCENE_BACKDROPS: GreetingSceneBackdrop[] = [
     label: 'Harmony Day Golden Lanterns',
     imageSrc: '/cards/scenes/au-harmony-day-orange.jpg',
     occasionGroup: 'australia',
+  },
+  {
+    id: 'in-magh-mela-sangam',
+    label: 'Magh Mela Sangam Sunrise & Boats',
+    imageSrc: '/cards/scenes/in-magh-mela-sangam.jpg',
+    occasionGroup: 'india-festive',
+  },
+  {
+    id: 'in-magh-mela-aarti',
+    label: 'Prayagraj Sangam Ganga Aarti',
+    imageSrc: '/cards/scenes/in-magh-mela-aarti.jpg',
+    occasionGroup: 'india-festive',
+  },
+  {
+    id: 'in-magh-mela-diyas',
+    label: 'Sangam Floating Diyas & Marigold',
+    imageSrc: '/cards/scenes/in-magh-mela-diyas.jpg',
+    occasionGroup: 'india-festive',
+  },
+  {
+    id: 'in-magh-mela-tentcity',
+    label: 'Magh Mela Tent City Lights Dusk',
+    imageSrc: '/cards/scenes/in-magh-mela-tentcity.jpg',
+    occasionGroup: 'india-festive',
   },
 ];
 
@@ -1207,8 +1236,24 @@ export const GREETING_OCCASIONS: GreetingOccasion[] = [
     defaultBgScene: 'au-harmony-day-orange',
     defaultMessageCategory: 'international',
     defaultMessage:
-      'Happy Harmony Day, {name}! Celebrating kindness, community, and belonging across every culture! 🧡✨',
+      'Happy Harmony Day, {name}! Celebrating kindness, community, and the spirit that everyone belongs! 🧡✨',
     seoSlug: 'harmony-day',
+  },
+  {
+    id: 'magh-mela-2027',
+    label: 'Magh Mela 2027 (Prayagraj)',
+    shortLabel: 'Magh Mela',
+    emoji: '🪔',
+    defaultBadge: 'MAGH MELA 2027',
+    defaultSubtitle: 'Triveni Sangam Prayagraj · Sacred Snan & Aarti',
+    defaultTheme: 'spiritual-saffron',
+    defaultEffect: 'lanterns',
+    defaultSticker: 'diya',
+    defaultBgScene: 'in-magh-mela-sangam',
+    defaultMessageCategory: 'festive',
+    defaultMessage:
+      'प्रयागराज माघ मेला 2027 की हार्दिक शुभकामनाएं, {name}! त्रिवेणी संगम के पावन स्नान व माँ गंगा की कृपा से जीवन में सुख, शांति और समृद्धि आए। 🪔🙏',
+    seoSlug: 'magh-mela-2027',
   },
 ];
 
@@ -2030,6 +2075,11 @@ export const GREETING_WISHES: GreetingWishItem[] = [
   { id: 'au-aus-1', category: 'international', lang: 'english', tone: 'warm', length: 'medium', text: 'Happy Australia Day, {name}! Wishing you sunny beaches, harbour fireworks, and a wonderful Aussie celebration! 🇦🇺🎆' },
   { id: 'au-anz-1', category: 'international', lang: 'english', tone: 'formal', length: 'medium', text: 'Lest we forget. Honouring the courage and sacrifice of the ANZACs at dawn this April 25th, {name}. 🌅🕊️' },
   { id: 'au-har-1', category: 'international', lang: 'english', tone: 'warm', length: 'medium', text: 'Happy Harmony Day, {name}! Celebrating kindness, diversity, and the spirit that everyone belongs! 🧡✨' },
+  { id: 'in-magh-1', category: 'festive', lang: 'hindi', tone: 'warm', length: 'medium', text: 'प्रयागराज माघ मेला 2027 की हार्दिक शुभकामनाएं, {name}! त्रिवेणी संगम के पावन स्नान से आपके परिवार में सुख, शांति और आरोग्य का वास हो। 🪔🙏' },
+  { id: 'in-magh-2', category: 'festive', lang: 'hindi', tone: 'shayari', length: 'medium', text: 'गंगा-यमुना-सरस्वती का पावन संगम जहाँ बहता है, प्रयागराज माघ मेला में हर भक्त का मन रमता है। शुभ माघ मेला 2027, {name}! 🌅✨' },
+  { id: 'in-magh-3', category: 'festive', lang: 'hindi', tone: 'whatsapp', length: 'short', text: 'हर हर गंगे! मौनी अमावस्या और माघ मेला 2027 के पावन स्नान की अनंत शुभकामनाएं, {name}! 🌊🪔' },
+  { id: 'in-magh-4', category: 'festive', lang: 'hinglish', tone: 'warm', length: 'medium', text: 'Shubh Prayagraj Magh Mela 2027, {name}! Triveni Sangam ki Ganga Aarti aur pavitra snan aapke jeevan mein nayi roshni laaye. 🙏🪷' },
+  { id: 'in-magh-5', category: 'festive', lang: 'english', tone: 'warm', length: 'medium', text: 'Warm blessings for Prayagraj Magh Mela 2027, {name}! May the sacred Triveni Sangam snan and evening Ganga Aarti fill your home with peace and grace. 🪔🌅' },
 ];
 
 export interface ReadyMadeTemplate {

@@ -168,9 +168,9 @@ export function ToolPageShell({
 
       {/* 6. Rich Tool Documentation & SEO Content */}
       <div className="mt-12 space-y-12 border-t border-zinc-200 pt-12 dark:border-zinc-800">
-        {/* About + How to Use */}
+        {/* About + How to Use with Sidebar Ad */}
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
-          <div className="lg:col-span-6">
+          <div className="lg:col-span-4">
             <h2 className="font-display text-2xl font-bold tracking-tight text-zinc-950 dark:text-white">
               {t.common.aboutTool}
             </h2>
@@ -183,7 +183,7 @@ export function ToolPageShell({
                 ))}
             </div>
           </div>
-          <div className="lg:col-span-6">
+          <div className="lg:col-span-5">
             <h2 className="font-display text-2xl font-bold tracking-tight text-zinc-950 dark:text-white">
               {t.common.howToUse}
             </h2>
@@ -197,6 +197,19 @@ export function ToolPageShell({
                 </li>
               ))}
             </ol>
+          </div>
+          <div className="lg:col-span-3">
+            <div className="sticky top-20">
+              <span className="mb-2 block text-[11px] font-semibold uppercase tracking-wider text-zinc-400">
+                Advertisement
+              </span>
+              <AdSlot
+                placement={`tool-${slug}-sidebar`}
+                slotId={ADS_CONFIG.toolsAdSlot}
+                variant="sidebar"
+                className="w-full"
+              />
+            </div>
           </div>
         </div>
 

@@ -66,6 +66,7 @@ const HEADLINE_MAP: Record<GreetingOccasionId, string> = {
   'australia-day': 'Happy Australia Day',
   'anzac-day': 'Lest We Forget',
   'harmony-day': 'Happy Harmony Day',
+  'magh-mela-2027': 'Shubh Magh Mela 2027',
 };
 
 export function getFestivalHeadline(
@@ -105,6 +106,7 @@ export function resolveCenterpieceKind(
     case 'dhanteras':
     case 'ram-navami':
     case 'nag-panchami':
+    case 'magh-mela-2027':
       return 'diya';
     case 'new-year':
     case 'fourth-of-july':

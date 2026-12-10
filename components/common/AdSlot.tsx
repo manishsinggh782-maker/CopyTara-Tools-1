@@ -4,7 +4,7 @@ import React, { useEffect, useRef } from 'react';
 import { usePathname } from 'next/navigation';
 import { ADS_CONFIG } from '@/lib/config/ads';
 
-export type AdSlotVariant = 'leaderboard' | 'in-content' | 'footer';
+export type AdSlotVariant = 'leaderboard' | 'in-content' | 'footer' | 'sidebar';
 
 interface AdSlotProps {
   placement: string;
@@ -25,6 +25,10 @@ const VARIANT_META: Record<AdSlotVariant, { label: string; minHeight: string }> 
   footer: {
     label: 'Responsive Multiplex / Banner Ad Unit',
     minHeight: 'min-h-[104px]',
+  },
+  sidebar: {
+    label: 'Responsive Vertical Ad Unit (300×250 / 300×600)',
+    minHeight: 'min-h-[250px]',
   },
 };
 
