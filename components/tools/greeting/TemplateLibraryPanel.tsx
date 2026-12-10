@@ -6,6 +6,7 @@ import {
   GREETING_SCENE_BACKDROPS,
   GREETING_STICKERS,
   GREETING_THEMES,
+  GreetingOccasionId,
   ReadyMadeTemplate,
 } from '@/data/greetingCards';
 import {
@@ -17,6 +18,7 @@ import { personalizeWish } from '@/lib/generators/greetingCard';
 interface TemplateLibraryPanelProps {
   recipientName: string;
   activeTemplateId?: string;
+  activeOccasion?: GreetingOccasionId;
   initialGroup?: 'all' | 'new-year-2027' | 'usa-global' | 'india-festive' | 'celebration';
   onApplyTemplate: (tpl: ReadyMadeTemplate, openInfoEditor?: boolean) => void;
 }
@@ -44,6 +46,7 @@ const STYLE_FILTERS = ['All', 'Gold', 'Romantic', 'Festive', 'Modern', 'Floral',
 export function TemplateLibraryPanel({
   recipientName,
   activeTemplateId,
+  activeOccasion,
   initialGroup = 'all',
   onApplyTemplate,
 }: TemplateLibraryPanelProps) {
@@ -57,7 +60,7 @@ export function TemplateLibraryPanel({
 
   const filteredTemplates = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return ALL_READY_MADE_TEMPLATES.filter((tpl) => {
+    const list = ALL_READY_MADE_TEMPLATES.filter((tpl) => {
       if (group !== 'all' && tpl.galleryGroup !== group) return false;
       if (popularity !== 'All' && tpl.popularityTag !== popularity) return false;
       if (style !== 'All' && tpl.styleTag !== style) return false;
@@ -65,7 +68,13 @@ export function TemplateLibraryPanel({
       const hay = `${tpl.title} ${tpl.occasion} ${tpl.styleTag} ${tpl.badge} ${tpl.subtitle} ${tpl.revealMode}`.toLowerCase();
       return hay.includes(q);
     });
-  }, [query, group, popularity, style]);
+    if (!activeOccasion) return list;
+    return [...list].sort((a, b) => {
+      const aMatch = a.occasion === activeOccasion ? 1 : 0;
+      const bMatch = b.occasion === activeOccasion ? 1 : 0;
+      return bMatch - aMatch;
+    });
+  }, [query, group, popularity, style, activeOccasion]);
 
   const visibleTemplates = useMemo(
     () => filteredTemplates.slice(0, visibleCount),
@@ -117,7 +126,7 @@ export function TemplateLibraryPanel({
               setQuery(e.target.value);
               setVisibleCount(18);
             }}
-            placeholder="Search New Year 2027, Christmas, Diwali, Shayari..."
+            placeholder="Search New Year, Dhanteras, Chhath, Australia Day, Canada Day..."
             aria-label="Search ready-made templates"
             className="h-9 w-full rounded-xl border border-zinc-200 bg-zinc-50 pl-8 pr-3 text-xs text-zinc-950 placeholder-zinc-400 focus:border-indigo-500 focus:bg-white focus:outline-none dark:border-zinc-800 dark:bg-zinc-950 dark:text-white dark:placeholder-zinc-500 dark:focus:bg-zinc-950"
           />

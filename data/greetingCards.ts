@@ -29,7 +29,26 @@ export type GreetingOccasionId =
   | 'independence-day'
   | 'raksha-bandhan'
   | 'ganesh-chaturthi'
-  | 'navratri';
+  | 'navratri'
+  | 'dhanteras'
+  | 'ram-navami'
+  | 'maha-shivratri'
+  | 'chhath-puja'
+  | 'makar-sankranti'
+  | 'lohri'
+  | 'sakat-chauth'
+  | 'pongal'
+  | 'nag-panchami'
+  | 'st-patricks-day'
+  | 'womens-day'
+  | 'canada-day'
+  | 'memorial-day'
+  | 'veterans-day'
+  | 'boxing-day'
+  | 'bonfire-night'
+  | 'australia-day'
+  | 'anzac-day'
+  | 'harmony-day';
 
 export type GreetingMessageCategory =
   | 'new-year'
@@ -110,13 +129,33 @@ export type GreetingSceneId =
   | 'ny-cozy-candle-snow'
   | 'xmas-red-lantern-snow'
   | 'xmas-fireplace-tree'
-  | 'xmas-golden-noel';
+  | 'xmas-golden-noel'
+  | 'in-dhanteras-gold'
+  | 'in-ram-navami-temple'
+  | 'in-maha-shivratri-night'
+  | 'in-chhath-puja-ghat'
+  | 'in-makar-sankranti-kites'
+  | 'in-lohri-bonfire'
+  | 'in-sakat-chauth-moon'
+  | 'in-pongal-harvest'
+  | 'in-nag-panchami-lotus'
+  | 'global-graduation-cap'
+  | 'global-st-patricks-clover'
+  | 'global-womens-day-bloom'
+  | 'global-canada-day-fireworks'
+  | 'usa-memorial-day-stars'
+  | 'global-veterans-poppy'
+  | 'uk-boxing-day-gifts'
+  | 'uk-bonfire-night-fireworks'
+  | 'au-australia-day-harbour'
+  | 'au-anzac-dawn-poppy'
+  | 'au-harmony-day-orange';
 
 export interface GreetingSceneBackdrop {
   id: GreetingSceneId;
   label: string;
   imageSrc: string;
-  occasionGroup: 'new-year' | 'christmas' | 'all';
+  occasionGroup: 'new-year' | 'christmas' | 'india-festive' | 'usa-global' | 'australia' | 'all';
 }
 
 export const GREETING_SCENE_BACKDROPS: GreetingSceneBackdrop[] = [
@@ -156,6 +195,126 @@ export const GREETING_SCENE_BACKDROPS: GreetingSceneBackdrop[] = [
     label: 'Silent Night Starlight Pine',
     imageSrc: '/cards/scenes/xmas-golden-noel.jpg',
     occasionGroup: 'christmas',
+  },
+  {
+    id: 'in-dhanteras-gold',
+    label: 'Dhanteras Kalash & Gold Diyas',
+    imageSrc: '/cards/scenes/in-dhanteras-gold.jpg',
+    occasionGroup: 'india-festive',
+  },
+  {
+    id: 'in-ram-navami-temple',
+    label: 'Ram Navami Temple & Lotus',
+    imageSrc: '/cards/scenes/in-ram-navami-temple.jpg',
+    occasionGroup: 'india-festive',
+  },
+  {
+    id: 'in-maha-shivratri-night',
+    label: 'Maha Shivratri Moon & Trishul',
+    imageSrc: '/cards/scenes/in-maha-shivratri-night.jpg',
+    occasionGroup: 'india-festive',
+  },
+  {
+    id: 'in-chhath-puja-ghat',
+    label: 'Chhath Puja Sunrise & Diyas',
+    imageSrc: '/cards/scenes/in-chhath-puja-ghat.jpg',
+    occasionGroup: 'india-festive',
+  },
+  {
+    id: 'in-makar-sankranti-kites',
+    label: 'Makar Sankranti Sky Kites',
+    imageSrc: '/cards/scenes/in-makar-sankranti-kites.jpg',
+    occasionGroup: 'india-festive',
+  },
+  {
+    id: 'in-lohri-bonfire',
+    label: 'Lohri Bonfire, Dhol & Sparks',
+    imageSrc: '/cards/scenes/in-lohri-bonfire.jpg',
+    occasionGroup: 'india-festive',
+  },
+  {
+    id: 'in-sakat-chauth-moon',
+    label: 'Sakat Chauth Moon & Kalash',
+    imageSrc: '/cards/scenes/in-sakat-chauth-moon.jpg',
+    occasionGroup: 'india-festive',
+  },
+  {
+    id: 'in-pongal-harvest',
+    label: 'Pongal Pot, Sugarcane & Kolam',
+    imageSrc: '/cards/scenes/in-pongal-harvest.jpg',
+    occasionGroup: 'india-festive',
+  },
+  {
+    id: 'in-nag-panchami-lotus',
+    label: 'Nag Panchami Temple Lotus',
+    imageSrc: '/cards/scenes/in-nag-panchami-lotus.jpg',
+    occasionGroup: 'india-festive',
+  },
+  {
+    id: 'global-graduation-cap',
+    label: 'Graduation Cap & Gold Bokeh',
+    imageSrc: '/cards/scenes/global-graduation-cap.jpg',
+    occasionGroup: 'usa-global',
+  },
+  {
+    id: 'global-st-patricks-clover',
+    label: "St. Patrick's Clover & Gold",
+    imageSrc: '/cards/scenes/global-st-patricks-clover.jpg',
+    occasionGroup: 'usa-global',
+  },
+  {
+    id: 'global-womens-day-bloom',
+    label: "Women's Day Peonies & Silk",
+    imageSrc: '/cards/scenes/global-womens-day-bloom.jpg',
+    occasionGroup: 'usa-global',
+  },
+  {
+    id: 'global-canada-day-fireworks',
+    label: 'Canada Day Lake Fireworks',
+    imageSrc: '/cards/scenes/global-canada-day-fireworks.jpg',
+    occasionGroup: 'usa-global',
+  },
+  {
+    id: 'usa-memorial-day-stars',
+    label: 'Memorial Day Stars & Poppies',
+    imageSrc: '/cards/scenes/usa-memorial-day-stars.jpg',
+    occasionGroup: 'usa-global',
+  },
+  {
+    id: 'global-veterans-poppy',
+    label: 'Remembrance Poppies & Glow',
+    imageSrc: '/cards/scenes/global-veterans-poppy.jpg',
+    occasionGroup: 'usa-global',
+  },
+  {
+    id: 'uk-boxing-day-gifts',
+    label: 'Boxing Day Tartan Gifts',
+    imageSrc: '/cards/scenes/uk-boxing-day-gifts.jpg',
+    occasionGroup: 'usa-global',
+  },
+  {
+    id: 'uk-bonfire-night-fireworks',
+    label: 'Bonfire Night Sparklers (UK)',
+    imageSrc: '/cards/scenes/uk-bonfire-night-fireworks.jpg',
+    occasionGroup: 'usa-global',
+  },
+  {
+    id: 'au-australia-day-harbour',
+    label: 'Sydney Harbour Fireworks',
+    imageSrc: '/cards/scenes/au-australia-day-harbour.jpg',
+    occasionGroup: 'australia',
+  },
+  {
+    id: 'au-anzac-dawn-poppy',
+    label: 'ANZAC Day Dawn & Poppies',
+    imageSrc: '/cards/scenes/au-anzac-dawn-poppy.jpg',
+    occasionGroup: 'australia',
+  },
+  {
+    id: 'au-harmony-day-orange',
+    label: 'Harmony Day Golden Lanterns',
+    imageSrc: '/cards/scenes/au-harmony-day-orange.jpg',
+    occasionGroup: 'australia',
   },
 ];
 
@@ -218,7 +377,11 @@ export type GreetingStickerId =
   | 'rakhi'
   | 'dove'
   | 'kite'
-  | 'om';
+  | 'om'
+  | 'maple'
+  | 'flagau'
+  | 'lotus'
+  | 'trishul';
 
 export interface GreetingOccasion {
   id: GreetingOccasionId;
@@ -230,6 +393,7 @@ export interface GreetingOccasion {
   defaultTheme: GreetingThemeId;
   defaultEffect: GreetingEffectId;
   defaultSticker: GreetingStickerId;
+  defaultBgScene?: GreetingSceneId;
   defaultMessageCategory: GreetingMessageCategory;
   defaultMessage: string;
   seoSlug?: string;
@@ -661,6 +825,7 @@ export const GREETING_OCCASIONS: GreetingOccasion[] = [
     defaultTheme: 'royal-gold',
     defaultEffect: 'confetti',
     defaultSticker: 'gradcap',
+    defaultBgScene: 'global-graduation-cap',
     defaultMessageCategory: 'congratulations',
     defaultMessage:
       'Congratulations on your Graduation, {name}! Hats off to every late night and big dream—the best chapter begins right now! 🎓🎉',
@@ -740,6 +905,310 @@ export const GREETING_OCCASIONS: GreetingOccasion[] = [
     defaultMessage:
       'Shubh Navratri, {name}! May Maa Durga fill your life with strength, devotion, vibrant celebration, and endless happiness. 🪔✨',
     seoSlug: 'navratri',
+  },
+  {
+    id: 'dhanteras',
+    label: 'Shubh Dhanteras',
+    shortLabel: 'Dhanteras',
+    emoji: '🪙',
+    defaultBadge: 'SHUBH DHANTERAS',
+    defaultSubtitle: 'Prosperity, health & golden blessings',
+    defaultTheme: 'new-year-gold',
+    defaultEffect: 'sparkles',
+    defaultSticker: 'diya',
+    defaultBgScene: 'in-dhanteras-gold',
+    defaultMessageCategory: 'festive',
+    defaultMessage:
+      'Shubh Dhanteras, {name}! May Goddess Lakshmi and Lord Dhanvantari bless your home with glowing health, endless wealth, and bright light. 🪔🪙',
+    seoSlug: 'dhanteras',
+  },
+  {
+    id: 'ram-navami',
+    label: 'Ram Navami',
+    shortLabel: 'Ram Navami',
+    emoji: '🚩',
+    defaultBadge: 'SHUBH RAM NAVAMI',
+    defaultSubtitle: 'Devotion, peace & dharma blessings',
+    defaultTheme: 'spiritual-saffron',
+    defaultEffect: 'petals',
+    defaultSticker: 'lotus',
+    defaultBgScene: 'in-ram-navami-temple',
+    defaultMessageCategory: 'festive',
+    defaultMessage:
+      'Jai Shri Ram! Happy Ram Navami, {name}. May Prabhu Shri Ram bless your family with righteousness, courage, peace, and boundless joy. 🙏✨',
+    seoSlug: 'ram-navami',
+  },
+  {
+    id: 'maha-shivratri',
+    label: 'Maha Shivratri',
+    shortLabel: 'Shivratri',
+    emoji: '🔱',
+    defaultBadge: 'HAR HAR MAHADEV',
+    defaultSubtitle: 'Sacred night of peace & grace',
+    defaultTheme: 'dark-noir',
+    defaultEffect: 'stars',
+    defaultSticker: 'trishul',
+    defaultBgScene: 'in-maha-shivratri-night',
+    defaultMessageCategory: 'festive',
+    defaultMessage:
+      'Har Har Mahadev! Happy Maha Shivratri, {name}. May Lord Shiva’s divine grace bring inner calm, strength, and auspicious light into your life. 🔱🌙',
+    seoSlug: 'maha-shivratri',
+  },
+  {
+    id: 'chhath-puja',
+    label: 'Chhath Puja',
+    shortLabel: 'Chhath Puja',
+    emoji: '🌅',
+    defaultBadge: 'CHHATH PUJA',
+    defaultSubtitle: 'Sacred Surya & Chhathi Maiya blessings',
+    defaultTheme: 'festive-marigold',
+    defaultEffect: 'lanterns',
+    defaultSticker: 'diya',
+    defaultBgScene: 'in-chhath-puja-ghat',
+    defaultMessageCategory: 'festive',
+    defaultMessage:
+      'Chhath Puja ki hardik shubhkamnayein, {name}! Chhathi Maiya aur Surya Dev aapke parivar ko swasthya, sukh aur samriddhi dein. 🌅🪔',
+    seoSlug: 'chhath-puja',
+  },
+  {
+    id: 'makar-sankranti',
+    label: 'Makar Sankranti',
+    shortLabel: 'Sankranti',
+    emoji: '🪁',
+    defaultBadge: 'HAPPY SANKRANTI',
+    defaultSubtitle: 'Soaring kites, til-gul & harvest joy',
+    defaultTheme: 'festive-marigold',
+    defaultEffect: 'confetti',
+    defaultSticker: 'kite',
+    defaultBgScene: 'in-makar-sankranti-kites',
+    defaultMessageCategory: 'festive',
+    defaultMessage:
+      'Happy Makar Sankranti, {name}! May your dreams soar high like colorful kites and life stay sweet like til-gul! 🪁☀️',
+    seoSlug: 'makar-sankranti',
+  },
+  {
+    id: 'lohri',
+    label: 'Happy Lohri',
+    shortLabel: 'Lohri',
+    emoji: '🔥',
+    defaultBadge: 'HAPPY LOHRI',
+    defaultSubtitle: 'Bonfire warmth, dhol & winter joy',
+    defaultTheme: 'sunset-cinema',
+    defaultEffect: 'sparkles',
+    defaultSticker: 'fire',
+    defaultBgScene: 'in-lohri-bonfire',
+    defaultMessageCategory: 'festive',
+    defaultMessage:
+      'Happy Lohri, {name}! May the warmth of the Lohri bonfire burn away worries and fill your home with dhol beats, laughter, and harvest blessings! 🔥🥁',
+    seoSlug: 'lohri',
+  },
+  {
+    id: 'sakat-chauth',
+    label: 'Sakat Chauth',
+    shortLabel: 'Sakat Chauth',
+    emoji: '🌙',
+    defaultBadge: 'SHUBH SAKAT CHAUTH',
+    defaultSubtitle: 'Moonlight devotion & Ganesh blessings',
+    defaultTheme: 'royal-gold',
+    defaultEffect: 'stars',
+    defaultSticker: 'moon',
+    defaultBgScene: 'in-sakat-chauth-moon',
+    defaultMessageCategory: 'festive',
+    defaultMessage:
+      'Shubh Sakat Chauth, {name}! May Lord Ganesha and sacred moonlight protect your loved ones with good health, peace, and happiness. 🌙🙏',
+    seoSlug: 'sakat-chauth',
+  },
+  {
+    id: 'pongal',
+    label: 'Happy Pongal',
+    shortLabel: 'Pongal',
+    emoji: '🌾',
+    defaultBadge: 'HAPPY PONGAL',
+    defaultSubtitle: 'Overflowing harvest joy & gratitude',
+    defaultTheme: 'spiritual-saffron',
+    defaultEffect: 'petals',
+    defaultSticker: 'sun',
+    defaultBgScene: 'in-pongal-harvest',
+    defaultMessageCategory: 'festive',
+    defaultMessage:
+      'Happy Pongal, {name}! Wishing your family an overflowing pot of sweetness, abundant harvest blessings, and sunny prosperity all year round! 🌾☀️',
+    seoSlug: 'pongal',
+  },
+  {
+    id: 'nag-panchami',
+    label: 'Nag Panchami',
+    shortLabel: 'Nag Panchami',
+    emoji: '🪷',
+    defaultBadge: 'SHUBH NAG PANCHAMI',
+    defaultSubtitle: 'Sacred temple devotion & harmony',
+    defaultTheme: 'spiritual-saffron',
+    defaultEffect: 'petals',
+    defaultSticker: 'lotus',
+    defaultBgScene: 'in-nag-panchami-lotus',
+    defaultMessageCategory: 'festive',
+    defaultMessage:
+      'Nag Panchami ki hardik shubhkamnayein, {name}! May divine protection, wisdom, and peace always surround your home and family. 🪷🙏',
+    seoSlug: 'nag-panchami',
+  },
+  {
+    id: 'st-patricks-day',
+    label: "St. Patrick's Day",
+    shortLabel: "St. Patrick's",
+    emoji: '🍀',
+    defaultBadge: "HAPPY ST. PATRICK'S",
+    defaultSubtitle: 'Four-leaf clover luck & Irish cheer',
+    defaultTheme: 'emerald-luxe',
+    defaultEffect: 'confetti',
+    defaultSticker: 'clover',
+    defaultBgScene: 'global-st-patricks-clover',
+    defaultMessageCategory: 'international',
+    defaultMessage:
+      "Happy St. Patrick's Day, {name}! Wishing you emerald luck, golden smiles, and bright rainbows wherever your path leads! 🍀✨",
+    seoSlug: 'st-patricks-day',
+  },
+  {
+    id: 'womens-day',
+    label: "International Women's Day",
+    shortLabel: "Women's Day",
+    emoji: '💐',
+    defaultBadge: "WOMEN'S DAY",
+    defaultSubtitle: 'Celebrating strength, grace & brilliance',
+    defaultTheme: 'pastel-blush',
+    defaultEffect: 'petals',
+    defaultSticker: 'bouquet',
+    defaultBgScene: 'global-womens-day-bloom',
+    defaultMessageCategory: 'international',
+    defaultMessage:
+      "Happy International Women's Day, {name}! Here is to your unstoppable strength, quiet grace, and the light you bring into every room. 💐✨",
+    seoSlug: 'womens-day',
+  },
+  {
+    id: 'canada-day',
+    label: 'Canada Day (July 1)',
+    shortLabel: 'Canada Day',
+    emoji: '🍁',
+    defaultBadge: 'HAPPY CANADA DAY',
+    defaultSubtitle: 'True North pride & crimson fireworks',
+    defaultTheme: 'crimson-lantern',
+    defaultEffect: 'fireworks',
+    defaultSticker: 'maple',
+    defaultBgScene: 'global-canada-day-fireworks',
+    defaultMessageCategory: 'international',
+    defaultMessage:
+      'Happy Canada Day, {name}! Wishing you lakeside sunshine, red-and-white pride, and bright fireworks across the True North! 🍁🎆',
+    seoSlug: 'canada-day',
+  },
+  {
+    id: 'memorial-day',
+    label: 'USA Memorial Day',
+    shortLabel: 'Memorial Day',
+    emoji: '🇺🇸',
+    defaultBadge: 'MEMORIAL DAY',
+    defaultSubtitle: 'Honoring courage & cherished sacrifice',
+    defaultTheme: 'patriot-navy',
+    defaultEffect: 'stars',
+    defaultSticker: 'flagusa',
+    defaultBgScene: 'usa-memorial-day-stars',
+    defaultMessageCategory: 'international',
+    defaultMessage:
+      'Remembering and honoring our heroes this Memorial Day, {name}. Wishing you a peaceful, grateful holiday with loved ones. 🇺🇸🌟',
+    seoSlug: 'memorial-day',
+  },
+  {
+    id: 'veterans-day',
+    label: 'Veterans & Remembrance Day',
+    shortLabel: 'Veterans Day',
+    emoji: '🌺',
+    defaultBadge: 'LEST WE FORGET',
+    defaultSubtitle: 'With deepest gratitude for service',
+    defaultTheme: 'dark-noir',
+    defaultEffect: 'petals',
+    defaultSticker: 'dove',
+    defaultBgScene: 'global-veterans-poppy',
+    defaultMessageCategory: 'international',
+    defaultMessage:
+      'Thank you for your courage, dedication, and service, {name}. Wishing you a peaceful Veterans & Remembrance Day. 🕊️🌺',
+    seoSlug: 'veterans-day',
+  },
+  {
+    id: 'boxing-day',
+    label: 'Boxing Day (UK & Canada)',
+    shortLabel: 'Boxing Day',
+    emoji: '🎁',
+    defaultBadge: 'HAPPY BOXING DAY',
+    defaultSubtitle: 'Cozy winter gifts & holiday cheer',
+    defaultTheme: 'emerald-luxe',
+    defaultEffect: 'snow',
+    defaultSticker: 'gift',
+    defaultBgScene: 'uk-boxing-day-gifts',
+    defaultMessageCategory: 'international',
+    defaultMessage:
+      'Happy Boxing Day, {name}! Hope your day is packed with cozy leftovers, thoughtful gifts, and relaxed festive warmth! 🎁❄️',
+    seoSlug: 'boxing-day',
+  },
+  {
+    id: 'bonfire-night',
+    label: 'UK Bonfire Night (Nov 5)',
+    shortLabel: 'Bonfire Night',
+    emoji: '🎇',
+    defaultBadge: 'BONFIRE NIGHT',
+    defaultSubtitle: 'Sparklers, fireworks & autumn warmth',
+    defaultTheme: 'sunset-cinema',
+    defaultEffect: 'fireworks',
+    defaultSticker: 'fireworks',
+    defaultBgScene: 'uk-bonfire-night-fireworks',
+    defaultMessageCategory: 'international',
+    defaultMessage:
+      'Happy Bonfire Night, {name}! Stay cozy by the fire and enjoy bright sparklers and autumn fireworks in the night sky! 🎇🔥',
+    seoSlug: 'bonfire-night',
+  },
+  {
+    id: 'australia-day',
+    label: 'Australia Day (Jan 26)',
+    shortLabel: 'Australia Day',
+    emoji: '🇦🇺',
+    defaultBadge: 'HAPPY AUSTRALIA DAY',
+    defaultSubtitle: 'Harbour fireworks & Aussie sunshine',
+    defaultTheme: 'patriot-navy',
+    defaultEffect: 'fireworks',
+    defaultSticker: 'flagau',
+    defaultBgScene: 'au-australia-day-harbour',
+    defaultMessageCategory: 'international',
+    defaultMessage:
+      'Happy Australia Day, {name}! Wishing you golden summer skies, coastal sunshine, and dazzling harbour fireworks! 🇦🇺🎆',
+    seoSlug: 'australia-day',
+  },
+  {
+    id: 'anzac-day',
+    label: 'ANZAC Day (April 25)',
+    shortLabel: 'ANZAC Day',
+    emoji: '🌅',
+    defaultBadge: 'LEST WE FORGET',
+    defaultSubtitle: 'Dawn remembrance, honour & gratitude',
+    defaultTheme: 'patriot-navy',
+    defaultEffect: 'petals',
+    defaultSticker: 'dove',
+    defaultBgScene: 'au-anzac-dawn-poppy',
+    defaultMessageCategory: 'international',
+    defaultMessage:
+      'Honouring courage and sacrifice at dawn this ANZAC Day, {name}. Lest we forget. 🌅🕊️',
+    seoSlug: 'anzac-day',
+  },
+  {
+    id: 'harmony-day',
+    label: 'Harmony Day (Australia)',
+    shortLabel: 'Harmony Day',
+    emoji: '🧡',
+    defaultBadge: 'HARMONY WEEK',
+    defaultSubtitle: 'Everyone belongs · Unity & warmth',
+    defaultTheme: 'festive-marigold',
+    defaultEffect: 'lanterns',
+    defaultSticker: 'sun',
+    defaultBgScene: 'au-harmony-day-orange',
+    defaultMessageCategory: 'international',
+    defaultMessage:
+      'Happy Harmony Day, {name}! Celebrating kindness, community, and belonging across every culture! 🧡✨',
+    seoSlug: 'harmony-day',
   },
 ];
 
@@ -1389,6 +1858,10 @@ export const GREETING_STICKERS: GreetingSticker[] = [
   { id: 'dove', label: 'Peace Dove', emoji: '🕊️', category: 'Nature' },
   { id: 'kite', label: 'Sky Kite', emoji: '🪁', category: 'Festive' },
   { id: 'om', label: 'Auspicious Om', emoji: '🕉️', category: 'Festive' },
+  { id: 'maple', label: 'Maple Leaf', emoji: '🍁', category: 'Festive' },
+  { id: 'flagau', label: 'Australia Flag', emoji: '🇦🇺', category: 'Festive' },
+  { id: 'lotus', label: 'Sacred Lotus', emoji: '🪷', category: 'Festive' },
+  { id: 'trishul', label: 'Sacred Trishul', emoji: '🔱', category: 'Festive' },
 ];
 
 export const CARD_ASPECT_SPECS: Record<
@@ -1525,6 +1998,38 @@ export const GREETING_WISHES: GreetingWishItem[] = [
   { id: 'in-rak-2', category: 'festive', lang: 'hindi', tone: 'emotional', length: 'medium', text: 'रक्षाबंधन के पावन पर्व की ढेरों शुभकामनाएं, {name}! भाई-बहन का यह प्यारा बंधन सदा खुशियों से भरा रहे। 🪢✨' },
   { id: 'in-gan-1', category: 'festive', lang: 'hindi', tone: 'warm', length: 'medium', text: 'गणपति बप्पा मोरया! गणेश चतुर्थी की हार्दिक शुभकामनाएं, {name} — विघ्नहर्ता आपके जीवन में सुख और समृद्धि लाएं। 🙏✨' },
   { id: 'in-nav-1', category: 'festive', lang: 'hindi', tone: 'warm', length: 'medium', text: 'शुभ नवरात्रि, {name}! माँ दुर्गा की कृपा से आपका घर सुख, शांति और नई ऊर्जा से भर जाए। 🪔✨' },
+
+  // New India Festivals: Dhanteras, Ram Navami, Maha Shivratri, Chhath Puja, Makar Sankranti, Lohri, Sakat Chauth, Pongal, Nag Panchami
+  { id: 'in-dha-1', category: 'festive', lang: 'hindi', tone: 'warm', length: 'medium', text: 'शुभ धनतेरस, {name}! माँ लक्ष्मी और भगवान धन्वंतरि आपके घर में सुख, समृद्धि, सोना और उत्तम स्वास्थ्य की वर्षा करें। 🪔🪙' },
+  { id: 'in-dha-2', category: 'festive', lang: 'english', tone: 'warm', length: 'medium', text: 'Happy Dhanteras, {name}! May golden prosperity, glowing diyas, and radiant health brighten every corner of your home. 🪙✨' },
+  { id: 'in-ram-1', category: 'festive', lang: 'hindi', tone: 'warm', length: 'medium', text: 'जय श्री राम! राम नवमी की हार्दिक शुभकामनाएं, {name} — प्रभु श्री राम का आशीर्वाद आपके जीवन में सुख, साहस और शांति लाए। 🙏🪷' },
+  { id: 'in-ram-2', category: 'festive', lang: 'english', tone: 'warm', length: 'medium', text: 'Happy Ram Navami, {name}! May Lord Rama’s wisdom and grace guide your family toward harmony and boundless joy. 🙏✨' },
+  { id: 'in-shi-1', category: 'festive', lang: 'hindi', tone: 'warm', length: 'medium', text: 'हर हर महादेव! महाशिवरात्रि की पावन शुभकामनाएं, {name} — भोलेनाथ की कृपा से जीवन में शक्ति, शांति और मंगल बना रहे। 🔱🌙' },
+  { id: 'in-shi-2', category: 'festive', lang: 'english', tone: 'emotional', length: 'medium', text: 'Om Namah Shivaya! Wishing you serene peace, inner strength, and Lord Shiva’s divine blessings on Maha Shivratri, {name}. 🔱✨' },
+  { id: 'in-chh-1', category: 'festive', lang: 'hindi', tone: 'warm', length: 'medium', text: 'छठ पूजा की हार्दिक शुभकामनाएं, {name}! छठी मैया और सूर्य देव आपके परिवार को आरोग्य, सुख और असीम खुशियां प्रदान करें। 🌅🪔' },
+  { id: 'in-chh-2', category: 'festive', lang: 'hinglish', tone: 'whatsapp', length: 'medium', text: 'Happy Chhath Puja, {name}! Chhathi Maiya ka aashirwad hamesha aapke parivar par bana rahe aur har manokamna poori ho! 🌅🙏' },
+  { id: 'in-mak-1', category: 'festive', lang: 'hindi', tone: 'warm', length: 'medium', text: 'मकर संक्रांति की ढेरों शुभकामनाएं, {name}! तिल-गुड़ जैसी मिठास और पतंग जैसी ऊँचाइयाँ आपके जीवन में हमेशा बनी रहें। 🪁☀️' },
+  { id: 'in-mak-2', category: 'festive', lang: 'hinglish', tone: 'whatsapp', length: 'short', text: 'Happy Makar Sankranti, {name}! Til-gul khao, meetha bolo aur patang ki tarah aasman chhoo lo! 🪁✨' },
+  { id: 'in-loh-1', category: 'festive', lang: 'hinglish', tone: 'whatsapp', length: 'medium', text: 'Happy Lohri, {name}! Aag ki garmi, dhol ki thaap aur rewdi-mungfali ki mithaas ke saath mast celebrate karo! 🔥🥁' },
+  { id: 'in-loh-2', category: 'festive', lang: 'hindi', tone: 'warm', length: 'medium', text: 'लोहड़ी के पावन पर्व की हार्दिक शुभकामनाएं, {name}! यह पर्व आपके घर में नई उमंग, खुशहाली और समृद्धि लेकर आए। 🔥✨' },
+  { id: 'in-sak-1', category: 'festive', lang: 'hindi', tone: 'warm', length: 'medium', text: 'शुभ सकट चौथ, {name}! भगवान श्री गणेश की कृपा से संतान व परिवार पर सदा सुख, स्वास्थ्य और सुरक्षा का आशीर्वाद बना रहे। 🌙🙏' },
+  { id: 'in-sak-2', category: 'festive', lang: 'english', tone: 'warm', length: 'medium', text: 'Happy Sakat Chauth, {name}! May Lord Ganesha and the serene crescent moon bless your home with protection and prosperity. 🌙✨' },
+  { id: 'in-pon-1', category: 'festive', lang: 'english', tone: 'warm', length: 'medium', text: 'Happy Pongal, {name}! May the overflowing harvest pot fill your home with abundance, sunshine, and sweet celebrations! 🌾☀️' },
+  { id: 'in-pon-2', category: 'festive', lang: 'hindi', tone: 'warm', length: 'medium', text: 'पोंगल के पावन पर्व की हार्दिक शुभकामनाएं, {name}! आपका घर नई फसल की खुशियों और समृद्धि से भर जाए। 🌾🪔' },
+  { id: 'in-nag-1', category: 'festive', lang: 'hindi', tone: 'warm', length: 'medium', text: 'नाग पंचमी की हार्दिक शुभकामनाएं, {name}! ईश्वर की कृपा से आपके जीवन में सुरक्षा, सद्भाव और सुख-शांति सदा बनी रहे। 🪷🙏' },
+
+  // USA, Canada, UK & Australia Seasonal Holidays
+  { id: 'intl-stp-1', category: 'international', lang: 'english', tone: 'warm', length: 'medium', text: "Happy St. Patrick's Day, {name}! May four-leaf clover luck, golden smiles, and Irish cheer follow you everywhere today! 🍀✨" },
+  { id: 'intl-wom-1', category: 'international', lang: 'english', tone: 'emotional', length: 'medium', text: "Happy International Women's Day, {name}! Celebrating your courage, grace, wisdom, and the bright difference you make every day. 💐✨" },
+  { id: 'intl-wom-2', category: 'international', lang: 'hindi', tone: 'warm', length: 'medium', text: 'अंतर्राष्ट्रीय महिला दिवस की हार्दिक शुभकामनाएं, {name}! आपकी शक्ति, स्नेह और प्रेरणा हर दिन दुनिया को बेहतर बनाती है। 💐🙏' },
+  { id: 'intl-can-1', category: 'international', lang: 'english', tone: 'warm', length: 'medium', text: 'Happy Canada Day, {name}! Wishing you bright red-and-white fireworks, lakeside sunshine, and joyful True North celebrations! 🍁🎆' },
+  { id: 'intl-mem-1', category: 'international', lang: 'english', tone: 'formal', length: 'medium', text: 'Remembering and honoring the brave heroes who gave everything for our freedom this Memorial Day, {name}. 🇺🇸🕊️' },
+  { id: 'intl-vet-1', category: 'international', lang: 'english', tone: 'formal', length: 'medium', text: 'With deep gratitude on Veterans & Remembrance Day, {name}—thank you to everyone who served with courage and honor. 🕊️🌺' },
+  { id: 'intl-box-1', category: 'international', lang: 'english', tone: 'warm', length: 'medium', text: 'Happy Boxing Day, {name}! Wishing you cozy winter moments, thoughtful gifts, and relaxed holiday cheer with family! 🎁❄️' },
+  { id: 'intl-bon-1', category: 'international', lang: 'english', tone: 'warm', length: 'medium', text: 'Happy Bonfire Night, {name}! Wrap up warm, light the sparklers, and enjoy bright November 5th fireworks in the night sky! 🎇🔥' },
+  { id: 'au-aus-1', category: 'international', lang: 'english', tone: 'warm', length: 'medium', text: 'Happy Australia Day, {name}! Wishing you sunny beaches, harbour fireworks, and a wonderful Aussie celebration! 🇦🇺🎆' },
+  { id: 'au-anz-1', category: 'international', lang: 'english', tone: 'formal', length: 'medium', text: 'Lest we forget. Honouring the courage and sacrifice of the ANZACs at dawn this April 25th, {name}. 🌅🕊️' },
+  { id: 'au-har-1', category: 'international', lang: 'english', tone: 'warm', length: 'medium', text: 'Happy Harmony Day, {name}! Celebrating kindness, diversity, and the spirit that everyone belongs! 🧡✨' },
 ];
 
 export interface ReadyMadeTemplate {

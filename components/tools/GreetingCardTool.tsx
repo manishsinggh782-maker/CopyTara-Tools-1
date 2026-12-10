@@ -149,6 +149,70 @@ const REVEAL_MODES: Array<{ id: GreetingRevealModeId; label: string; desc: strin
   { id: 'instant', label: 'Always Open', desc: 'Show full card immediately without cover' },
 ];
 
+const INDIA_OCCASIONS_SET = new Set<GreetingOccasionId>([
+  'diwali',
+  'holi',
+  'eid',
+  'republic-day',
+  'independence-day',
+  'raksha-bandhan',
+  'ganesh-chaturthi',
+  'navratri',
+  'dhanteras',
+  'ram-navami',
+  'maha-shivratri',
+  'chhath-puja',
+  'makar-sankranti',
+  'lohri',
+  'sakat-chauth',
+  'pongal',
+  'nag-panchami',
+]);
+
+const GLOBAL_HOLIDAY_SET = new Set<GreetingOccasionId>([
+  'christmas',
+  'black-friday',
+  'thanksgiving',
+  'halloween',
+  'fourth-of-july',
+  'valentines-day',
+  'easter',
+  'hanukkah',
+  'lunar-new-year',
+  'graduation',
+  'st-patricks-day',
+  'womens-day',
+  'canada-day',
+  'memorial-day',
+  'veterans-day',
+  'boxing-day',
+  'bonfire-night',
+  'australia-day',
+  'anzac-day',
+  'harmony-day',
+]);
+
+function getInitialTemplateGroup(
+  occ?: GreetingOccasionId
+): 'all' | 'new-year-2027' | 'usa-global' | 'india-festive' | 'celebration' {
+  if (!occ) return 'all';
+  if (occ === 'new-year') return 'new-year-2027';
+  if (INDIA_OCCASIONS_SET.has(occ)) return 'india-festive';
+  if (GLOBAL_HOLIDAY_SET.has(occ)) return 'usa-global';
+  return 'celebration';
+}
+
+const SCENE_GROUP_FILTERS = [
+  { id: 'all', label: 'All Scenes' },
+  { id: 'india-festive', label: 'India' },
+  { id: 'usa-global', label: 'USA / UK / CA' },
+  { id: 'australia', label: 'Australia' },
+  { id: 'new-year', label: 'New Year' },
+  { id: 'christmas', label: 'Christmas' },
+] as const;
+
+type SceneGroupFilterId = (typeof SCENE_GROUP_FILTERS)[number]['id'];
+
 export function GreetingCardTool({
   lang,
   initialOccasion,
@@ -186,6 +250,7 @@ export function GreetingCardTool({
   const [wishLengthFilter, setWishLengthFilter] = useState<'all' | GreetingWishLength>('all');
   const [personalizeNames, setPersonalizeNames] = useState(true);
   const [themeStyleFilter, setThemeStyleFilter] = useState<string>('all');
+  const [sceneGroupFilter, setSceneGroupFilter] = useState<SceneGroupFilterId>('all');
 
   const [isOpened, setIsOpened] = useState(false);
   const [burstKey, setBurstKey] = useState(0);
@@ -414,7 +479,7 @@ export function GreetingCardTool({
       theme: occ.defaultTheme,
       effect: occ.defaultEffect,
       sticker: occ.defaultSticker,
-      bgScene: 'none',
+      bgScene: occ.defaultBgScene ?? 'none',
       customHeadline: '',
       message: personalizeWish(occ.defaultMessage, card.recipient),
     });
@@ -1114,7 +1179,8 @@ export function GreetingCardTool({
               <TemplateLibraryPanel
                 recipientName={card.recipient}
                 activeTemplateId={activeTemplateId}
-                initialGroup={initialOccasion === 'new-year' ? 'new-year-2027' : 'all'}
+                activeOccasion={card.occasion}
+                initialGroup={getInitialTemplateGroup(initialOccasion)}
                 onApplyTemplate={handleApplyReadyMadeTemplate}
               />
             </div>
@@ -1251,10 +1317,10 @@ export function GreetingCardTool({
               {card.surpriseType === 'text' && (
                 <div>
                   <span className="text-xs font-semibold text-zinc-700 dark:text-zinc-300">
-                    Centerpiece Sticker
+                    Centerpiece Sticker ({GREETING_STICKERS.length})
                   </span>
-                  <div className="mt-2 flex flex-wrap gap-1.5">
-                    {GREETING_STICKERS.slice(0, 16).map((st) => (
+                  <div className="mt-2 flex max-h-36 flex-wrap gap-1.5 overflow-y-auto pr-1">
+                    {GREETING_STICKERS.map((st) => (
                       <button
                         key={st.id}
                         type="button"
@@ -1529,7 +1595,7 @@ export function GreetingCardTool({
               <div>
                 <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
                   <span className="text-xs font-semibold uppercase tracking-wider text-zinc-500 dark:text-zinc-400">
-                    Luxury Festive Scene Backdrop (Optional)
+                    Luxury Festive Scene Backdrop ({GREETING_SCENE_BACKDROPS.length - 1} Photos)
                   </span>
                   {card.bgScene !== 'none' && (
                     <button
@@ -1541,8 +1607,29 @@ export function GreetingCardTool({
                     </button>
                   )}
                 </div>
-                <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-                  {GREETING_SCENE_BACKDROPS.map((sc) => {
+                <div className="mb-2.5 flex flex-wrap gap-1">
+                  {SCENE_GROUP_FILTERS.map((gf) => (
+                    <button
+                      key={gf.id}
+                      type="button"
+                      onClick={() => setSceneGroupFilter(gf.id)}
+                      className={`rounded-md px-2 py-0.5 text-[11px] font-medium ${
+                        sceneGroupFilter === gf.id
+                          ? 'bg-zinc-950 text-white dark:bg-indigo-600'
+                          : 'bg-zinc-100 text-zinc-600 dark:bg-zinc-800 dark:text-zinc-300'
+                      }`}
+                    >
+                      {gf.label}
+                    </button>
+                  ))}
+                </div>
+                <div className="grid max-h-72 grid-cols-2 gap-2 overflow-y-auto pr-1 sm:grid-cols-4">
+                  {GREETING_SCENE_BACKDROPS.filter(
+                    (sc) =>
+                      sceneGroupFilter === 'all' ||
+                      sc.id === 'none' ||
+                      sc.occasionGroup === sceneGroupFilter
+                  ).map((sc) => {
                     const active = card.bgScene === sc.id;
                     return (
                       <button

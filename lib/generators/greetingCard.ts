@@ -126,7 +126,7 @@ export function createCardFromOccasion(occasionId: GreetingOccasionId): Greeting
     theme: occ.defaultTheme,
     effect: occ.defaultEffect,
     sticker: occ.defaultSticker,
-    bgScene: 'none',
+    bgScene: occ.defaultBgScene ?? 'none',
     customHeadline: '',
     message: personalizeWish(occ.defaultMessage, DEFAULT_GREETING_CARD.recipient),
   };

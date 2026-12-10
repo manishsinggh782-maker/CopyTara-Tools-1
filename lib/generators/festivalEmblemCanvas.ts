@@ -47,6 +47,25 @@ const HEADLINE_MAP: Record<GreetingOccasionId, string> = {
   'good-morning': 'Good Morning',
   'good-night': 'Good Night',
   'black-friday': 'Exclusive VIP Surprise',
+  dhanteras: 'Shubh Dhanteras',
+  'ram-navami': 'Happy Ram Navami',
+  'maha-shivratri': 'Har Har Mahadev',
+  'chhath-puja': 'Happy Chhath Puja',
+  'makar-sankranti': 'Happy Makar Sankranti',
+  lohri: 'Happy Lohri',
+  'sakat-chauth': 'Happy Sakat Chauth',
+  pongal: 'Happy Pongal',
+  'nag-panchami': 'Happy Nag Panchami',
+  'st-patricks-day': "Happy St. Patrick's Day",
+  'womens-day': "Happy Women's Day",
+  'canada-day': 'Happy Canada Day',
+  'memorial-day': 'Honor & Remember',
+  'veterans-day': 'Honoring Our Veterans',
+  'boxing-day': 'Happy Boxing Day',
+  'bonfire-night': 'Happy Bonfire Night',
+  'australia-day': 'Happy Australia Day',
+  'anzac-day': 'Lest We Forget',
+  'harmony-day': 'Happy Harmony Day',
 };
 
 export function getFestivalHeadline(
@@ -75,16 +94,23 @@ export function resolveCenterpieceKind(
   if (sticker === 'fireworks') return 'fireworks';
   if (sticker === 'flagin') return 'tricolor';
   if (sticker === 'moon') return 'eid';
-  if (sticker === 'sun') return 'sun';
+  if (sticker === 'sun' || sticker === 'lotus') return 'sun';
+  if (sticker === 'trishul') return 'eid';
 
   switch (occasion) {
     case 'diwali':
     case 'navratri':
     case 'ganesh-chaturthi':
     case 'raksha-bandhan':
+    case 'dhanteras':
+    case 'ram-navami':
+    case 'nag-panchami':
       return 'diya';
     case 'new-year':
     case 'fourth-of-july':
+    case 'lohri':
+    case 'canada-day':
+    case 'bonfire-night':
       return 'fireworks';
     case 'republic-day':
     case 'independence-day':
@@ -95,6 +121,8 @@ export function resolveCenterpieceKind(
       return 'christmas';
     case 'eid':
     case 'good-night':
+    case 'maha-shivratri':
+    case 'sakat-chauth':
       return 'eid';
     case 'hanukkah':
       return 'menorah';
@@ -106,11 +134,17 @@ export function resolveCenterpieceKind(
     case 'valentines-day':
     case 'anniversary':
     case 'mothers-day':
+    case 'womens-day':
       return 'heart';
     case 'halloween':
       return 'pumpkin';
     case 'good-morning':
     case 'get-well':
+    case 'chhath-puja':
+    case 'makar-sankranti':
+    case 'pongal':
+    case 'australia-day':
+    case 'harmony-day':
       return 'sun';
     default:
       return 'celebration';
