@@ -26,6 +26,14 @@ import {
   Palette,
   Puzzle,
   GraduationCap,
+  Flame,
+  MapPin,
+  Swords,
+  Package,
+  Zap,
+  Cake,
+  Star,
+  Trophy,
 } from 'lucide-react';
 
 export function ToolIcon({
@@ -88,6 +96,22 @@ export function ToolIcon({
       return <Puzzle className={className} aria-hidden="true" />;
     case 'GraduationCap':
       return <GraduationCap className={className} aria-hidden="true" />;
+    case 'Flame':
+      return <Flame className={className} aria-hidden="true" />;
+    case 'MapPin':
+      return <MapPin className={className} aria-hidden="true" />;
+    case 'Swords':
+      return <Swords className={className} aria-hidden="true" />;
+    case 'Package':
+      return <Package className={className} aria-hidden="true" />;
+    case 'Zap':
+      return <Zap className={className} aria-hidden="true" />;
+    case 'Cake':
+      return <Cake className={className} aria-hidden="true" />;
+    case 'Star':
+      return <Star className={className} aria-hidden="true" />;
+    case 'Trophy':
+      return <Trophy className={className} aria-hidden="true" />;
     default:
       return <Sparkles className={className} aria-hidden="true" />;
   }

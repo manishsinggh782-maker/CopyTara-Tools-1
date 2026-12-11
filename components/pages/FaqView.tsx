@@ -266,7 +266,7 @@ export function FaqView({
           Frequently Asked Questions
         </h1>
         <p className="mt-3 text-base leading-relaxed text-zinc-600 sm:text-lg dark:text-zinc-300">
-          Everything you need to know about our 27 free creative tools, zero-server upload privacy model, Unicode formatting, printable studio utilities, and hardware testers.
+          Everything you need to know about our 35 free creative tools, zero-server upload privacy model, Unicode formatting, printable studio utilities, and hardware testers.
         </p>
       </header>
 

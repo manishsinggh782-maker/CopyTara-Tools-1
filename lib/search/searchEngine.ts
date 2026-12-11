@@ -114,6 +114,46 @@ const TOOL_TITLES: Record<ToolSlug, { title: string; subtitle: string; keywords:
     subtitle: 'Create A4 & US Letter printable math worksheets, custom name tracing sheets, Hindi practice, word search, sudoku & mazes with instant answer keys',
     keywords: ['teacher worksheet maker', 'math worksheet generator', 'custom name tracing', 'cursive handwriting worksheet', 'hindi matra worksheet', 'printable word search maker', 'kids sudoku', 'printable maze generator', 'a4 us letter pdf worksheet'],
   },
+  'dragon-name-generator': {
+    title: 'Dragon Name Generator (Fire, Ice, Shadow & Lore Meanings)',
+    subtitle: 'Generate epic dragon names with elemental meanings and titles for D&D, fantasy novels, and RPG games',
+    keywords: ['dragon name generator', 'fantasy dragon names', 'fire dragon name', 'valyrian dragon names', 'dnd dragon names'],
+  },
+  'random-state-generator': {
+    title: 'Random US State Generator (All 50 States & Capitals)',
+    subtitle: 'Pick 1 to 10 random US states by region with capital cities, admission years, and no-repeat deck mode',
+    keywords: ['random state generator', 'random us state picker', '50 states generator', 'us state quiz tool', 'state capital picker'],
+  },
+  'warriors-name-generator': {
+    title: 'Warriors Name Generator (Warrior Cats Clan & Fantasy RPG)',
+    subtitle: 'Create ThunderClan, RiverClan, WindClan, ShadowClan, and SkyClan names (-kit, -paw, -star) or RPG warriors',
+    keywords: ['warriors name generator', 'warrior cats name generator', 'clan name maker', 'thunderclan names', 'rpg warrior names'],
+  },
+  'random-object-generator': {
+    title: 'Random Object Generator (Drawing, Pictionary & Prompts)',
+    subtitle: 'Pick random everyday, kitchen, tech, nature, or quirky objects with difficulty filters for drawing & classroom games',
+    keywords: ['random object generator', 'random thing generator', 'pictionary object generator', 'drawing prompt ideas'],
+  },
+  'random-pokemon-generator': {
+    title: 'Random Pokemon Generator (Gen 1–9 Team Builder & Filters)',
+    subtitle: 'Generate random Pokemon species or 6-slot teams filtered by Region, Element Type, and Rarity',
+    keywords: ['random pokemon generator', 'pokemon team generator', 'nuzlocke pokemon picker', 'random pokedex generator'],
+  },
+  'random-birthday-generator': {
+    title: 'Random Birthday Generator (Age, Zodiac & Birthstone)',
+    subtitle: 'Generate random birth dates with ISO/US/UK formats, Western & Chinese Zodiac, weekday, and birthstone',
+    keywords: ['random birthday generator', 'random date of birth generator', 'character birthday picker', 'zodiac birth date'],
+  },
+  'random-celebrity-generator': {
+    title: 'Random Celebrity Generator (Actors, Music, Sports & Icons)',
+    subtitle: 'Pick random famous actors, musicians, athletes, scientists, and authors filtered by profession and era',
+    keywords: ['random celebrity generator', 'random famous person picker', 'celebrity charades generator', 'random actor musician'],
+  },
+  'horse-name-generator': {
+    title: 'Horse Name Generator (Racehorse, Western, Show & Pony)',
+    subtitle: 'Generate authentic horse and pony names across Thoroughbred racehorse, Western ranch, dressage, and fantasy styles',
+    keywords: ['horse name generator', 'racehorse name generator', 'pony name ideas', 'western horse names', 'fantasy horse names'],
+  },
 };
 
 const SYNONYMS: Record<string, string[]> = {
@@ -228,6 +268,14 @@ const SYNONYMS: Record<string, string[]> = {
   tracing: ['teacher worksheet maker', 'custom name tracing', 'cursive', 'hindi swar'],
   sudoku: ['teacher worksheet maker', 'puzzle maker', 'kids sudoku'],
   maze: ['teacher worksheet maker', 'printable maze', 'puzzle'],
+  dragon: ['dragon name generator', 'fantasy names'],
+  state: ['random state generator', 'us state'],
+  warriors: ['warriors name generator', 'clan names'],
+  object: ['random object generator', 'pictionary'],
+  pokemon: ['random pokemon generator', 'pokedex team'],
+  birthday: ['random birthday generator', 'zodiac date'],
+  celebrity: ['random celebrity generator', 'famous person'],
+  horse: ['horse name generator', 'pony racehorse'],
 };
 
 let cachedIndex: SearchResultItem[] | null = null;

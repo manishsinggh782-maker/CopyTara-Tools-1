@@ -1806,6 +1806,343 @@ const EN_CONTENT: Record<ToolSlug, ToolPageContent> = {
     ],
     relatedSlugs: ['digital-coloring-book', 'word-puzzle-games', 'case-converter', 'greeting-card-maker'],
   },
+  'dragon-name-generator': {
+    seoTitle: 'Dragon Name Generator – Free Fire, Ice, Shadow & Fantasy Names – CopyTara',
+    seoDescription:
+      'Generate unique dragon names with elemental themes (Fire, Ice, Shadow, Storm, Ancient, Eastern), tone filters, meanings, and title epithets. 1-click copy, zero login.',
+    h1: 'Dragon Name Generator',
+    shortDesc:
+      'Create epic dragon names with elemental roots, lore meanings, and royal titles for stories, D&D, and games.',
+    about:
+      'Whether you are naming an ancient wyrm for a Dungeons & Dragons campaign, writing a high-fantasy novel, or creating a fierce guild mascot, the CopyTara Dragon Name Generator blends authentic phonetic roots with elemental lore to craft memorable names in seconds.\n\nFilter across six distinct lineages—Fire, Ice, Shadow, Storm, Ancient Valyrian-style, and Eastern Celestial—alongside Fierce, Noble, or Mystic tones. Toggle legendary title epithets on or off, generate up to 20 names at a time, save your favorites locally in your browser, or export the full list as a clean text file with zero sign-up.',
+    howToUse: [
+      'Choose an elemental lineage (Fire, Ice, Shadow, Storm, Ancient, Eastern, or All).',
+      'Select your preferred tone (Fierce, Noble, or Mystic) and toggle Title Epithets on or off.',
+      'Pick how many dragon names to generate at once (6 to 20) and click Generate Names.',
+      'Click Copy next to any name or use Save .txt to export the entire batch.',
+    ],
+    features: [
+      '6 elemental dragon lineages with custom phonetic prefix/suffix rules',
+      'Pronounceable meanings and optional royal dragon epithets',
+      'Batch generation (6, 8, 12, or 20 names) with 1-click Copy All & .txt export',
+      '100% browser-side generation with zero database or registration required',
+    ],
+    benefits: [
+      'Instant inspiration for fantasy authors, tabletop RPG Dungeon Masters, and gamers.',
+      'Avoid repetitive AI clichés with curated linguistic root pairings.',
+      'Save shortlisted dragon names privately inside your device Favorites.',
+    ],
+    helpfulInfo:
+      'Turn off "Include Title Epithet" when you need short, punchy single-word dragon names for usernames or clan tags.',
+    faqs: [
+      {
+        question: 'Can I use these generated dragon names in books or D&D games?',
+        answer:
+          'Yes! All dragon names generated on CopyTara are free to use for novels, tabletop RPG campaigns, YouTube channels, and gaming profiles.',
+      },
+      {
+        question: 'Does the generator show name meanings?',
+        answer:
+          'Yes. Every generated dragon name card displays its elemental origin, tone, and lore meaning.',
+      },
+      {
+        question: 'Can I generate short single-word dragon names?',
+        answer:
+          'Yes—simply uncheck "Include Title Epithet" to display crisp single-word dragon names without titles.',
+      },
+    ],
+    relatedSlugs: ['warriors-name-generator', 'horse-name-generator', 'gaming-nicknames', 'fancy-text'],
+  },
+  'random-state-generator': {
+    seoTitle: 'Random US State Generator – Pick from All 50 States & Capitals – CopyTara',
+    seoDescription:
+      'Pick random US states from all 50 states with Northeast, Midwest, South & West filters, state capitals, admission years, and No-Repeat Deck Mode.',
+    h1: 'Random US State Generator',
+    shortDesc:
+      'Draw 1 to 10 random US states by region with state capitals, nicknames, admission years, and No-Repeat mode.',
+    about:
+      'CopyTara’s Random US State Generator lets teachers, trivia hosts, road-trip planners, and geography students pick random states from an accurate 50-state directory in one click.\n\nFilter by US Census region (Northeast, Midwest, South, or West), draw 1 to 10 states at a time, and turn on No-Repeat Mode to cycle through all 50 states cleanly for classroom quizzes, sweepstakes, or 50-state challenges without duplicates.',
+    howToUse: [
+      'Pick All regions or filter to Northeast, Midwest, South, or West.',
+      'Choose how many states to draw (1, 3, 5, or 10) and toggle No-Repeat Mode if needed.',
+      'Click Pick Random State to reveal the state, 2-letter postal code, capital city, and admission year.',
+      'Use Reset Pool anytime to shuffle all 50 states back into the deck.',
+    ],
+    features: [
+      'Complete 50-state directory with 2-letter USPS codes, state capitals, and nicknames',
+      'Region filters (Northeast, Midwest, South, West) for targeted quizzes',
+      'Built-in No-Repeat Deck Mode tracking remaining states cleanly',
+      '1-click Copy and browser-local Favorites support with zero login',
+    ],
+    benefits: [
+      'Ideal for US geography quizzes, school flashcards, travel bucket lists, and drawing challenges.',
+      'Zero duplicate draws during trivia rounds when No-Repeat Mode is active.',
+      'Works fast offline on desktop and mobile classrooms.',
+    ],
+    helpfulInfo:
+      'Use No-Repeat Mode with "Pick 1 State" during live classroom trivia so every student gets a unique state without repeats.',
+    faqs: [
+      {
+        question: 'Are all 50 US states included?',
+        answer:
+          'Yes. All 50 states from Alabama to Wyoming are included with official capitals, USPS abbreviations, nicknames, and admission years.',
+      },
+      {
+        question: 'How does No-Repeat Mode work?',
+        answer:
+          'No-Repeat Mode remembers which states you already drew in the current session and only resets once all states in the selected region are drawn or you click Reset Pool.',
+      },
+      {
+        question: 'Can I pick states from just one US region?',
+        answer:
+          'Yes—tap Northeast, Midwest, South, or West to narrow your random draw to that region.',
+      },
+    ],
+    relatedSlugs: ['random-object-generator', 'random-birthday-generator', 'teacher-worksheet-maker', 'random-celebrity-generator'],
+  },
+  'warriors-name-generator': {
+    seoTitle: 'Warriors Name Generator – Clan Cats & Fantasy Warrior Names – CopyTara',
+    seoDescription:
+      'Create authentic Warrior Cats clan names (ThunderClan, RiverClan, WindClan, ShadowClan, SkyClan) with -kit, -paw, -star ranks plus Fantasy RPG warrior names.',
+    h1: 'Warriors Name Generator',
+    shortDesc:
+      'Generate Warrior Cats clan names (-kit, -paw, -star) across all five clans plus epic Fantasy RPG warrior names.',
+    about:
+      'Inspired by forest clan traditions and heroic RPG sagas, the CopyTara Warriors Name Generator helps writers, roleplayers, and tabletop gamers invent authentic warrior names in a single click.\n\nChoose any of the five iconic clans—ThunderClan, RiverClan, WindClan, ShadowClan, or SkyClan—and select a rank (-kit, -paw apprentice, full warrior, or -star leader), or switch directly into Fantasy RPG mode for armored swordsmen and Norse-inspired heroes.',
+    howToUse: [
+      'Select a clan (ThunderClan, RiverClan, WindClan, ShadowClan, SkyClan) or Fantasy RPG mode.',
+      'For clan cats, pick the character rank: Warrior, Apprentice (-paw), Kit (-kit), or Leader (-star).',
+      'Select 6 to 16 names per batch and click Generate Warriors.',
+      'Copy individual names, save favorites, or click Copy All for character sheets.',
+    ],
+    features: [
+      'Clan-accurate nature prefixes paired with classic warrior suffixes',
+      'Rank suffix switcher supporting -kit, -paw, standard warrior, and -star leader names',
+      'Dedicated Fantasy RPG warrior mode for D&D, Elden Ring, and MMO characters',
+      'Character trait prompts generated alongside each name for instant backstory hooks',
+    ],
+    benefits: [
+      'Create entire clan rosters for fanfiction, Discord roleplay, and writing projects in seconds.',
+      '100% browser-based—zero accounts, logins, or limits.',
+    ],
+    helpfulInfo:
+      'Switch between ranks (-kit → -paw → Warrior → -star) to watch your character name evolve across story arcs.',
+    faqs: [
+      {
+        question: 'How do clan ranks affect the generated name?',
+        answer:
+          'Choosing Kit appends -kit, Apprentice appends -paw, Leader appends -star, and Warrior pairs your clan prefix with traditional nature suffixes like -heart, -claw, or -pelt.',
+      },
+      {
+        question: 'Does it work for D&D or Skyrim warrior characters too?',
+        answer:
+          'Yes! Click the Fantasy RPG tab to generate heroic first-and-epithet warrior names like Kaelen Ironshield or Astrid Dawnblade.',
+      },
+    ],
+    relatedSlugs: ['dragon-name-generator', 'horse-name-generator', 'gaming-nicknames', 'discord-name-generator'],
+  },
+  'random-object-generator': {
+    seoTitle: 'Random Object Generator – Pictionary, Drawing & Story Prompts – CopyTara',
+    seoDescription:
+      'Pick random everyday, kitchen, tech, nature, drawing, and vintage objects with Easy/Medium/Hard difficulty filters for Pictionary, art warmups, and improv.',
+    h1: 'Random Object Generator',
+    shortDesc:
+      'Generate random objects across Everyday, Pictionary, Kitchen, Tech, Nature, and Vintage categories with hints.',
+    about:
+      'Stuck on what to sketch next, running a Pictionary game night, or practicing improv storytelling? CopyTara’s Random Object Generator draws from a hand-curated library of real physical objects across six clear categories.\n\nFilter by Easy, Medium, or Hard difficulty for classroom drawing games, pick 1 to 12 items at once, and read helpful descriptive hints—all running offline in your browser with zero setup.',
+    howToUse: [
+      'Filter by category (Everyday, Drawing & Pictionary, Kitchen & Food, Tech & Tools, Nature, or Quirky & Vintage).',
+      'Choose Easy, Medium, or Hard difficulty and select how many objects to draw.',
+      'Click Generate Objects to get fresh prompts, then Copy or Favorite your favorites.',
+    ],
+    features: [
+      'Over 120 hand-picked visual objects with clues for sketching and charades',
+      'Six practical categories plus Easy, Medium, and Hard difficulty toggles',
+      'Draw 1, 3, 6, or 12 objects simultaneously with 1-click Copy All',
+      'Clean mobile-ready cards running 100% offline in your browser',
+    ],
+    benefits: [
+      'Great for Pictionary, charades, still-life drawing challenges, and creative writing warmups.',
+      'Teachers can pick Easy everyday objects for ESL vocabulary or classroom games.',
+    ],
+    helpfulInfo:
+      'Draw 3 objects at once as a "3-Item Story Challenge" where writers or improv actors must weave all three items into one scene.',
+    faqs: [
+      {
+        question: 'Is this good for Pictionary and classroom drawing games?',
+        answer:
+          'Yes! Select the "Drawing & Pictionary" category and Easy or Medium difficulty for immediately recognizable visual objects.',
+      },
+      {
+        question: 'Can I copy all generated objects at once?',
+        answer:
+          'Yes—click Copy All in the top toolbar to copy the whole list separated by commas.',
+      },
+    ],
+    relatedSlugs: ['random-state-generator', 'random-celebrity-generator', 'word-puzzle-games', 'digital-coloring-book'],
+  },
+  'random-pokemon-generator': {
+    seoTitle: 'Random Pokemon Generator – Gen 1–9 Team Randomizer & Type Filter – CopyTara',
+    seoDescription:
+      'Generate random Pokemon species or a balanced 6-Pokemon party across Generations 1–9 filtered by Region, Element Type, and Rarity tier.',
+    h1: 'Random Pokemon Generator',
+    shortDesc:
+      'Roll a single random creature or a full 6-slot team across Regions (Kanto–Paldea), Element Types, and Rarity tiers.',
+    about:
+      'Planning a fresh Nuzlocke run, randomized draft battle, drawing challenge, or casual trivia night? CopyTara’s Random Pokemon Generator draws from an instant offline Pokédex roster spanning all nine core regions from Kanto through Paldea.\n\nFilter by specific Region, any Element Type (Fire, Water, Dragon, Fairy, Steel, etc.), and Rarity tier (Starter, Classic, Pseudo-Legendary, Legendary, or Mythical), then generate 1, 3, or a full 6-member party in one click.',
+    howToUse: [
+      'Filter by Region (All Regions, Kanto through Paldea), Element Type, or Rarity tier.',
+      'Choose Single Pick (1), Trio (3), or Full Party (6).',
+      'Click Generate Team to roll a fresh party showing Pokédex number, types, and Base Stat Total.',
+      'Click Copy Team to copy all 6 slots to your clipboard cleanly.',
+    ],
+    features: [
+      'Curated multi-generation species roster spanning Kanto, Johto, Hoenn, Sinnoh, Unova, Kalos, Alola, Galar & Paldea',
+      'Region, Type, and Rarity filters (Starter, Pseudo-Legendary, Legendary, Mythical)',
+      'Instant Base Stat Total (BST) and dual-type readout on clean fast cards',
+      '1-click Copy Team and Favorites support with zero external image lag',
+    ],
+    benefits: [
+      'Lightning-fast party randomization for fan challenges, art prompts, and tabletop RPGs.',
+      'Zero copyrighted hotlinks or slow external APIs—works completely offline.',
+    ],
+    helpfulInfo:
+      'CopyTara is an independent fan utility tool and is not affiliated with Nintendo, Creatures, or Game Freak.',
+    faqs: [
+      {
+        question: 'Can I generate a full 6-slot team at once?',
+        answer:
+          'Yes! Select "Full Party (6)" in Team Size and click Generate Team to build a complete 6-member roster.',
+      },
+      {
+        question: 'Can I filter by Legendary or Starter only?',
+        answer:
+          'Yes—use the Tier / Rarity dropdown to narrow the pool to Starter, Classic, Pseudo-Legendary, Legendary, or Mythical species.',
+      },
+    ],
+    relatedSlugs: ['dragon-name-generator', 'warriors-name-generator', 'gaming-nicknames', 'random-object-generator'],
+  },
+  'random-birthday-generator': {
+    seoTitle: 'Random Birthday Generator – Date of Birth, Zodiac & Birthstone – CopyTara',
+    seoDescription:
+      'Generate random birthdays and birth dates with custom year ranges, Gen Z/Millennial presets, ISO/US/UK formats, Western & Chinese Zodiac, and birthstone.',
+    h1: 'Random Birthday Generator',
+    shortDesc:
+      'Generate random birth dates with custom year bounds, ISO/US/UK date formats, age, weekday, and zodiac signs.',
+    about:
+      'Need realistic character birthdays for novel profiles, QA test data, math statistics classrooms, or astrology icebreakers? CopyTara’s Random Birthday Generator creates valid calendar dates (including accurate leap-year February 29 handling) between any Start Year and End Year.\n\nEach generated birthday automatically calculates the exact Day of the Week, current Age, Western Zodiac sign, Chinese Zodiac animal, monthly Birthstone, Season, and formatted ISO / US / UK strings ready to copy.',
+    howToUse: [
+      'Set your Start Year and End Year (or tap a quick Gen Z, Millennial, or Gen X preset).',
+      'Optionally lock a specific Birth Month or leave it on Any Month.',
+      'Select how many birthdays to generate (1 to 12) and click Generate Birthdays.',
+      'Copy any individual birthday or click Copy All for batch lists.',
+    ],
+    features: [
+      'Custom Start Year and End Year range with exact calendar day-count validation',
+      'Automatic Western Zodiac, Chinese Zodiac animal, Birthstone, Weekday, and Season calculation',
+      'Simultaneous display of Long Format, ISO (YYYY-MM-DD), US (MM/DD/YYYY), and UK (DD/MM/YYYY)',
+      '100% browser-side generation with zero server tracking',
+    ],
+    benefits: [
+      'Saves time for fiction writers building detailed OC character bios and RPG sheets.',
+      'Gives software testers valid, properly formatted synthetic birth dates in seconds.',
+    ],
+    helpfulInfo:
+      'Never use real personal dates when testing public software; generated random dates are strictly synthetic.',
+    faqs: [
+      {
+        question: 'Does the generator handle leap years accurately?',
+        answer:
+          'Yes! Each month’s maximum day count is calculated for the exact generated year so invalid dates like February 30 never appear.',
+      },
+      {
+        question: 'What date formats are shown?',
+        answer:
+          'Every card displays Long English format (e.g., March 14, 2001), ISO 8601 (YYYY-MM-DD), US (MM/DD/YYYY), and UK/India (DD/MM/YYYY).',
+      },
+    ],
+    relatedSlugs: ['random-state-generator', 'random-celebrity-generator', 'discord-timestamp-generator', 'case-converter'],
+  },
+  'random-celebrity-generator': {
+    seoTitle: 'Random Celebrity Generator – Famous Actors, Musicians & Athletes – CopyTara',
+    seoDescription:
+      'Pick random global celebrities across Actors, Musicians, Athletes, Scientists, and Authors with Era filters and quick facts for charades & trivia.',
+    h1: 'Random Celebrity Generator',
+    shortDesc:
+      'Draw random famous actors, musicians, athletes, scientists, and icons filtered by profession and historical era.',
+    about:
+      'Hosting celebrity charades, Heads Up, trivia night, or looking for an inspiring historical or pop-culture figure for a creative writing assignment? CopyTara’s Random Celebrity Generator picks from a curated global roster of household names.\n\nFilter across Actors & Film, Musicians, Athletes, Science & Tech pioneers, and Authors & Icons, plus filter by Contemporary, Modern Classic, or Historical eras—with nationality and "Known For" context included on every card.',
+    howToUse: [
+      'Select a profession filter (All, Actors & Film, Musicians, Athletes, Science & Tech, or Authors & Icons).',
+      'Pick an Era filter (Contemporary, Modern Classic, or Historical) and choose 1, 4, or 8 results.',
+      'Click Generate Celebrity and copy or bookmark any result instantly.',
+    ],
+    features: [
+      'Curated global roster spanning Hollywood, Bollywood, music, sports, science, and literature',
+      'Profession and Era filters tailored for party games, trivia, and classroom prompts',
+      'Clean factual "Known For" summary and nationality on every card',
+      'Fast offline performance with zero external API keys or sign-ups',
+    ],
+    benefits: [
+      'Instant prompts for charades, 20 Questions, trivia quizzes, and debate clubs.',
+      'Clean AdSense-friendly card design that loads instantaneously on mobile data.',
+    ],
+    helpfulInfo:
+      'Try drawing 1 Historical figure and 1 Contemporary artist together for creative "what if they met" classroom writing essays.',
+    faqs: [
+      {
+        question: 'Can I filter only Athletes or Musicians?',
+        answer:
+          'Yes! Tap any profession tab—Actors & Film, Musicians, Athletes, Science & Tech, or Authors & Icons—to narrow the random draw.',
+      },
+      {
+        question: 'Does this work for party games like Charades or Heads Up?',
+        answer:
+          'Yes. Set Quantity to "1 Person" and tap Generate Celebrity to pass quick, recognizable prompts around the room.',
+      },
+    ],
+    relatedSlugs: ['random-object-generator', 'random-birthday-generator', 'random-state-generator', 'word-puzzle-games'],
+  },
+  'horse-name-generator': {
+    seoTitle: 'Horse Name Generator – Racehorse, Western, Show & Pony Names – CopyTara',
+    seoDescription:
+      'Generate unforgettable horse names across Racehorse, Western & Ranch, Show & Dressage, Cute Pony, and Fantasy Warhorse styles with coat suggestions.',
+    h1: 'Horse Name Generator',
+    shortDesc:
+      'Generate authentic names for racehorses, ranch steeds, show jumpers, cute ponies, and fantasy warhorses.',
+    about:
+      'Naming a new barn arrival, a Star Stable or Red Dead Redemption mount, or a prized racehorse in a story? The CopyTara Horse Name Generator provides carefully styled horse and pony names matched to five equestrian traditions.\n\nFilter by Racehorse (Thoroughbred track style), Western & Ranch, Show & Dressage, Cute Pony, or Fantasy & Warhorse—each paired with classic coat color suggestions such as Bay, Palomino, Dapple Gray, or Chestnut.',
+    howToUse: [
+      'Choose a naming style (All, Racehorse, Western & Ranch, Show & Dressage, Cute Pony, or Fantasy & Warhorse).',
+      'Select 6, 8, or 12 names per batch and click Generate Horse Names.',
+      'Click Copy next to your favorite name or save it to your local Favorites strip.',
+    ],
+    features: [
+      'Five equestrian styles spanning real stables, tracks, and fantasy games',
+      'Coat color suggestions (Bay, Chestnut, Dapple Gray, Palomino, Roan) paired with every name',
+      'Batch selector (6, 8, or 12 names) with 1-click Copy and Copy All',
+      'Works 100% offline in your browser with zero accounts',
+    ],
+    benefits: [
+      'Find charming pony names, regal dressage titles, or rugged cowboy horse names in seconds.',
+      'Ideal for equestrians, novelists, Star Stable, Red Dead Online, and Sims Horse Ranch players.',
+    ],
+    helpfulInfo:
+      'Combine a Show & Dressage registered title with a short Cute Pony barn name—real show horses often use both.',
+    faqs: [
+      {
+        question: 'Are these good for games like Red Dead Online and Star Stable?',
+        answer:
+          'Yes! Use Western & Ranch for rugged frontier mounts, or Cute Pony and Fantasy & Warhorse for Star Stable and fantasy RPG steeds.',
+      },
+      {
+        question: 'Can I copy multiple horse names at once?',
+        answer:
+          'Yes—click Copy All to copy every generated horse name in the current list with one tap.',
+      },
+    ],
+    relatedSlugs: ['dragon-name-generator', 'warriors-name-generator', 'gaming-nicknames', 'roblox-nickname-generator'],
+  },
 };
 
 // Localized overrides for key headings & SEO metadata in Hindi, Spanish, Portuguese, and Indonesian
@@ -2002,6 +2339,54 @@ const LOCALIZED_META: Partial<
       shortDesc:
         'बिना सीमा के Wordle, Quordle, वर्ड सर्च, हैंगमैन और क्रॉसवर्ड सीधे ब्राउज़र में खेलें।',
     },
+    'dragon-name-generator': {
+      seoTitle: 'मुफ्त ड्रैगन नेम जेनरेटर – Fire, Ice और फैंटेसी नाम – CopyTara',
+      seoDescription: 'कहानियों, RPG और गेम्स के लिए फायर, आइस, शैडो और स्टॉर्म थीम वाले अनोखे ड्रैगन नाम व अर्थ बनाएं।',
+      h1: 'ड्रैगन नेम जेनरेटर',
+      shortDesc: 'फायर, आइस, शैडो और प्राचीन थीम के साथ शक्तिशाली ड्रैगन नाम और उनके अर्थ सेकंडों में बनाएं।',
+    },
+    'random-state-generator': {
+      seoTitle: 'रैंडम यूएस स्टेट जेनरेटर – सभी 50 अमेरिकी राज्य व राजधानियाँ – CopyTara',
+      seoDescription: 'सभी 50 अमेरिकी राज्यों में से रीजन फ़िल्टर, राजधानी, कोड और नो-रिपीट मोड के साथ रैंडम राज्य चुनें।',
+      h1: 'रैंडम यूएस स्टेट जेनरेटर',
+      shortDesc: 'रीजन फ़िल्टर, राजधानी और नो-रिपीट मोड के साथ 50 अमेरिकी राज्यों में से तुरंत रैंडम चुनें।',
+    },
+    'warriors-name-generator': {
+      seoTitle: 'वॉरियर्स नेम जेनरेटर – क्लैन और फैंटेसी योद्धा नाम – CopyTara',
+      seoDescription: 'ThunderClan, RiverClan, WindClan व ShadowClan (-kit, -paw, -star) और RPG योद्धाओं के नाम बनाएं।',
+      h1: 'वॉरियर्स नेम जेनरेटर',
+      shortDesc: 'पांचों क्लैन रैंकों और फैंटेसी RPG योद्धाओं के लिए तुरंत कस्टम नाम तैयार करें।',
+    },
+    'random-object-generator': {
+      seoTitle: 'रैंडम ऑब्जेक्ट जेनरेटर – ड्राइंग, पिक्शनरी और प्रॉम्प्ट – CopyTara',
+      seoDescription: 'ड्राइंग, पिक्शनरी और क्रिएटिव राइटिंग के लिए रोज़मर्रा, किचन, टेक और नेचर ऑब्जेक्ट चुनें।',
+      h1: 'रैंडम ऑब्जेक्ट जेनरेटर',
+      shortDesc: 'ड्राइंग और क्लास गेम्स के लिए कठिनाई स्तर और श्रेणी के साथ रैंडम वस्तुएँ चुनें।',
+    },
+    'random-pokemon-generator': {
+      seoTitle: 'रैंडम पोकेमॉन जेनरेटर – Gen 1–9 टीम बिल्डर और फ़िल्टर – CopyTara',
+      seoDescription: 'रीजन, टाइप और रेयरिटी के आधार पर रैंडम पोकेमॉन या 6-स्लॉट टीम एक क्लिक में बनाएं।',
+      h1: 'रैंडम पोकेमॉन जेनरेटर',
+      shortDesc: 'रीजन, एलिमेंट टाइप और रेयरिटी के अनुसार 1 से 6 पोकेमॉन टीम तुरंत तैयार करें।',
+    },
+    'random-birthday-generator': {
+      seoTitle: 'रैंडम बर्थडे जेनरेटर – जन्मतिथि, राशि और बर्थस्टोन – CopyTara',
+      seoDescription: 'कस्टम वर्ष सीमा, ISO/US/UK फॉर्मेट, उम्र, राशि और बर्थस्टोन के साथ रैंडम जन्मतिथि बनाएं।',
+      h1: 'रैंडम बर्थडे जेनरेटर',
+      shortDesc: 'उम्र, दिन, राशि और बर्थस्टोन की पूरी जानकारी के साथ रैंडम जन्मतिथि जनरेट करें।',
+    },
+    'random-celebrity-generator': {
+      seoTitle: 'रैंडम सेलिब्रिटी जेनरेटर – एक्टर, सिंगर, खिलाड़ी और वैज्ञानिक – CopyTara',
+      seoDescription: 'पेशे और युग के अनुसार प्रसिद्ध कलाकार, गायक, खिलाड़ी और वैज्ञानिकों को रैंडम चुनें।',
+      h1: 'रैंडम सेलिब्रिटी जेनरेटर',
+      shortDesc: 'शराड्स और क्विज़ के लिए पेशे और दौर के अनुसार प्रसिद्ध हस्तियों को रैंडम चुनें।',
+    },
+    'horse-name-generator': {
+      seoTitle: 'हॉर्स नेम जेनरेटर – रेसहॉर्स, वेस्टर्न, शो और पोनी नाम – CopyTara',
+      seoDescription: 'रेसहॉर्स, वेस्टर्न रैंच, शो ड्रेसाज, क्यूट पोनी और फैंटेसी घोड़ों के नाम व कोट सुझाव पाएं।',
+      h1: 'हॉर्स नेम जेनरेटर',
+      shortDesc: 'रेसहॉर्स, वेस्टर्न, क्यूट पोनी और फैंटेसी घोड़ों के लिए सैकड़ों यादगार नाम बनाएं।',
+    },
   },
   es: {
     'heart-symbols': {
@@ -2189,6 +2574,54 @@ const LOCALIZED_META: Partial<
       h1: 'Suite de Juegos de Palabras y Acertijos',
       shortDesc:
         'Wordle ilimitado, Quordle, Sopa de Letras, Crucigramas y Ahorcado directamente en tu navegador.',
+    },
+    'dragon-name-generator': {
+      seoTitle: 'Generador de Nombres de Dragones – Fuego, Hielo y Fantasía – CopyTara',
+      seoDescription: 'Crea nombres épicos de dragones por elemento y tono con significados y títulos reales.',
+      h1: 'Generador de Nombres de Dragones',
+      shortDesc: 'Genera nombres de dragones de fuego, hielo, sombra y fantasía con un clic.',
+    },
+    'random-state-generator': {
+      seoTitle: 'Generador Aleatorio de Estados de EE. UU. (50 Estados) – CopyTara',
+      seoDescription: 'Sortea entre los 50 estados de EE. UU. por región con capitales, apodos y modo sin repetición.',
+      h1: 'Generador de Estados Aleatorios (EE. UU.)',
+      shortDesc: 'Elige de 1 a 10 estados estadounidenses al azar por región con su capital y abreviatura.',
+    },
+    'warriors-name-generator': {
+      seoTitle: 'Generador de Nombres de Guerreros y Clanes – CopyTara',
+      seoDescription: 'Genera nombres de clanes (-kit, -paw, -star) y nombres de guerreros RPG de fantasía gratis.',
+      h1: 'Generador de Nombres de Guerreros',
+      shortDesc: 'Crea nombres auténticos de clanes felinos y héroes guerreros para RPG o historias.',
+    },
+    'random-object-generator': {
+      seoTitle: 'Generador de Objetos Aleatorios – Dibujo y Pictionary – CopyTara',
+      seoDescription: 'Genera objetos cotidianos, de cocina, tecnología y naturaleza con dificultad para dibujar o escribir.',
+      h1: 'Generador de Objetos Aleatorios',
+      shortDesc: 'Ideas rápidas de objetos al azar con pistas y dificultad para Pictionary y creatividad.',
+    },
+    'random-pokemon-generator': {
+      seoTitle: 'Generador Aleatorio de Pokémon (Gen 1–9 y Equipos) – CopyTara',
+      seoDescription: 'Elige Pokémon aleatorios o equipos de 6 por región, tipo elemental y rareza sin registro.',
+      h1: 'Generador Aleatorio de Pokémon',
+      shortDesc: 'Arma equipos aleatorios de 1 a 6 especies filtrando por región, tipo y nivel.',
+    },
+    'random-birthday-generator': {
+      seoTitle: 'Generador de Cumpleaños Aleatorios – Fecha, Edad y Zodíaco – CopyTara',
+      seoDescription: 'Crea fechas de nacimiento aleatorias con formato ISO/US/UK, signo zodiacal y piedra natal.',
+      h1: 'Generador de Cumpleaños Aleatorios',
+      shortDesc: 'Genera fechas de nacimiento válidas con edad, día de la semana y signo del zodíaco.',
+    },
+    'random-celebrity-generator': {
+      seoTitle: 'Generador de Celebridades Aleatorias – Cine, Música y Deportes – CopyTara',
+      seoDescription: 'Sortea actores, músicos, deportistas, científicos y autores famosos por época y profesión.',
+      h1: 'Generador de Celebridades Aleatorias',
+      shortDesc: 'Descubre personajes famosos al azar por profesión y época para trivias y charadas.',
+    },
+    'horse-name-generator': {
+      seoTitle: 'Generador de Nombres de Caballos – Carreras, Ponis y Fantasía – CopyTara',
+      seoDescription: 'Crea nombres para caballos de carreras, rancho, doma, ponis tiernos y corceles de fantasía.',
+      h1: 'Generador de Nombres de Caballos',
+      shortDesc: 'Ideas elegantes, del oeste, tiernas y fantásticas para nombrar cualquier caballo o poni.',
     },
   },
   pt: {
@@ -2378,6 +2811,54 @@ const LOCALIZED_META: Partial<
       shortDesc:
         'Wordle sem limites, Quordle, Caça-Palavras, Palavras Cruzadas e Forca direto no navegador.',
     },
+    'dragon-name-generator': {
+      seoTitle: 'Gerador de Nomes de Dragões – Fogo, Gelo e Fantasia – CopyTara',
+      seoDescription: 'Crie nomes épicos de dragões por elemento, tom e significado para livros e RPG.',
+      h1: 'Gerador de Nomes de Dragões',
+      shortDesc: 'Gere nomes de dragões de fogo, gelo, sombra e fantasia em um clique.',
+    },
+    'random-state-generator': {
+      seoTitle: 'Gerador Aleatório de Estados dos EUA (50 Estados) – CopyTara',
+      seoDescription: 'Sorteie entre os 50 estados americanos por região com capital, sigla e modo sem repetição.',
+      h1: 'Gerador de Estados Aleatórios (EUA)',
+      shortDesc: 'Sorteie de 1 a 10 estados dos EUA por região com capital e ano de admissão.',
+    },
+    'warriors-name-generator': {
+      seoTitle: 'Gerador de Nomes de Guerreiros e Clãs – CopyTara',
+      seoDescription: 'Gere nomes de clãs guerreiros (-kit, -paw, -star) e heróis de RPG em segundos.',
+      h1: 'Gerador de Nomes de Guerreiros',
+      shortDesc: 'Nomes autênticos para clãs guerreiros e personagens de RPG medieval.',
+    },
+    'random-object-generator': {
+      seoTitle: 'Gerador de Objetos Aleatórios – Desenho e Pictionary – CopyTara',
+      seoDescription: 'Sorteie objetos do dia a dia, cozinha, tecnologia e natureza com dicas e dificuldade.',
+      h1: 'Gerador de Objetos Aleatórios',
+      shortDesc: 'Objetos sorteados para jogos de desenho, redação criativa e desafios.',
+    },
+    'random-pokemon-generator': {
+      seoTitle: 'Gerador Aleatório de Pokémon (Gen 1–9 e Equipes) – CopyTara',
+      seoDescription: 'Sorteie Pokémon ou monte equipes de 6 por região, tipo elemental e raridade offline.',
+      h1: 'Gerador Aleatório de Pokémon',
+      shortDesc: 'Crie times aleatórios de 1 a 6 Pokémon filtrados por região e tipo.',
+    },
+    'random-birthday-generator': {
+      seoTitle: 'Gerador de Aniversário Aleatório – Data, Signo e Pedra – CopyTara',
+      seoDescription: 'Gere datas de nascimento aleatórias com formatos ISO/EUA/BR, signos e idade atual.',
+      h1: 'Gerador de Aniversário Aleatório',
+      shortDesc: 'Datas de nascimento aleatórias completas com zodíaco, idade e pedra natal.',
+    },
+    'random-celebrity-generator': {
+      seoTitle: 'Gerador de Celebridades Aleatórias – Atores, Música e Esportes – CopyTara',
+      seoDescription: 'Sorteie celebridades globais por profissão e época para jogos e quiz.',
+      h1: 'Gerador de Celebridades Aleatórias',
+      shortDesc: 'Descubra artistas, atletas e cientistas famosos ao acaso por categoria.',
+    },
+    'horse-name-generator': {
+      seoTitle: 'Gerador de Nomes de Cavalos – Corrida, Rancho e Pôneis – CopyTara',
+      seoDescription: 'Crie nomes criativos para cavalos de corrida, fazenda, pôneis e montarias fantásticas.',
+      h1: 'Gerador de Nomes de Cavalos',
+      shortDesc: 'Nomes de cavalos para hipismo, estilo faroeste, pôneis e jogos de fantasia.',
+    },
   },
   id: {
     'heart-symbols': {
@@ -2566,6 +3047,54 @@ const LOCALIZED_META: Partial<
       shortDesc:
         'Wordle tanpa batas, Quordle, Cari Kata, Teka-Teki Silang, dan Hangman langsung di browser.',
     },
+    'dragon-name-generator': {
+      seoTitle: 'Generator Nama Naga Gratis – Api, Es & Fantasi – CopyTara',
+      seoDescription: 'Buat nama naga epik beserta arti dan julukan berdasarkan elemen Api, Es, Bayangan & Badai.',
+      h1: 'Generator Nama Naga',
+      shortDesc: 'Buat nama naga fantasi lengkap dengan makna dan gelar dalam satu klik.',
+    },
+    'random-state-generator': {
+      seoTitle: 'Generator Negara Bagian AS Acak (50 Negara Bagian) – CopyTara',
+      seoDescription: 'Pilih negara bagian AS secara acak dengan filter wilayah, ibu kota, dan mode tanpa pengulangan.',
+      h1: 'Generator Negara Bagian AS Acak',
+      shortDesc: 'Acak 1 hingga 10 negara bagian Amerika lengkap dengan ibu kota dan kode pos.',
+    },
+    'warriors-name-generator': {
+      seoTitle: 'Generator Nama Prajurit & Klan Gratis – CopyTara',
+      seoDescription: 'Buat nama klan prajurit (-kit, -paw, -star) serta nama kesatria RPG fantasi secara instan.',
+      h1: 'Generator Nama Prajurit (Warriors)',
+      shortDesc: 'Temukan nama klan dan prajurit fantasi unik untuk cerita dan game RPG.',
+    },
+    'random-object-generator': {
+      seoTitle: 'Generator Benda Acak – Tebak Gambar & Ide Menulis – CopyTara',
+      seoDescription: 'Pilih benda acak sehari-hari, dapur, teknologi, dan alam lengkap dengan tingkat kesulitan.',
+      h1: 'Generator Benda Acak',
+      shortDesc: 'Dapatkan ide benda acak untuk tebak gambar, sketsa, dan permainan kelas.',
+    },
+    'random-pokemon-generator': {
+      seoTitle: 'Generator Pokemon Acak – Pembuat Tim Gen 1–9 – CopyTara',
+      seoDescription: 'Acak spesies atau tim 6 Pokemon berdasarkan wilayah, tipe elemen, dan kelangkaan.',
+      h1: 'Generator Pokemon Acak',
+      shortDesc: 'Bangun tim Pokemon acak 1 hingga 6 slot dengan filter wilayah dan tipe.',
+    },
+    'random-birthday-generator': {
+      seoTitle: 'Generator Tanggal Lahir Acak – Zodiak & Batu Kelahiran – CopyTara',
+      seoDescription: 'Buat tanggal lahir acak dengan rentang tahun kustom, format ISO/US/UK, zodiak, dan usia.',
+      h1: 'Generator Tanggal Lahir Acak',
+      shortDesc: 'Hasilkan tanggal ulang tahun acak lengkap dengan hari, zodiak, dan batu lahir.',
+    },
+    'random-celebrity-generator': {
+      seoTitle: 'Generator Selebriti Acak – Aktor, Musisi & Atlet – CopyTara',
+      seoDescription: 'Acak tokoh terkenal dunia berdasarkan profesi dan era untuk kuis dan tebak kata.',
+      h1: 'Generator Selebriti Acak',
+      shortDesc: 'Pilih artis, musisi, atlet, dan ilmuwan terkenal secara acak dalam satu klik.',
+    },
+    'horse-name-generator': {
+      seoTitle: 'Generator Nama Kuda – Kuda Pacu, Poni & Fantasi – CopyTara',
+      seoDescription: 'Buat nama kuda pacu, koboi, poni lucu, dan kuda perang fantasi lengkap dengan warna bulu.',
+      h1: 'Generator Nama Kuda',
+      shortDesc: 'Ide nama keren dan elegan untuk kuda pacu, poni, dan tunggangan game.',
+    },
   },
   it: {
     'heart-symbols': {
@@ -2731,6 +3260,54 @@ const LOCALIZED_META: Partial<
       h1: 'Suite di Giochi di Parole ed Enigmistica',
       shortDesc:
         'Wordle illimitato, Quordle, Crucipuzzle, Cruciverba e Impiccato gratis nel browser.',
+    },
+    'dragon-name-generator': {
+      seoTitle: 'Generatore di Nomi di Draghi – Fuoco, Ghiaccio e Fantasia – CopyTara',
+      seoDescription: 'Crea nomi epici per draghi con significato, elemento e titolo in un clic.',
+      h1: 'Generatore di Nomi di Draghi',
+      shortDesc: 'Genera nomi di draghi di fuoco, ghiaccio, ombra e fantasia con significato.',
+    },
+    'random-state-generator': {
+      seoTitle: 'Generatore Casuale di Stati USA (Tutti i 50 Stati) – CopyTara',
+      seoDescription: 'Estrai stati americani casuali filtrati per regione con capitale e modalità senza ripetizioni.',
+      h1: 'Generatore Casuale di Stati USA',
+      shortDesc: 'Scegli da 1 a 10 stati USA a caso per regione con capitale e sigla.',
+    },
+    'warriors-name-generator': {
+      seoTitle: 'Generatore di Nomi di Guerrieri e Clan – CopyTara',
+      seoDescription: 'Genera nomi di clan guerrieri (-kit, -paw, -star) e nomi di guerrieri RPG fantasy.',
+      h1: 'Generatore di Nomi di Guerrieri',
+      shortDesc: 'Nomi per clan di gatti guerrieri ed eroi fantasy pronti da copiare.',
+    },
+    'random-object-generator': {
+      seoTitle: 'Generatore di Oggetti Casuali – Disegno e Pictionary – CopyTara',
+      seoDescription: 'Estrai oggetti quotidiani, di cucina, tecnologia e natura con indizi e difficoltà.',
+      h1: 'Generatore di Oggetti Casuali',
+      shortDesc: 'Spunti immediati di oggetti casuali per disegno, Pictionary e scrittura.',
+    },
+    'random-pokemon-generator': {
+      seoTitle: 'Generatore Casuale di Pokémon (Squadre Gen 1–9) – CopyTara',
+      seoDescription: 'Crea Pokémon o squadre casuali da 6 filtrando per regione, tipo e rarità.',
+      h1: 'Generatore Casuale di Pokémon',
+      shortDesc: 'Genera da 1 a 6 Pokémon casuali per regione, tipo e categoria.',
+    },
+    'random-birthday-generator': {
+      seoTitle: 'Generatore di Compleanni Casuali – Data e Segno Zodiacale – CopyTara',
+      seoDescription: 'Genera date di nascita casuali con formato ISO/US/UK, zodiaco e pietra natale.',
+      h1: 'Generatore di Compleanni Casuali',
+      shortDesc: 'Crea date di nascita valide con giorno, età e segno zodiacale.',
+    },
+    'random-celebrity-generator': {
+      seoTitle: 'Generatore di Celebrità Casuali – Attori, Musica e Sport – CopyTara',
+      seoDescription: 'Estrai personaggi famosi per professione ed epoca per quiz e giochi di società.',
+      h1: 'Generatore di Celebrità Casuali',
+      shortDesc: 'Scegli a caso attori, musicisti, atleti e scienziati famosi.',
+    },
+    'horse-name-generator': {
+      seoTitle: 'Generatore di Nomi di Cavalli – Corsa, Pony e Fantasy – CopyTara',
+      seoDescription: 'Crea nomi per cavalli da corsa, western, dressage, pony e destrieri fantasy.',
+      h1: 'Generatore di Nomi di Cavalli',
+      shortDesc: 'Idee originali per cavalli da corsa, western, pony e giochi.',
     },
   },
   ru: {
@@ -2898,6 +3475,54 @@ const LOCALIZED_META: Partial<
       shortDesc:
         'Безлимитный Wordle, Quordle, Поиск слов, Кроссворд и Виселица в одном месте.',
     },
+    'dragon-name-generator': {
+      seoTitle: 'Генератор имён драконов – Огонь, Лёд и Фэнтези – CopyTara',
+      seoDescription: 'Создавайте эпические имена драконов по стихиям и тонам со значением и титулами.',
+      h1: 'Генератор имён драконов',
+      shortDesc: 'Имена огненных, ледяных, теневых и древних драконов в один клик.',
+    },
+    'random-state-generator': {
+      seoTitle: 'Случайный штат США – Генератор из 50 штатов и столиц – CopyTara',
+      seoDescription: 'Выбирайте случайные штаты США по регионам со столицами и режимом без повторов.',
+      h1: 'Генератор случайных штатов США',
+      shortDesc: 'Выбор от 1 до 10 штатов США по регионам с указанием столицы и кода.',
+    },
+    'warriors-name-generator': {
+      seoTitle: 'Генератор имён воинов и племён (Коты-воители и RPG) – CopyTara',
+      seoDescription: 'Создавайте имена племён (-kit, -paw, -star) и фэнтези-воинов онлайн бесплатно.',
+      h1: 'Генератор имён воинов',
+      shortDesc: 'Имена для лесных кланов и воинов фэнтези RPG с описанием черт.',
+    },
+    'random-object-generator': {
+      seoTitle: 'Генератор случайных предметов – Рисование и Игры – CopyTara',
+      seoDescription: 'Случайные предметы быта, кухни, техники и природы с подсказками и сложностью.',
+      h1: 'Генератор случайных предметов',
+      shortDesc: 'Идеи предметов для скетчей, крокодила, Pictionary и историй.',
+    },
+    'random-pokemon-generator': {
+      seoTitle: 'Случайный генератор Покемонов (Команды 1–9 поколений) – CopyTara',
+      seoDescription: 'Генерация случайных покемонов и команд из 6 слотов с фильтром по региону и типу.',
+      h1: 'Генератор случайных Покемонов',
+      shortDesc: 'Создайте команду из 1–6 покемонов с выбором региона, стихии и редкости.',
+    },
+    'random-birthday-generator': {
+      seoTitle: 'Генератор случайных дней рождения – Дата и Зодиак – CopyTara',
+      seoDescription: 'Генерация случайных дат рождения в форматах ISO/US/UK со знаком зодиака и камнем.',
+      h1: 'Генератор случайных дат рождения',
+      shortDesc: 'Случайные дни рождения с возрастом, днём недели и знаком зодиака.',
+    },
+    'random-celebrity-generator': {
+      seoTitle: 'Генератор случайных знаменитостей – Актёры, Музыка, Спорт – CopyTara',
+      seoDescription: 'Случайный выбор известных актёров, музыкантов, спортсменов и учёных по эпохам.',
+      h1: 'Генератор случайных знаменитостей',
+      shortDesc: 'Подбор известных личностей по профессии и эпохе для викторин.',
+    },
+    'horse-name-generator': {
+      seoTitle: 'Генератор кличек лошадей – Скакуны, Пони и Фэнтези – CopyTara',
+      seoDescription: 'Создавайте имена для скаковых, вестерн, выездковых лошадей и милых пони.',
+      h1: 'Генератор кличек лошадей',
+      shortDesc: 'Подбор кличек для скакунов, пони, ранчо и фэнтези-коней.',
+    },
   },
   ar: {
     'heart-symbols': {
@@ -3063,6 +3688,54 @@ const LOCALIZED_META: Partial<
       h1: 'استوديو ألعاب الكلمات والألغاز',
       shortDesc:
         'ألعاب Wordle بلا حدود، Quordle، البحث عن الكلمات، الكلمات المتقاطعة والمشنقة في المتصفح.',
+    },
+    'dragon-name-generator': {
+      seoTitle: 'مولد أسماء التنانين – النار والجليد والخيال – CopyTara',
+      seoDescription: 'ابتكر أسماء تنانين ملحمية حسب العنصر والنبرة مع المعاني والألقاب بضغطة واحدة.',
+      h1: 'مولد أسماء التنانين',
+      shortDesc: 'إنشاء أسماء تنانين خيالية مع المعاني والألقاب للقصص والألعاب.',
+    },
+    'random-state-generator': {
+      seoTitle: 'مولد الولايات الأمريكية العشوائي (50 ولاية) – CopyTara',
+      seoDescription: 'اختر ولاية أمريكية عشوائية حسب المنطقة مع العاصمة ووضع عدم التكرار.',
+      h1: 'مولد الولايات الأمريكية العشوائي',
+      shortDesc: 'اسحب 1 إلى 10 ولايات أمريكية عشوائياً مع العاصمة والاختصار.',
+    },
+    'warriors-name-generator': {
+      seoTitle: 'مولد أسماء المحاربين والقبائل الخيالية – CopyTara',
+      seoDescription: 'أنشئ أسماء قبائل المحاربين وشخصيات RPG الخيالية فوراً ومجاناً.',
+      h1: 'مولد أسماء المحاربين',
+      shortDesc: 'أسماء محاربين وأبطال قبائل جاهزة للنسخ والاستخدام في القصص.',
+    },
+    'random-object-generator': {
+      seoTitle: 'مولد الأشياء العشوائية – للرسم والألعاب والكتابة – CopyTara',
+      seoDescription: 'احصل على أشياء عشوائية يومية وتقنية وطبيعية مع مستوى الصعوبة والتلميحات.',
+      h1: 'مولد الأشياء العشوائية',
+      shortDesc: 'أفكار أشياء عشوائية لألعاب الرسم والتحديات والكتابة الإبداعية.',
+    },
+    'random-pokemon-generator': {
+      seoTitle: 'مولد البوكيمون العشوائي (فرق من 1 إلى 9 أجيال) – CopyTara',
+      seoDescription: 'أنشئ بوكيمون أو فريقاً عشوائياً من 6 عناصر مع التصفية حسب المنطقة والنوع.',
+      h1: 'مولد البوكيمون العشوائي',
+      shortDesc: 'كوّن فريق بوكيمون عشوائياً من 1 إلى 6 حسب المنطقة والنوع والندرة.',
+    },
+    'random-birthday-generator': {
+      seoTitle: 'مولد أعياد الميلاد العشوائية – التاريخ والبرج – CopyTara',
+      seoDescription: 'أنشئ تواريخ ميلاد عشوائية مع العمر والبرج الفلكي وحجر الميلاد.',
+      h1: 'مولد أعياد الميلاد العشوائية',
+      shortDesc: 'تواريخ ميلاد عشوائية دقيقة بصيغ متعددة مع البرج واليوم.',
+    },
+    'random-celebrity-generator': {
+      seoTitle: 'مولد المشاهير العشوائي – ممثلون وموسيقيون ورياضيون – CopyTara',
+      seoDescription: 'اختر مشاهير عالميين عشوائياً حسب المهنة والحقبة لألعاب التحدي والأسئلة.',
+      h1: 'مولد المشاهير العشوائي',
+      shortDesc: 'اكتشف مشاهير وعلماء ورياضيين عشوائياً بضغطة واحدة.',
+    },
+    'horse-name-generator': {
+      seoTitle: 'مولد أسماء الخيول – سباق وفروسية ومهور – CopyTara',
+      seoDescription: 'أنشئ أسماء أصيلة لخيول السباق والفروسية والمهور اللطيفة وخيول الخيال.',
+      h1: 'مولد أسماء الخيول',
+      shortDesc: 'أسماء خيول سباق وفرسان ومهور مع اقتراحات الألوان.',
     },
   },
   ja: {
@@ -3230,6 +3903,54 @@ const LOCALIZED_META: Partial<
       shortDesc:
         '回数無制限のWordle、Quordle、ワードサーチ、クロスワード、ハングマンを無料でプレイ。',
     },
+    'dragon-name-generator': {
+      seoTitle: 'ドラゴン名前ジェネレーター – 炎・氷・闇・東洋の竜名 – CopyTara',
+      seoDescription: '炎・氷・闇・嵐・古代・東洋の属性と意味付きのドラゴン名をワンクリックで生成。',
+      h1: 'ドラゴン名前ジェネレーター',
+      shortDesc: '物語やRPG向けの属性・意味付きドラゴン名を瞬時に生成します。',
+    },
+    'random-state-generator': {
+      seoTitle: 'ランダムアメリカの州ジェネレーター（全50州・州都）– CopyTara',
+      seoDescription: 'アメリカの全50州から地方フィルターや重複なしモードでランダム抽出。州都も表示。',
+      h1: 'ランダム米国州ジェネレーター',
+      shortDesc: '全50州から1〜10州を重複なしでランダムに選びます。',
+    },
+    'warriors-name-generator': {
+      seoTitle: 'ウォーリアーズ名前ジェネレーター – 氏族＆ファンタジー戦士名 – CopyTara',
+      seoDescription: '5つの氏族ランク（-kit/-paw/-star）やファンタジーRPG戦士名を無料作成。',
+      h1: 'ウォーリアーズ名前ジェネレーター',
+      shortDesc: 'ウォーリアーズ風クラン名とファンタジーRPG戦士名を一括生成。',
+    },
+    'random-object-generator': {
+      seoTitle: 'ランダムアイテム・お題ジェネレーター（お絵描き・発想用）– CopyTara',
+      seoDescription: '日常・キッチン・ガジェット・自然など6カテゴリの身近な物をランダム出題。',
+      h1: 'ランダムアイテムジェネレーター',
+      shortDesc: 'お絵描き伝言ゲームや創作アイデア用のモノのお題をランダム表示。',
+    },
+    'random-pokemon-generator': {
+      seoTitle: 'ランダムポケモンジェネレーター（地方・タイプ別6体チーム）– CopyTara',
+      seoDescription: 'カントー〜パルデアの地方・タイプ・レア度で絞って1〜6匹のランダムパーティを作成。',
+      h1: 'ランダムポケモンジェネレーター',
+      shortDesc: '地方・タイプ・レア度を指定して1〜6匹のチームをランダム生成。',
+    },
+    'random-birthday-generator': {
+      seoTitle: 'ランダム誕生日ジェネレーター（年齢・星座・誕生石付き）– CopyTara',
+      seoDescription: '指定した年代範囲から正確な誕生日をランダム生成。星座・干支・誕生石も表示。',
+      h1: 'ランダム誕生日ジェネレーター',
+      shortDesc: 'ISO/US/UK表記・曜日・星座・干支付きのランダム誕生日を作成。',
+    },
+    'random-celebrity-generator': {
+      seoTitle: 'ランダム有名人ジェネレーター（俳優・音楽・スポーツ・偉人）– CopyTara',
+      seoDescription: '職業や時代で絞って世界中の有名人をランダム選出。クイズや話題作りに最適。',
+      h1: 'ランダム有名人ジェネレーター',
+      shortDesc: '俳優・歌手・アスリート・科学者をランダムにピックアップ。',
+    },
+    'horse-name-generator': {
+      seoTitle: '馬の名前ジェネレーター – 競走馬・ポニー・ファンタジー愛馬名 – CopyTara',
+      seoDescription: '競走馬、ウエスタン、馬術、可愛いポニー、ファンタジー軍馬の名前を毛色付きで提案。',
+      h1: '馬の名前ジェネレーター',
+      shortDesc: '競走馬やゲームの愛馬・ポニーにぴったりの名前を生成します。',
+    },
   },
   zh: {
     'heart-symbols': {
@@ -3394,7 +4115,55 @@ const LOCALIZED_META: Partial<
         '免注册在线畅玩无限次 Wordle、Quordle、单词搜索、迷你填字与猜字母游戏，支持每日挑战和自由练习模式。',
       h1: '在线猜词与益智文字游戏合集',
       shortDesc:
-        '支持无限局 Wordle、Quordle、单词搜索、填字游戏和猜单词的免费网页游戏套组。',
+        '支持无限局 Wordle、Quordle、单词搜索、迷你填字和猜单词的免费网页游戏套组。',
+    },
+    'dragon-name-generator': {
+      seoTitle: '免费巨龙名字生成器 – 火龙、冰龙与奇幻龙名 – CopyTara',
+      seoDescription: '按火、冰、暗影、风暴与东方元素生成带含义和头衔的奇幻龙族名字。',
+      h1: '巨龙名字生成器',
+      shortDesc: '一键生成适合小说、D&D 跑团和游戏的奇幻巨龙名字与含义。',
+    },
+    'random-state-generator': {
+      seoTitle: '美国随机州生成器 – 50个州、首府与不重复抽签 – CopyTara',
+      seoDescription: '支持按地区筛选、显示首府与缩写、并支持不重复抽取的免费美国50州随机工具。',
+      h1: '美国随机州生成器',
+      shortDesc: '从美国50个州中按区域随机抽取1至10个州并查看首府。',
+    },
+    'warriors-name-generator': {
+      seoTitle: '猫武士与奇幻战士名字生成器 – CopyTara',
+      seoDescription: '按五大族群与等级（-kit/-paw/-star）或奇幻 RPG 模式免费生成战士名字。',
+      h1: '战士名字生成器',
+      shortDesc: '生成猫武士族群名或史诗奇幻 RPG 战士角色名。',
+    },
+    'random-object-generator': {
+      seoTitle: '随机物品生成器 – 你画我猜与写作灵感 – CopyTara',
+      seoDescription: '涵盖日常、厨房、科技与自然物品的随机抽签工具，支持难度筛选与提示。',
+      h1: '随机物品生成器',
+      shortDesc: '为绘画挑战、你画我猜和写作训练随机提供真实物品灵感。',
+    },
+    'random-pokemon-generator': {
+      seoTitle: '随机宝可梦生成器 – 第1至9世代队伍随机工具 – CopyTara',
+      seoDescription: '按地区、属性与稀有度筛选，一键随机抽取单只或6只完整宝可梦队伍。',
+      h1: '随机宝可梦生成器',
+      shortDesc: '按地区、元素属性和稀有度随机组建 1 到 6 只队伍。',
+    },
+    'random-birthday-generator': {
+      seoTitle: '随机生日生成器 – 日期、星座与生辰石 – CopyTara',
+      seoDescription: '自定义年份范围生成有效随机生日，自动计算星座、生肖、星期和年龄。',
+      h1: '随机生日生成器',
+      shortDesc: '生成带 ISO/美式/英式格式及星座生肖信息的随机出生日期。',
+    },
+    'random-celebrity-generator': {
+      seoTitle: '随机名人生成器 – 演员、歌手、运动员与科学家 – CopyTara',
+      seoDescription: '按职业与年代筛选全球知名人物，适合聚会猜词与知识竞赛。',
+      h1: '随机名人生成器',
+      shortDesc: '按职业和历史时期随机抽取全球知名人物与简介。',
+    },
+    'horse-name-generator': {
+      seoTitle: '马名生成器 – 赛马、西部、盛装舞步与小马 – CopyTara',
+      seoDescription: '为赛马、牧场马、小马与奇幻坐骑生成独特名字与毛色搭配。',
+      h1: '马名生成器',
+      shortDesc: '一键生成赛马、可爱小马及游戏坐骑的创意名字。',
     },
   },
   fr: {
@@ -3562,6 +4331,54 @@ const LOCALIZED_META: Partial<
       shortDesc:
         'Wordle illimité, Quordle, Mots Mêlés, Mots Croisés et jeu du Pendu en ligne sans compte.',
     },
+    'dragon-name-generator': {
+      seoTitle: 'Générateur de Noms de Dragons – Feu, Glace et Fantasy – CopyTara',
+      seoDescription: 'Créez des noms de dragons épiques par élément et ton avec signification et titres.',
+      h1: 'Générateur de Noms de Dragons',
+      shortDesc: 'Générez des noms de dragons fantasy avec significations et titres en un clic.',
+    },
+    'random-state-generator': {
+      seoTitle: 'Générateur Aléatoire d’États Américains (50 États) – CopyTara',
+      seoDescription: 'Tirez au sort parmi les 50 États des États-Unis par région avec capitale et mode sans répétition.',
+      h1: 'Générateur d’États Américains Aléatoires',
+      shortDesc: 'Choisissez de 1 à 10 États américains au hasard avec capitale et code postal.',
+    },
+    'warriors-name-generator': {
+      seoTitle: 'Générateur de Noms de Guerriers et Clans – CopyTara',
+      seoDescription: 'Créez des noms de clans guerriers (-kit, -paw, -star) et de héros RPG fantasy.',
+      h1: 'Générateur de Noms de Guerriers',
+      shortDesc: 'Noms authentiques pour clans félins et guerriers fantasy de jeux de rôle.',
+    },
+    'random-object-generator': {
+      seoTitle: 'Générateur d’Objets Aléatoires – Dessin et Pictionary – CopyTara',
+      seoDescription: 'Tirez des objets du quotidien, cuisine, tech et nature avec indices et niveaux.',
+      h1: 'Générateur d’Objets Aléatoires',
+      shortDesc: 'Idées d’objets au hasard pour Pictionary, croquis et ateliers d’écriture.',
+    },
+    'random-pokemon-generator': {
+      seoTitle: 'Générateur Aléatoire de Pokémon (Équipes Gen 1–9) – CopyTara',
+      seoDescription: 'Générez des Pokémon ou équipes de 6 filtrés par région, type et rareté.',
+      h1: 'Générateur Aléatoire de Pokémon',
+      shortDesc: 'Composez une équipe de 1 à 6 Pokémon aléatoires par région et type.',
+    },
+    'random-birthday-generator': {
+      seoTitle: 'Générateur d’Anniversaires Aléatoires – Date et Zodiaque – CopyTara',
+      seoDescription: 'Créez des dates de naissance aléatoires avec format ISO/US/UK, zodiaque et âge.',
+      h1: 'Générateur d’Anniversaires Aléatoires',
+      shortDesc: 'Générez des dates de naissance complètes avec jour, signe et pierre natale.',
+    },
+    'random-celebrity-generator': {
+      seoTitle: 'Générateur de Célébrités Aléatoires – Cinéma, Musique et Sport – CopyTara',
+      seoDescription: 'Tirez au sort acteurs, musiciens, sportifs et scientifiques par profession et époque.',
+      h1: 'Générateur de Célébrités Aléatoires',
+      shortDesc: 'Idéal pour quiz et mimes : célébrités tirées au hasard par catégorie.',
+    },
+    'horse-name-generator': {
+      seoTitle: 'Générateur de Noms de Chevaux – Course, Poney et Fantasy – CopyTara',
+      seoDescription: 'Trouvez des noms de chevaux de course, western, dressage, poneys et montures fantasy.',
+      h1: 'Générateur de Noms de Chevaux',
+      shortDesc: 'Des idées de noms pour chevaux de course, poneys et montures de jeu.',
+    },
   },
   de: {
     'heart-symbols': {
@@ -3727,6 +4544,54 @@ const LOCALIZED_META: Partial<
       h1: 'Wortspiele & Rätsel-Studio (Wordle, Suchsel & Kreuzworträtsel)',
       shortDesc:
         'Unbegrenztes Wordle, Quordle, Wortsuchrätsel, Mini-Kreuzworträtsel und Galgenmännchen im Browser.',
+    },
+    'dragon-name-generator': {
+      seoTitle: 'Drachennamen Generator – Feuer, Eis, Schatten & Fantasy – CopyTara',
+      seoDescription: 'Erstellen Sie epische Drachennamen nach Element, Ton und Bedeutung auf einen Klick.',
+      h1: 'Drachennamen Generator',
+      shortDesc: 'Fantasy-Drachennamen mit Element, Bedeutung und Titel sofort generieren.',
+    },
+    'random-state-generator': {
+      seoTitle: 'Zufälliger US-Bundesstaat Generator (Alle 50 Staaten) – CopyTara',
+      seoDescription: 'Wählen Sie zufällige US-Bundesstaaten nach Region mit Hauptstadt und Ohne-Wiederholung-Modus.',
+      h1: 'Zufälliger US-Bundesstaat Generator',
+      shortDesc: '1 bis 10 zufällige US-Staaten mit Hauptstadt, Kürzel und Gründungsjahr ziehen.',
+    },
+    'warriors-name-generator': {
+      seoTitle: 'Krieger- & Clan-Namen Generator (Warrior Cats & RPG) – CopyTara',
+      seoDescription: 'Generieren Sie Clan-Namen (-kit, -paw, -star) sowie epische Fantasy-RPG-Kriegernamen.',
+      h1: 'Krieger-Namen Generator',
+      shortDesc: 'Authentische Clan-Namen für Kriegerkatzen und Fantasy-Rollenspielhelden.',
+    },
+    'random-object-generator': {
+      seoTitle: 'Zufälliger Gegenstand Generator – Zeichnen & Scharade – CopyTara',
+      seoDescription: 'Ziehen Sie Alltags-, Küchen-, Technik- und Naturgegenstände mit Schwierigkeitsstufen.',
+      h1: 'Zufälliger Gegenstand Generator',
+      shortDesc: 'Zufällige Objekte mit Hinweisen für Zeichenspiele, Pictionary und Schreibimpulse.',
+    },
+    'random-pokemon-generator': {
+      seoTitle: 'Zufälliger Pokémon Generator (Gen 1–9 Team-Builder) – CopyTara',
+      seoDescription: 'Zufällige Pokémon oder 6er-Teams nach Region, Element-Typ und Seltenheit erstellen.',
+      h1: 'Zufälliger Pokémon Generator',
+      shortDesc: '1 bis 6 zufällige Pokémon nach Region, Typ und Seltenheitsstufe ziehen.',
+    },
+    'random-birthday-generator': {
+      seoTitle: 'Zufälliger Geburtstag Generator – Datum, Sternzeichen & Alter – CopyTara',
+      seoDescription: 'Generieren Sie zufällige Geburtsdaten mit ISO/US/DE-Format, Sternzeichen und Geburtsstein.',
+      h1: 'Zufälliger Geburtstag Generator',
+      shortDesc: 'Zufällige Geburtsdaten inklusive Wochentag, Alter, Sternzeichen und Geburtsstein.',
+    },
+    'random-celebrity-generator': {
+      seoTitle: 'Zufälliger Promi Generator – Schauspieler, Musik & Sport – CopyTara',
+      seoDescription: 'Zufällige berühmte Persönlichkeiten nach Beruf und Epoche für Quiz und Partyspiele.',
+      h1: 'Zufälliger Promi Generator',
+      shortDesc: 'Schauspieler, Musiker, Sportler und Wissenschaftler zufällig auswählen.',
+    },
+    'horse-name-generator': {
+      seoTitle: 'Pferdenamen Generator – Rennpferd, Pony & Western – CopyTara',
+      seoDescription: 'Finden Sie Namen für Rennpferde, Westernpferde, Dressur, süße Ponys und Fantasy-Rösser.',
+      h1: 'Pferdenamen Generator',
+      shortDesc: 'Kreative Pferde- und Ponynamen samt passender Fellfarbe auf einen Klick.',
     },
   },
 };

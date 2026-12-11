@@ -31,6 +31,14 @@ import { ColoringStudio } from './coloring/ColoringStudio';
 import { ColoringTemplatesSeoBlock } from './coloring/ColoringTemplatesSeoBlock';
 import { WorksheetStudio } from './worksheet/WorksheetStudio';
 import { WorksheetSeoBlock } from './worksheet/WorksheetSeoBlock';
+import { DragonNameTool, WarriorsNameTool, HorseNameTool } from './NameGeneratorsSuite';
+import {
+  RandomStateTool,
+  RandomObjectTool,
+  RandomPokemonTool,
+  RandomBirthdayTool,
+  RandomCelebrityTool,
+} from './RandomPickersSuite';
 
 interface ToolPageRendererProps {
   slug: ToolSlug;
@@ -109,6 +117,22 @@ export function ToolPageRenderer({
             <WorksheetSeoBlock />
           </>
         );
+      case 'dragon-name-generator':
+        return <DragonNameTool />;
+      case 'random-state-generator':
+        return <RandomStateTool />;
+      case 'warriors-name-generator':
+        return <WarriorsNameTool />;
+      case 'random-object-generator':
+        return <RandomObjectTool />;
+      case 'random-pokemon-generator':
+        return <RandomPokemonTool />;
+      case 'random-birthday-generator':
+        return <RandomBirthdayTool />;
+      case 'random-celebrity-generator':
+        return <RandomCelebrityTool />;
+      case 'horse-name-generator':
+        return <HorseNameTool />;
     }
   };
 

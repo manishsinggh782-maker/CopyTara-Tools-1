@@ -38,7 +38,15 @@ export type ToolSlug =
   | 'keyboard-tester'
   | 'word-puzzle-games'
   | 'digital-coloring-book'
-  | 'teacher-worksheet-maker';
+  | 'teacher-worksheet-maker'
+  | 'dragon-name-generator'
+  | 'random-state-generator'
+  | 'warriors-name-generator'
+  | 'random-object-generator'
+  | 'random-pokemon-generator'
+  | 'random-birthday-generator'
+  | 'random-celebrity-generator'
+  | 'horse-name-generator';
 
 export type StaticPageSlug =
   | 'about'
@@ -253,6 +261,62 @@ export const TOOLS_REGISTRY: ToolMeta[] = [
     iconName: 'Keyboard',
     featured: true,
     samplePreview: 'NKRO · Key Chatter',
+  },
+  {
+    slug: 'dragon-name-generator',
+    category: 'generators',
+    iconName: 'Flame',
+    featured: true,
+    samplePreview: 'Ignisax · Fire · Ice',
+  },
+  {
+    slug: 'random-state-generator',
+    category: 'generators',
+    iconName: 'MapPin',
+    featured: true,
+    samplePreview: '50 US States · Capital',
+  },
+  {
+    slug: 'warriors-name-generator',
+    category: 'generators',
+    iconName: 'Swords',
+    featured: true,
+    samplePreview: 'ThunderClan · -star',
+  },
+  {
+    slug: 'random-object-generator',
+    category: 'generators',
+    iconName: 'Package',
+    featured: true,
+    samplePreview: 'Drawing · Prompts · 120+',
+  },
+  {
+    slug: 'random-pokemon-generator',
+    category: 'generators',
+    iconName: 'Zap',
+    featured: true,
+    samplePreview: 'Gen 1–9 · 6 Team Builder',
+  },
+  {
+    slug: 'random-birthday-generator',
+    category: 'generators',
+    iconName: 'Cake',
+    featured: true,
+    samplePreview: 'Date · Zodiac · Age',
+  },
+  {
+    slug: 'random-celebrity-generator',
+    category: 'generators',
+    iconName: 'Star',
+    featured: true,
+    samplePreview: 'Actors · Music · Sports',
+  },
+  {
+    slug: 'horse-name-generator',
+    category: 'generators',
+    iconName: 'Trophy',
+    featured: true,
+    samplePreview: 'Racehorse · Western · Pony',
   },
 ];
 
