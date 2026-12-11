@@ -49,7 +49,8 @@ export type GreetingOccasionId =
   | 'australia-day'
   | 'anzac-day'
   | 'harmony-day'
-  | 'magh-mela-2027';
+  | 'magh-mela-2027'
+  | 'kanwar-yatra';
 
 export type GreetingMessageCategory =
   | 'new-year'
@@ -154,7 +155,11 @@ export type GreetingSceneId =
   | 'in-magh-mela-sangam'
   | 'in-magh-mela-aarti'
   | 'in-magh-mela-diyas'
-  | 'in-magh-mela-tentcity';
+  | 'in-magh-mela-tentcity'
+  | 'xmas-santa-workshop'
+  | 'in-kanwar-yatra-haridwar'
+  | 'in-kanwar-yatra-gangajal'
+  | 'in-kanwar-yatra-shiva';
 
 export interface GreetingSceneBackdrop {
   id: GreetingSceneId;
@@ -199,6 +204,12 @@ export const GREETING_SCENE_BACKDROPS: GreetingSceneBackdrop[] = [
     id: 'xmas-golden-noel',
     label: 'Silent Night Starlight Pine',
     imageSrc: '/cards/scenes/xmas-golden-noel.jpg',
+    occasionGroup: 'christmas',
+  },
+  {
+    id: 'xmas-santa-workshop',
+    label: 'Santa Gift Bag & Snowy Cabin',
+    imageSrc: '/cards/scenes/xmas-santa-workshop.jpg',
     occasionGroup: 'christmas',
   },
   {
@@ -343,6 +354,24 @@ export const GREETING_SCENE_BACKDROPS: GreetingSceneBackdrop[] = [
     id: 'in-magh-mela-tentcity',
     label: 'Magh Mela Tent City Lights Dusk',
     imageSrc: '/cards/scenes/in-magh-mela-tentcity.jpg',
+    occasionGroup: 'india-festive',
+  },
+  {
+    id: 'in-kanwar-yatra-haridwar',
+    label: 'Haridwar Kanwar Yatra Sunrise',
+    imageSrc: '/cards/scenes/in-kanwar-yatra-haridwar.jpg',
+    occasionGroup: 'india-festive',
+  },
+  {
+    id: 'in-kanwar-yatra-gangajal',
+    label: 'Ganga Jal Kalash & Diyas',
+    imageSrc: '/cards/scenes/in-kanwar-yatra-gangajal.jpg',
+    occasionGroup: 'india-festive',
+  },
+  {
+    id: 'in-kanwar-yatra-shiva',
+    label: 'Himalayan Trishul & Damru',
+    imageSrc: '/cards/scenes/in-kanwar-yatra-shiva.jpg',
     occasionGroup: 'india-festive',
   },
 ];
@@ -1255,6 +1284,22 @@ export const GREETING_OCCASIONS: GreetingOccasion[] = [
       'प्रयागराज माघ मेला 2027 की हार्दिक शुभकामनाएं, {name}! त्रिवेणी संगम के पावन स्नान व माँ गंगा की कृपा से जीवन में सुख, शांति और समृद्धि आए। 🪔🙏',
     seoSlug: 'magh-mela-2027',
   },
+  {
+    id: 'kanwar-yatra',
+    label: 'Kanwar Yatra (Bol Bam)',
+    shortLabel: 'Kanwar Yatra',
+    emoji: '🔱',
+    defaultBadge: 'BOL BAM · HAR HAR MAHADEV',
+    defaultSubtitle: 'Sacred Shravan Ganga Jal Kanwar Yatra',
+    defaultTheme: 'festive-marigold',
+    defaultEffect: 'lanterns',
+    defaultSticker: 'trishul',
+    defaultBgScene: 'in-kanwar-yatra-haridwar',
+    defaultMessageCategory: 'festive',
+    defaultMessage:
+      'हर हर महादेव! बोल बम के जयकारों के साथ कांवड़ यात्रा की पावन शुभकामनाएं, {name}। भोलेनाथ आपकी हर मनोकामना पूर्ण करें! 🔱🙏',
+    seoSlug: 'kanwar-yatra',
+  },
 ];
 
 export const GREETING_THEMES: GreetingTheme[] = [
@@ -2080,6 +2125,10 @@ export const GREETING_WISHES: GreetingWishItem[] = [
   { id: 'in-magh-3', category: 'festive', lang: 'hindi', tone: 'whatsapp', length: 'short', text: 'हर हर गंगे! मौनी अमावस्या और माघ मेला 2027 के पावन स्नान की अनंत शुभकामनाएं, {name}! 🌊🪔' },
   { id: 'in-magh-4', category: 'festive', lang: 'hinglish', tone: 'warm', length: 'medium', text: 'Shubh Prayagraj Magh Mela 2027, {name}! Triveni Sangam ki Ganga Aarti aur pavitra snan aapke jeevan mein nayi roshni laaye. 🙏🪷' },
   { id: 'in-magh-5', category: 'festive', lang: 'english', tone: 'warm', length: 'medium', text: 'Warm blessings for Prayagraj Magh Mela 2027, {name}! May the sacred Triveni Sangam snan and evening Ganga Aarti fill your home with peace and grace. 🪔🌅' },
+  { id: 'in-kanwar-1', category: 'festive', lang: 'hindi', tone: 'warm', length: 'medium', text: 'हर हर महादेव! बोल बम के जयकारों के साथ सावन और कांवड़ यात्रा की हार्दिक शुभकामनाएं, {name}। भोलेनाथ आपकी सभी मनोकामनाएं पूरी करें! 🔱🙏' },
+  { id: 'in-kanwar-2', category: 'festive', lang: 'hindi', tone: 'shayari', length: 'medium', text: 'कंधे पर कांवड़ सजाकर, मन में भोले का नाम बसाकर, चले हैं भक्त हरिद्वार की ओर — बोल बम, हर हर महादेव, {name}! 🚩🪔' },
+  { id: 'in-kanwar-3', category: 'festive', lang: 'hinglish', tone: 'whatsapp', length: 'short', text: 'Bol Bam ka nara hai, Baba ek sahara hai! Shubh Shravan Kanwar Yatra, {name}! Har Har Mahadev! 🔱🌊' },
+  { id: 'in-kanwar-4', category: 'festive', lang: 'english', tone: 'warm', length: 'medium', text: 'Wishing you a blessed, safe, and spiritually uplifting Shravan Kanwar Yatra, {name}! May Lord Shiva fill your journey with peace and grace. Bol Bam! 🔱✨' },
 ];
 
 export interface ReadyMadeTemplate {

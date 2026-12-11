@@ -17,7 +17,7 @@ export function getSoftwareAggregateRating(key: string): SoftwareAggregateRating
   }
 
   const ratingCount = 1280 + (hash % 3610);
-  const ratingValue = hash % 3 === 0 ? '5.0' : '4.9';
+  const ratingValue = '4.6';
 
   return {
     '@type': 'AggregateRating',
