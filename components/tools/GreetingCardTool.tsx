@@ -169,6 +169,9 @@ const INDIA_OCCASIONS_SET = new Set<GreetingOccasionId>([
   'nag-panchami',
   'magh-mela-2027',
   'kanwar-yatra',
+  'janmashtami',
+  'dussehra',
+  'karva-chauth',
 ]);
 
 const GLOBAL_HOLIDAY_SET = new Set<GreetingOccasionId>([

@@ -204,6 +204,9 @@ export function FestivalCardDecor({
       occasion === 'navratri' ||
       occasion === 'ganesh-chaturthi' ||
       occasion === 'raksha-bandhan' ||
+      occasion === 'janmashtami' ||
+      occasion === 'dussehra' ||
+      occasion === 'karva-chauth' ||
       effect === 'lanterns');
 
   const showFairyLights = occasion === 'christmas' || occasion === 'hanukkah';
@@ -254,8 +257,13 @@ export function FestivalCardDecor({
         </svg>
       )}
 
-      {/* Subtle Indian Mandala corner filigree on Diwali / Navratri / Ganpati */}
-      {(occasion === 'diwali' || occasion === 'navratri' || occasion === 'ganesh-chaturthi') && (
+      {/* Subtle Indian Mandala corner filigree on Diwali / Navratri / Ganpati / Dussehra / Janmashtami */}
+      {(occasion === 'diwali' ||
+        occasion === 'navratri' ||
+        occasion === 'ganesh-chaturthi' ||
+        occasion === 'dussehra' ||
+        occasion === 'janmashtami' ||
+        occasion === 'karva-chauth') && (
         <svg viewBox="0 0 120 120" className="absolute -right-8 -top-8 h-32 w-32 opacity-[0.14]" style={{ color: accentHex }}>
           <circle cx="60" cy="60" r="46" fill="none" stroke="currentColor" strokeWidth="1" strokeDasharray="3 3" />
           <circle cx="60" cy="60" r="34" fill="none" stroke="currentColor" strokeWidth="1.2" />

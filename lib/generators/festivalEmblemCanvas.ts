@@ -68,6 +68,9 @@ const HEADLINE_MAP: Record<GreetingOccasionId, string> = {
   'harmony-day': 'Happy Harmony Day',
   'magh-mela-2027': 'Shubh Magh Mela 2027',
   'kanwar-yatra': 'Bol Bam · Har Har Mahadev',
+  janmashtami: 'Happy Krishna Janmashtami',
+  dussehra: 'Happy Dussehra · Vijayadashami',
+  'karva-chauth': 'Happy Karva Chauth',
 };
 
 export function getFestivalHeadline(
@@ -109,12 +112,14 @@ export function resolveCenterpieceKind(
     case 'nag-panchami':
     case 'magh-mela-2027':
     case 'kanwar-yatra':
+    case 'janmashtami':
       return 'diya';
     case 'new-year':
     case 'fourth-of-july':
     case 'lohri':
     case 'canada-day':
     case 'bonfire-night':
+    case 'dussehra':
       return 'fireworks';
     case 'republic-day':
     case 'independence-day':
@@ -127,6 +132,7 @@ export function resolveCenterpieceKind(
     case 'good-night':
     case 'maha-shivratri':
     case 'sakat-chauth':
+    case 'karva-chauth':
       return 'eid';
     case 'hanukkah':
       return 'menorah';

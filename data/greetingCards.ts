@@ -50,7 +50,10 @@ export type GreetingOccasionId =
   | 'anzac-day'
   | 'harmony-day'
   | 'magh-mela-2027'
-  | 'kanwar-yatra';
+  | 'kanwar-yatra'
+  | 'janmashtami'
+  | 'dussehra'
+  | 'karva-chauth';
 
 export type GreetingMessageCategory =
   | 'new-year'
@@ -159,7 +162,12 @@ export type GreetingSceneId =
   | 'xmas-santa-workshop'
   | 'in-kanwar-yatra-haridwar'
   | 'in-kanwar-yatra-gangajal'
-  | 'in-kanwar-yatra-shiva';
+  | 'in-kanwar-yatra-shiva'
+  | 'in-dussehra-ravan-dahan'
+  | 'in-janmashtami-krishna-flute'
+  | 'in-janmashtami-dahi-handi'
+  | 'in-karva-chauth-moon-sieve'
+  | 'in-karva-chauth-thali-diyas';
 
 export interface GreetingSceneBackdrop {
   id: GreetingSceneId;
@@ -372,6 +380,36 @@ export const GREETING_SCENE_BACKDROPS: GreetingSceneBackdrop[] = [
     id: 'in-kanwar-yatra-shiva',
     label: 'Himalayan Trishul & Damru',
     imageSrc: '/cards/scenes/in-kanwar-yatra-shiva.jpg',
+    occasionGroup: 'india-festive',
+  },
+  {
+    id: 'in-dussehra-ravan-dahan',
+    label: 'Dussehra Ravan Dahan & Fireworks',
+    imageSrc: '/cards/scenes/in-dussehra-ravan-dahan.jpg',
+    occasionGroup: 'india-festive',
+  },
+  {
+    id: 'in-janmashtami-krishna-flute',
+    label: 'Krishna Flute, Mor Pankh & Jhula',
+    imageSrc: '/cards/scenes/in-janmashtami-krishna-flute.jpg',
+    occasionGroup: 'india-festive',
+  },
+  {
+    id: 'in-janmashtami-dahi-handi',
+    label: 'Janmashtami Dahi Handi & Makhan Matki',
+    imageSrc: '/cards/scenes/in-janmashtami-dahi-handi.jpg',
+    occasionGroup: 'india-festive',
+  },
+  {
+    id: 'in-karva-chauth-moon-sieve',
+    label: 'Karva Chauth Full Moon & Chalni',
+    imageSrc: '/cards/scenes/in-karva-chauth-moon-sieve.jpg',
+    occasionGroup: 'india-festive',
+  },
+  {
+    id: 'in-karva-chauth-thali-diyas',
+    label: 'Karva Chauth Pooja Thali & Diyas',
+    imageSrc: '/cards/scenes/in-karva-chauth-thali-diyas.jpg',
     occasionGroup: 'india-festive',
   },
 ];
@@ -1300,6 +1338,54 @@ export const GREETING_OCCASIONS: GreetingOccasion[] = [
       'हर हर महादेव! बोल बम के जयकारों के साथ कांवड़ यात्रा की पावन शुभकामनाएं, {name}। भोलेनाथ आपकी हर मनोकामना पूर्ण करें! 🔱🙏',
     seoSlug: 'kanwar-yatra',
   },
+  {
+    id: 'janmashtami',
+    label: 'Krishna Janmashtami',
+    shortLabel: 'Janmashtami',
+    emoji: '🦚',
+    defaultBadge: 'HAPPY JANMASHTAMI 2027',
+    defaultSubtitle: 'Sacred Midnight Celebration of Lord Krishna',
+    defaultTheme: 'patriot-navy',
+    defaultEffect: 'sparkles',
+    defaultSticker: 'diya',
+    defaultBgScene: 'in-janmashtami-krishna-flute',
+    defaultMessageCategory: 'festive',
+    defaultMessage:
+      'श्री कृष्ण जन्माष्टमी 2027 की हार्दिक शुभकामनाएं, {name}! बांके बिहारी नंदलाल की कृपा से आपका जीवन प्रेम, भक्ति और खुशियों से महकता रहे। 🦚🪈',
+    seoSlug: 'janmashtami',
+  },
+  {
+    id: 'dussehra',
+    label: 'Dussehra (Vijayadashami)',
+    shortLabel: 'Dussehra',
+    emoji: '🏹',
+    defaultBadge: 'HAPPY DUSSEHRA · VIJAYADASHAMI',
+    defaultSubtitle: 'Victory of Truth, Light & Ravan Dahan',
+    defaultTheme: 'festive-marigold',
+    defaultEffect: 'fireworks',
+    defaultSticker: 'fireworks',
+    defaultBgScene: 'in-dussehra-ravan-dahan',
+    defaultMessageCategory: 'festive',
+    defaultMessage:
+      'अधर्म पर धर्म और बुराई पर अच्छाई की जीत के महापर्व दशहरा (विजयादशमी 2027) की हार्दिक शुभकामनाएं, {name}! 🏹🔥',
+    seoSlug: 'dussehra',
+  },
+  {
+    id: 'karva-chauth',
+    label: 'Karva Chauth',
+    shortLabel: 'Karva Chauth',
+    emoji: '🌙',
+    defaultBadge: 'HAPPY KARVA CHAUTH 2027',
+    defaultSubtitle: 'Moonlight Blessings, Love & Lifelong Togetherness',
+    defaultTheme: 'crimson-lantern',
+    defaultEffect: 'lanterns',
+    defaultSticker: 'moon',
+    defaultBgScene: 'in-karva-chauth-moon-sieve',
+    defaultMessageCategory: 'festive',
+    defaultMessage:
+      'चाँद की चांदनी और छलनी की ओट से मिले अखंड सौभाग्य का वरदान! शुभ करवा चौथ 2027, {name}। 🌙🪔',
+    seoSlug: 'karva-chauth',
+  },
 ];
 
 export const GREETING_THEMES: GreetingTheme[] = [
@@ -2129,6 +2215,18 @@ export const GREETING_WISHES: GreetingWishItem[] = [
   { id: 'in-kanwar-2', category: 'festive', lang: 'hindi', tone: 'shayari', length: 'medium', text: 'कंधे पर कांवड़ सजाकर, मन में भोले का नाम बसाकर, चले हैं भक्त हरिद्वार की ओर — बोल बम, हर हर महादेव, {name}! 🚩🪔' },
   { id: 'in-kanwar-3', category: 'festive', lang: 'hinglish', tone: 'whatsapp', length: 'short', text: 'Bol Bam ka nara hai, Baba ek sahara hai! Shubh Shravan Kanwar Yatra, {name}! Har Har Mahadev! 🔱🌊' },
   { id: 'in-kanwar-4', category: 'festive', lang: 'english', tone: 'warm', length: 'medium', text: 'Wishing you a blessed, safe, and spiritually uplifting Shravan Kanwar Yatra, {name}! May Lord Shiva fill your journey with peace and grace. Bol Bam! 🔱✨' },
+  { id: 'in-janm-1', category: 'festive', lang: 'hindi', tone: 'warm', length: 'medium', text: 'श्री कृष्ण जन्माष्टमी की हार्दिक शुभकामनाएं, {name}! नंद के आनंद भयो जय कन्हैया लाल की — कान्हा जी आपके घर में सुख, शांति और समृद्धि बरसाएं। 🦚🪈' },
+  { id: 'in-janm-2', category: 'festive', lang: 'hindi', tone: 'shayari', length: 'medium', text: 'माखन चुराकर जिसने सबका मन मोह लिया, मुरली की तान पर संसार को नचा दिया — ऐसे नंदलाल की जन्माष्टमी की आपको बधाई, {name}! ✨🙏' },
+  { id: 'in-janm-3', category: 'festive', lang: 'hinglish', tone: 'whatsapp', length: 'short', text: 'Haathi Ghoda Palki, Jai Kanhaiya Lal Ki! Happy Krishna Janmashtami 2027, {name}! 🦚🍯' },
+  { id: 'in-janm-4', category: 'festive', lang: 'english', tone: 'warm', length: 'medium', text: 'Happy Krishna Janmashtami, {name}! May Lord Krishna’s flute fill your home with harmony, devotion, and endless joy. 🦚✨' },
+  { id: 'in-duss-1', category: 'festive', lang: 'hindi', tone: 'warm', length: 'medium', text: 'विजयादशमी और दशहरा की हार्दिक शुभकामनाएं, {name}! जैसे प्रभु श्रीराम ने रावण दहन कर सत्य की विजय की, वैसे ही आपके जीवन से हर अंधकार मिटे। 🏹🔥' },
+  { id: 'in-duss-2', category: 'festive', lang: 'hindi', tone: 'shayari', length: 'medium', text: 'अहंकार रूपी रावण का हो दहन, सत्य और धर्म का हो जीवन में वरण — शुभ दशहरा 2027, {name}! 🪔✨' },
+  { id: 'in-duss-3', category: 'festive', lang: 'hinglish', tone: 'whatsapp', length: 'short', text: 'Burai par achhai ki jeet mubarak! Happy Dussehra & Vijayadashami 2027, {name}! Jai Shri Ram! 🏹🎉' },
+  { id: 'in-duss-4', category: 'festive', lang: 'english', tone: 'warm', length: 'medium', text: 'Happy Dussehra (Vijayadashami), {name}! May truth, courage, and victory light up every new endeavor in your life. 🏹✨' },
+  { id: 'in-karva-1', category: 'festive', lang: 'hindi', tone: 'warm', length: 'medium', text: 'करवा चौथ की हार्दिक शुभकामनाएं, {name}! चाँद की तरह चमकता रहे आपका दांपत्य जीवन और प्रेम सदा अटूट बना रहे। 🌙🪔' },
+  { id: 'in-karva-2', category: 'festive', lang: 'hindi', tone: 'shayari', length: 'medium', text: 'चाँद की रोशनी यह पैगाम लाई है, आपके जीवन में खुशियों की बहार आई है — शुभ करवा चौथ, {name}! ❤️🌙' },
+  { id: 'in-karva-3', category: 'festive', lang: 'hinglish', tone: 'whatsapp', length: 'short', text: 'Chand nikla aur dua qubool hui! Happy Karva Chauth 2027, {name} — hamesha khush aur saath raho! 🌙✨' },
+  { id: 'in-karva-4', category: 'festive', lang: 'english', tone: 'romantic', length: 'medium', text: 'Happy Karva Chauth, {name}! Wishing you moonlight blessings, heartfelt devotion, and a lifetime of love and togetherness. 🌙❤️' },
 ];
 
 export interface ReadyMadeTemplate {
