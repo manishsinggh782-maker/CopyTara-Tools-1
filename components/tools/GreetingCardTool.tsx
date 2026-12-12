@@ -59,6 +59,10 @@ import {
   ReadyMadeTemplate,
 } from '@/data/greetingCards';
 import {
+  getUpcomingOccasionPriorityMap,
+  resolvePreviewDate,
+} from '@/lib/festivals/upcomingFestival';
+import {
   DEFAULT_GREETING_CARD,
   FloatingStickerItem,
   GreetingCardPayload,
@@ -278,12 +282,14 @@ export function GreetingCardTool({
   const [draftNotice, setDraftNotice] = useState('');
   const [shareOrigin, setShareOrigin] = useState('https://www.copytara.pdftara.com');
   const [hasLoadedClientState, setHasLoadedClientState] = useState(false);
+  const [studioNow, setStudioNow] = useState<Date | null>(null);
 
   // Hydrate URL card state / autosave / origin safely post-mount
   useEffect(() => {
     const id = window.setTimeout(() => {
       setShareOrigin(window.location.origin);
       const params = new URLSearchParams(window.location.search);
+      setStudioNow(resolvePreviewDate(params.get('festivalPreview'), new Date()));
       const token = params.get('c');
       if (token) {
         const decoded = decodeGreetingCard(token);
@@ -441,6 +447,29 @@ export function GreetingCardTool({
     () => GREETING_OCCASIONS.find((o) => o.id === card.occasion) ?? GREETING_OCCASIONS[0],
     [card.occasion]
   );
+
+  const upcomingPriorityMap = useMemo(
+    () => (studioNow ? getUpcomingOccasionPriorityMap(studioNow) : new Map()),
+    [studioNow]
+  );
+
+  const sortedOccasions = useMemo(() => {
+    if (upcomingPriorityMap.size === 0) return GREETING_OCCASIONS;
+    return [...GREETING_OCCASIONS].sort((a, b) => {
+      const aRank = upcomingPriorityMap.get(a.id)?.rank ?? 0;
+      const bRank = upcomingPriorityMap.get(b.id)?.rank ?? 0;
+      return bRank - aRank;
+    });
+  }, [upcomingPriorityMap]);
+
+  const sortedFeaturedTemplates = useMemo(() => {
+    if (upcomingPriorityMap.size === 0) return QUICK_FEATURED_TEMPLATES;
+    return [...QUICK_FEATURED_TEMPLATES].sort((a, b) => {
+      const aRank = upcomingPriorityMap.get(a.occasion)?.rank ?? 0;
+      const bRank = upcomingPriorityMap.get(b.occasion)?.rank ?? 0;
+      return bRank - aRank;
+    });
+  }, [upcomingPriorityMap]);
 
   const filteredWishes = useMemo(() => {
     return GREETING_WISHES.filter((w) => {
@@ -843,8 +872,12 @@ export function GreetingCardTool({
           </div>
         </div>
         <div className="flex flex-wrap gap-1.5" role="group" aria-label="Occasion presets">
-          {GREETING_OCCASIONS.map((occ) => {
+          {sortedOccasions.map((occ) => {
             const active = card.occasion === occ.id;
+            const upcomingInfo = upcomingPriorityMap.get(occ.id);
+            const isWindowMatch =
+              upcomingInfo &&
+              (upcomingInfo.status === 'celebrating' || upcomingInfo.status === 'coming_soon');
             return (
               <button
                 key={occ.id}
@@ -853,11 +886,24 @@ export function GreetingCardTool({
                 className={`inline-flex items-center gap-1.5 rounded-xl px-2.5 py-1.5 text-xs font-semibold whitespace-nowrap shrink-0 transition-colors ${
                   active
                     ? 'bg-zinc-950 text-white dark:bg-indigo-600'
-                    : 'border border-zinc-200 bg-zinc-50 text-zinc-700 hover:border-indigo-400 dark:border-zinc-800 dark:bg-zinc-950 dark:text-zinc-300'
+                    : isWindowMatch
+                      ? 'border border-amber-400/70 bg-amber-50 text-amber-950 hover:border-amber-500 dark:border-amber-500/50 dark:bg-amber-950/40 dark:text-amber-200'
+                      : 'border border-zinc-200 bg-zinc-50 text-zinc-700 hover:border-indigo-400 dark:border-zinc-800 dark:bg-zinc-950 dark:text-zinc-300'
                 }`}
               >
                 <span aria-hidden="true">{occ.emoji}</span>
                 <span>{occ.shortLabel}</span>
+                {isWindowMatch && (
+                  <span
+                    className={`text-[10px] font-bold ${
+                      active
+                        ? 'text-amber-300'
+                        : 'text-amber-700 dark:text-amber-300'
+                    }`}
+                  >
+                    {upcomingInfo.status === 'celebrating' ? '· Today' : `· ${upcomingInfo.daysLeft}d`}
+                  </span>
+                )}
               </button>
             );
           })}
@@ -869,7 +915,7 @@ export function GreetingCardTool({
             <LayoutTemplate className="h-3.5 w-3.5" aria-hidden="true" />
             Ready Templates:
           </span>
-          {QUICK_FEATURED_TEMPLATES.slice(0, 6).map((tpl) => {
+          {sortedFeaturedTemplates.slice(0, 6).map((tpl) => {
             const active = activeTemplateId === tpl.id;
             return (
               <button

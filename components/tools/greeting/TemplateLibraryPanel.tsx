@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { Check, Flame, Pencil, Search, Sparkles, Star } from 'lucide-react';
 import {
   GREETING_SCENE_BACKDROPS,
@@ -13,6 +13,10 @@ import {
   ALL_READY_MADE_TEMPLATES,
   NEW_YEAR_2027_GALLERY,
 } from '@/data/greetingTemplates';
+import {
+  getUpcomingOccasionPriorityMap,
+  resolvePreviewDate,
+} from '@/lib/festivals/upcomingFestival';
 import { personalizeWish } from '@/lib/generators/greetingCard';
 
 interface TemplateLibraryPanelProps {
@@ -57,6 +61,20 @@ export function TemplateLibraryPanel({
   const [popularity, setPopularity] = useState<'All' | 'Popular' | 'Trending' | 'New'>('All');
   const [style, setStyle] = useState('All');
   const [visibleCount, setVisibleCount] = useState(12);
+  const [studioNow, setStudioNow] = useState<Date | null>(null);
+
+  useEffect(() => {
+    const timer = window.setTimeout(() => {
+      const params = new URLSearchParams(window.location.search);
+      setStudioNow(resolvePreviewDate(params.get('festivalPreview'), new Date()));
+    }, 0);
+    return () => window.clearTimeout(timer);
+  }, []);
+
+  const upcomingPriorityMap = useMemo(
+    () => (studioNow ? getUpcomingOccasionPriorityMap(studioNow) : new Map()),
+    [studioNow]
+  );
 
   const filteredTemplates = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -68,13 +86,15 @@ export function TemplateLibraryPanel({
       const hay = `${tpl.title} ${tpl.occasion} ${tpl.styleTag} ${tpl.badge} ${tpl.subtitle} ${tpl.revealMode}`.toLowerCase();
       return hay.includes(q);
     });
-    if (!activeOccasion) return list;
+    if (!activeOccasion && upcomingPriorityMap.size === 0) return list;
     return [...list].sort((a, b) => {
-      const aMatch = a.occasion === activeOccasion ? 1 : 0;
-      const bMatch = b.occasion === activeOccasion ? 1 : 0;
-      return bMatch - aMatch;
+      const aMatch = activeOccasion && a.occasion === activeOccasion ? 10000 : 0;
+      const bMatch = activeOccasion && b.occasion === activeOccasion ? 10000 : 0;
+      const aUp = upcomingPriorityMap.get(a.occasion)?.rank ?? 0;
+      const bUp = upcomingPriorityMap.get(b.occasion)?.rank ?? 0;
+      return bMatch + bUp - (aMatch + aUp);
     });
-  }, [query, group, popularity, style, activeOccasion]);
+  }, [query, group, popularity, style, activeOccasion, upcomingPriorityMap]);
 
   const visibleTemplates = useMemo(
     () => filteredTemplates.slice(0, visibleCount),

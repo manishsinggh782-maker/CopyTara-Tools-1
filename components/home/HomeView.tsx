@@ -31,6 +31,7 @@ import { AdSlot } from '@/components/common/AdSlot';
 import { JsonLd } from '@/components/common/JsonLd';
 import { getSoftwareAggregateRating } from '@/lib/seo/structuredData';
 import { SavedStrip } from '@/components/tools/SavedStrip';
+import { UpcomingFestivalStrip } from '@/components/home/UpcomingFestivalStrip';
 import { EMOJIS } from '@/data/emojis';
 import { HEART_SYMBOLS } from '@/data/heartSymbols';
 import { AESTHETIC_SYMBOLS } from '@/data/aestheticSymbols';
@@ -376,6 +377,9 @@ export function HomeView({ lang, useLangPrefix = false }: HomeViewProps) {
           </div>
         </div>
       </section>
+
+      {/* Auto-shown PDFTara-style Festival Countdown & Celebration Strip (8 days before -> 24h Celebration -> auto-hidden) */}
+      <UpcomingFestivalStrip lang={lang} useLangPrefix={useLangPrefix} />
 
       <div className="mx-auto max-w-7xl space-y-16 px-4 py-12 sm:px-6">
         {/* Ad Slot 1: Leaderboard below Hero */}

@@ -11,7 +11,7 @@ interface FestivalCardDecorProps {
   isOpened: boolean;
 }
 
-function OrganicDiya({ side }: { side: 'left' | 'right' }) {
+export function OrganicDiya({ side }: { side: 'left' | 'right' }) {
   const prefersReduced = useReducedMotion();
 
   return (
@@ -201,12 +201,23 @@ export function FestivalCardDecor({
   const showDiyas =
     isOpened &&
     (occasion === 'diwali' ||
+      occasion === 'dhanteras' ||
+      occasion === 'chhath-puja' ||
+      occasion === 'ram-navami' ||
       occasion === 'navratri' ||
       occasion === 'ganesh-chaturthi' ||
       occasion === 'raksha-bandhan' ||
       occasion === 'janmashtami' ||
       occasion === 'dussehra' ||
       occasion === 'karva-chauth' ||
+      occasion === 'magh-mela-2027' ||
+      occasion === 'sakat-chauth' ||
+      occasion === 'maha-shivratri' ||
+      occasion === 'nag-panchami' ||
+      occasion === 'kanwar-yatra' ||
+      occasion === 'lohri' ||
+      occasion === 'makar-sankranti' ||
+      occasion === 'pongal' ||
       effect === 'lanterns');
 
   const showFairyLights = occasion === 'christmas' || occasion === 'hanukkah';
@@ -259,6 +270,10 @@ export function FestivalCardDecor({
 
       {/* Subtle Indian Mandala corner filigree on Diwali / Navratri / Ganpati / Dussehra / Janmashtami */}
       {(occasion === 'diwali' ||
+        occasion === 'dhanteras' ||
+        occasion === 'chhath-puja' ||
+        occasion === 'ram-navami' ||
+        occasion === 'magh-mela-2027' ||
         occasion === 'navratri' ||
         occasion === 'ganesh-chaturthi' ||
         occasion === 'dussehra' ||
