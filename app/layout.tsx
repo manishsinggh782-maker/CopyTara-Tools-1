@@ -3,6 +3,7 @@ import Script from 'next/script';
 import { Bricolage_Grotesque, Plus_Jakarta_Sans, JetBrains_Mono } from 'next/font/google';
 import './globals.css';
 import { CopyTaraProvider } from '@/components/providers/CopyTaraProvider';
+import { GoogleAnalyticsTracker } from '@/components/analytics/GoogleAnalyticsTracker';
 import { SITE_CONFIG } from '@/lib/config/site';
 import { ADS_CONFIG } from '@/lib/config/ads';
 
@@ -131,6 +132,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body suppressHydrationWarning className="min-h-screen antialiased">
         <CopyTaraProvider>{children}</CopyTaraProvider>
+        <GoogleAnalyticsTracker />
         {ADS_CONFIG.enabled && ADS_CONFIG.publisherId && (
           <Script
             id="google-adsense-auto-ads"

@@ -2,6 +2,7 @@
 
 import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
 import { Check } from 'lucide-react';
+import { trackGaEvent } from '@/lib/config/analytics';
 
 export type ThemePreference = 'light' | 'dark' | 'system';
 
@@ -243,6 +244,10 @@ export function CopyTaraProvider({ children }: { children: React.ReactNode }) {
           'Copied to clipboard',
           cleanPreview.length > 34 ? `${cleanPreview.slice(0, 34)}…` : cleanPreview
         );
+        trackGaEvent('copy_symbol', {
+          category: meta?.category ?? 'Copied',
+          route: meta?.route ?? '/',
+        });
       }
 
       return success;
