@@ -29,7 +29,6 @@ import { useCopyTara } from '@/components/providers/CopyTaraProvider';
 import { ToolIcon } from '@/components/common/ToolIcon';
 import { AdSlot } from '@/components/common/AdSlot';
 import { JsonLd } from '@/components/common/JsonLd';
-import { getSoftwareAggregateRating } from '@/lib/seo/structuredData';
 import { SavedStrip } from '@/components/tools/SavedStrip';
 import { UpcomingFestivalStrip } from '@/components/home/UpcomingFestivalStrip';
 import { EMOJIS } from '@/data/emojis';
@@ -148,7 +147,6 @@ export function HomeView({ lang, useLangPrefix = false }: HomeViewProps) {
         price: '0',
         priceCurrency: 'USD',
       },
-      aggregateRating: getSoftwareAggregateRating('copytara-home'),
     },
     {
       '@context': 'https://schema.org',

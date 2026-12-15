@@ -8,7 +8,6 @@ import { getToolContent } from '@/lib/i18n/toolContent';
 import { ALL_TOOLS_COPY } from '@/lib/i18n/pageCopy';
 import { ToolIcon } from '@/components/common/ToolIcon';
 import { JsonLd } from '@/components/common/JsonLd';
-import { getSoftwareAggregateRating } from '@/lib/seo/structuredData';
 
 export function AllToolsView({
   lang,
@@ -56,7 +55,6 @@ export function AllToolsView({
               price: '0',
               priceCurrency: 'USD',
             },
-            aggregateRating: getSoftwareAggregateRating('copytara-all-tools'),
           },
         ]}
       />

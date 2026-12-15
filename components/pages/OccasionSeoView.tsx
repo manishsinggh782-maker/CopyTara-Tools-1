@@ -19,7 +19,6 @@ import { SiteShell } from '@/components/layout/SiteShell';
 import { AdSlot } from '@/components/common/AdSlot';
 import { ADS_CONFIG } from '@/lib/config/ads';
 import { JsonLd } from '@/components/common/JsonLd';
-import { getSoftwareAggregateRating } from '@/lib/seo/structuredData';
 import { GreetingCardTool } from '@/components/tools/GreetingCardTool';
 
 const NewYearGallerySection = dynamic(
@@ -156,7 +155,6 @@ export function OccasionSeoView({
         price: '0',
         priceCurrency: 'USD',
       },
-      aggregateRating: getSoftwareAggregateRating(`card-${page.slug}`),
     },
     {
       '@context': 'https://schema.org',
