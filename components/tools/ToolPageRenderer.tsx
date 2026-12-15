@@ -39,6 +39,7 @@ import {
   RandomBirthdayTool,
   RandomCelebrityTool,
 } from './RandomPickersSuite';
+import { HeightComparisonTool } from './HeightComparisonTool';
 
 interface ToolPageRendererProps {
   slug: ToolSlug;
@@ -133,6 +134,8 @@ export function ToolPageRenderer({
         return <RandomCelebrityTool />;
       case 'horse-name-generator':
         return <HorseNameTool />;
+      case 'height-comparison':
+        return <HeightComparisonTool lang={lang} />;
     }
   };
 

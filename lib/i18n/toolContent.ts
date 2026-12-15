@@ -2143,6 +2143,57 @@ const EN_CONTENT: Record<ToolSlug, ToolPageContent> = {
     ],
     relatedSlugs: ['dragon-name-generator', 'warriors-name-generator', 'gaming-nicknames', 'roblox-nickname-generator'],
   },
+  'height-comparison': {
+    seoTitle: 'Height Comparison Tool – Visual Chart (ft/in & cm) – CopyTara',
+    seoDescription:
+      'Compare heights side by side visually in feet, inches, and cm. Add up to 8 people or objects, view exact height differences, and download crisp PNG charts free.',
+    h1: 'Visual Height Comparison Chart',
+    shortDesc:
+      'Compare people, couples, family members, or everyday objects side-by-side in ft/in & cm with an instant scale chart.',
+    about:
+      'Whether you are comparing partner height differences, visualizing characters for a novel or webcomic, checking growth milestones for kids, or sizing furniture and doorframes, the CopyTara Visual Height Comparison Chart renders accurate proportional silhouettes on a calibrated dual-unit scale.\n\nEnter heights seamlessly in either feet and inches (ft/in) or centimeters (cm)—every change updates live across the grid, calculates exact vertical differences down to 0.1 cm and 0.1 inches, and supports up to 8 silhouettes simultaneously.\n\nChoose standing male, female, youth, or reference objects like standard doorframes, basketball hoops, and sedans, switch highlight colors, reorder positions, and export a crisp watermark-free 1600×960 PNG comparison chart directly from your browser.',
+    howToUse: [
+      'Click any person card or Add Person to enter a custom name, silhouette style, and color.',
+      'Enter height in ft/in or cm (or drag the live slider) to watch the scaled silhouette update immediately.',
+      'Load quick presets like Average Couple, Family of 4, or NBA Star vs Average, then download a crisp PNG chart.',
+    ],
+    features: [
+      'Simultaneous dual-unit calibrated grid displaying both feet/inches (ft/in) and centimeters (cm)',
+      'Up to 8 customizable silhouettes side-by-side (Adult Male, Adult Female, Child/Youth, plus Reference Objects)',
+      'Exact head-level marker lines, tallest-to-shortest difference calculator, and average group height readout',
+      'Instant high-resolution PNG image export and 1-click text summary copy—100% browser private',
+    ],
+    benefits: [
+      'Visualize couple height gaps (e.g., 5 ft 10 in vs 5 ft 4 in) instantly before photos or character design.',
+      'Switch effortlessly between US Imperial (ft/in) and Metric (cm) without manual conversion math.',
+      'Compare human heights directly against real-world benchmarks like a 6′8″ doorframe or 10 ft hoop.',
+    ],
+    helpfulInfo:
+      'To quickly check classic couple height gaps or character lineups, load a quick preset or toggle the unit mode on any card between cm and ft/in without losing precision.',
+    faqs: [
+      {
+        question: 'How accurate is the CopyTara Visual Height Comparison Chart?',
+        answer:
+          'All silhouettes and ruler grid lines scale proportionally from 0 cm to the tallest selected item using exact 1 inch = 2.54 cm math, ensuring millimeter-accurate visual alignment across up to 8 entries.',
+      },
+      {
+        question: 'Can I compare feet/inches and centimeters at the same time?',
+        answer:
+          'Yes! Each person can be edited in either ft/in or cm, while the live calibrated chart displays both imperial feet/inches and metric centimeters on opposite ruler axes simultaneously.',
+      },
+      {
+        question: 'Can I save or download my height comparison chart as an image?',
+        answer:
+          'Yes—click Download PNG Chart to render and save a clean, high-resolution 1600×960 comparison graphic right inside your browser with zero sign-up or watermarks.',
+      },
+      {
+        question: 'What are the most popular height comparisons people check?',
+        answer:
+          'Popular comparisons include 5′10″ vs 5′4″ couples, 6′0″ vs 5′2″, NBA players against average adults, parents with growing children, and fictional characters for writers and artists.',
+      },
+    ],
+    relatedSlugs: ['case-converter', 'car-speed-test', 'teacher-worksheet-maker', 'greeting-card-maker'],
+  },
 };
 
 // Localized overrides for key headings & SEO metadata in Hindi, Spanish, Portuguese, and Indonesian
@@ -2387,6 +2438,12 @@ const LOCALIZED_META: Partial<
       h1: 'हॉर्स नेम जेनरेटर',
       shortDesc: 'रेसहॉर्स, वेस्टर्न, क्यूट पोनी और फैंटेसी घोड़ों के लिए सैकड़ों यादगार नाम बनाएं।',
     },
+    'height-comparison': {
+      seoTitle: 'हाइट कंपैरिजन टूल – लंबाई तुलना चार्ट (फीट, इंच और सेमी) – CopyTara',
+      seoDescription: 'दो या 8 लोगों की लंबाई फीट, इंच और सेंटीमीटर में साथ रखकर तुलना करें। लाइव स्केल चार्ट और PNG डाउनलोड करें।',
+      h1: 'विजुअल हाइट कंपैरिजन चार्ट',
+      shortDesc: 'फीट/इंच और सेमी स्केल पर 8 लोगों या वस्तुओं की लंबाई का सटीक अंतर देखें और PNG चार्ट डाउनलोड करें।',
+    },
   },
   es: {
     'heart-symbols': {
@@ -2622,6 +2679,12 @@ const LOCALIZED_META: Partial<
       seoDescription: 'Crea nombres para caballos de carreras, rancho, doma, ponis tiernos y corceles de fantasía.',
       h1: 'Generador de Nombres de Caballos',
       shortDesc: 'Ideas elegantes, del oeste, tiernas y fantásticas para nombrar cualquier caballo o poni.',
+    },
+    'height-comparison': {
+      seoTitle: 'Comparador de Estaturas Visual – Pies, Pulgadas y cm – CopyTara',
+      seoDescription: 'Compara alturas lado a lado en cm y pies/pulgadas con siluetas proporcionadas y descarga el gráfico PNG gratis.',
+      h1: 'Comparador Visual de Alturas',
+      shortDesc: 'Compara la estatura de hasta 8 personas u objetos en pies, pulgadas y centímetros al instante.',
     },
   },
   pt: {
@@ -2859,6 +2922,12 @@ const LOCALIZED_META: Partial<
       h1: 'Gerador de Nomes de Cavalos',
       shortDesc: 'Nomes de cavalos para hipismo, estilo faroeste, pôneis e jogos de fantasia.',
     },
+    'height-comparison': {
+      seoTitle: 'Comparador de Altura Visual – Pés, Polegadas e cm – CopyTara',
+      seoDescription: 'Compare alturas lado a lado em cm e pés/polegadas com silhuetas em escala real e baixe o gráfico PNG.',
+      h1: 'Comparador Visual de Alturas',
+      shortDesc: 'Compare a altura de até 8 pessoas ou objetos em pés, polegadas e centímetros em segundos.',
+    },
   },
   id: {
     'heart-symbols': {
@@ -3095,6 +3164,12 @@ const LOCALIZED_META: Partial<
       h1: 'Generator Nama Kuda',
       shortDesc: 'Ide nama keren dan elegan untuk kuda pacu, poni, dan tunggangan game.',
     },
+    'height-comparison': {
+      seoTitle: 'Alat Perbandingan Tinggi Badan Visual (cm & ft/in) – CopyTara',
+      seoDescription: 'Bandingkan tinggi badan hingga 8 orang atau objek berdampingan dalam cm dan kaki/inci serta unduh grafik PNG gratis.',
+      h1: 'Grafik Perbandingan Tinggi Badan',
+      shortDesc: 'Lihat selisih tinggi badan pasangan, keluarga, atau karakter secara visual dalam cm dan ft/in.',
+    },
   },
   it: {
     'heart-symbols': {
@@ -3308,6 +3383,12 @@ const LOCALIZED_META: Partial<
       seoDescription: 'Crea nomi per cavalli da corsa, western, dressage, pony e destrieri fantasy.',
       h1: 'Generatore di Nomi di Cavalli',
       shortDesc: 'Idee originali per cavalli da corsa, western, pony e giochi.',
+    },
+    'height-comparison': {
+      seoTitle: 'Confronto Altezza Visivo Online (cm e Piedi/Pollici) – CopyTara',
+      seoDescription: 'Confronta le altezze di più persone o oggetti fianco a fianco in cm e piedi/pollici e scarica il grafico PNG.',
+      h1: 'Grafico di Confronto Altezza',
+      shortDesc: 'Visualizza la differenza di statura fino a 8 persone con scala doppia in cm e ft/in.',
     },
   },
   ru: {
@@ -3523,6 +3604,12 @@ const LOCALIZED_META: Partial<
       h1: 'Генератор кличек лошадей',
       shortDesc: 'Подбор кличек для скакунов, пони, ранчо и фэнтези-коней.',
     },
+    'height-comparison': {
+      seoTitle: 'Сравнение роста онлайн – Визуальный график (см и футы) – CopyTara',
+      seoDescription: 'Сравнивайте рост людей и объектов рядом на точной шкале в см и футах/дюймах с экспортом в PNG.',
+      h1: 'Визуальное сравнение роста',
+      shortDesc: 'Сравните рост до 8 человек или предметов одновременно в см и футах.',
+    },
   },
   ar: {
     'heart-symbols': {
@@ -3736,6 +3823,12 @@ const LOCALIZED_META: Partial<
       seoDescription: 'أنشئ أسماء أصيلة لخيول السباق والفروسية والمهور اللطيفة وخيول الخيال.',
       h1: 'مولد أسماء الخيول',
       shortDesc: 'أسماء خيول سباق وفرسان ومهور مع اقتراحات الألوان.',
+    },
+    'height-comparison': {
+      seoTitle: 'أداة مقارنة الطول بالصور – سم والقدم والبوصة – CopyTara',
+      seoDescription: 'قارن الأطوال جنباً إلى جنب بالسنتيمتر والقدم والبوصة مع مجسمات دقيقة وتحميل صورة PNG مجاناً.',
+      h1: 'مخطط مقارنة الطول المرئي',
+      shortDesc: 'قارن طول حتى 8 أشخاص أو عناصر بدقة بالسنتيمتر والقدم والبوصة مع حفظ الرسم البياني.',
     },
   },
   ja: {
@@ -3951,6 +4044,12 @@ const LOCALIZED_META: Partial<
       h1: '馬の名前ジェネレーター',
       shortDesc: '競走馬やゲームの愛馬・ポニーにぴったりの名前を生成します。',
     },
+    'height-comparison': {
+      seoTitle: '身長比較ツール – リアルタイム身長差チャート (cm・ft) – CopyTara',
+      seoDescription: '最大8人の身長や物の高さをcmとフィート/インチで並べて視覚比較し、PNG画像として無料保存できます。',
+      h1: 'ビジュアル身長比較チャート',
+      shortDesc: '家族やカップル、キャラクターの身長差を正確なスケールで並べて比較。',
+    },
   },
   zh: {
     'heart-symbols': {
@@ -4164,6 +4263,12 @@ const LOCALIZED_META: Partial<
       seoDescription: '为赛马、牧场马、小马与奇幻坐骑生成独特名字与毛色搭配。',
       h1: '马名生成器',
       shortDesc: '一键生成赛马、可爱小马及游戏坐骑的创意名字。',
+    },
+    'height-comparison': {
+      seoTitle: '在线身高对比工具 – 可视化身高差图表 (厘米/英尺) – CopyTara',
+      seoDescription: '并排可视化对比最多8个人或物体的身高，同时支持厘米和英尺英寸转换与高清PNG导出。',
+      h1: '可视化身高对比图表',
+      shortDesc: '实时对比情侣、家人或角色身高差异，支持双单位标尺与PNG保存。',
     },
   },
   fr: {
@@ -4379,6 +4484,12 @@ const LOCALIZED_META: Partial<
       h1: 'Générateur de Noms de Chevaux',
       shortDesc: 'Des idées de noms pour chevaux de course, poneys et montures de jeu.',
     },
+    'height-comparison': {
+      seoTitle: 'Comparateur de Taille Visuel – Graphique (cm et Pieds) – CopyTara',
+      seoDescription: 'Comparez la taille de 8 personnes ou objets côte à côte en cm et pieds/pouces et téléchargez le graphique PNG.',
+      h1: 'Comparateur Visuel de Taille',
+      shortDesc: 'Visualisez les écarts de taille en cm et pieds/pouces avec silhouettes et export PNG.',
+    },
   },
   de: {
     'heart-symbols': {
@@ -4592,6 +4703,12 @@ const LOCALIZED_META: Partial<
       seoDescription: 'Finden Sie Namen für Rennpferde, Westernpferde, Dressur, süße Ponys und Fantasy-Rösser.',
       h1: 'Pferdenamen Generator',
       shortDesc: 'Kreative Pferde- und Ponynamen samt passender Fellfarbe auf einen Klick.',
+    },
+    'height-comparison': {
+      seoTitle: 'Größenvergleich Rechner – Visuelle Skala (cm & Fuß) – CopyTara',
+      seoDescription: 'Vergleichen Sie Körpergrößen bis zu 8 Personen nebeneinander in cm und Fuß/Zoll mit PNG-Export.',
+      h1: 'Visueller Größenvergleich',
+      shortDesc: 'Größenunterschiede exakt in Zentimetern sowie Fuß und Zoll vergleichen.',
     },
   },
 };

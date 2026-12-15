@@ -34,6 +34,7 @@ import {
   Cake,
   Star,
   Trophy,
+  Ruler,
 } from 'lucide-react';
 
 export function ToolIcon({
@@ -112,6 +113,8 @@ export function ToolIcon({
       return <Star className={className} aria-hidden="true" />;
     case 'Trophy':
       return <Trophy className={className} aria-hidden="true" />;
+    case 'Ruler':
+      return <Ruler className={className} aria-hidden="true" />;
     default:
       return <Sparkles className={className} aria-hidden="true" />;
   }

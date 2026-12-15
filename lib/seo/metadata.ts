@@ -965,6 +965,14 @@ const TOOL_KEYWORDS_BY_LANG: Partial<Record<Language, Partial<Record<ToolSlug, s
     'random-birthday-generator': ['random birthday generator', 'random birth date generator', 'character birthday zodiac', 'random dob generator'],
     'random-celebrity-generator': ['random celebrity generator', 'famous person generator', 'celebrity charades picker', 'random actor athlete'],
     'horse-name-generator': ['horse name generator', 'racehorse name maker', 'western horse names', 'cute pony name generator'],
+    'height-comparison': [
+      'height comparison',
+      'visual height comparison chart',
+      'compare heights online',
+      'couple height difference chart',
+      'feet and inches to cm height chart',
+      'tall comparison tool free',
+    ],
   },
   hi: {
     'heart-symbols': ['हार्ट सिंबल कॉपी पेस्ट', 'दिल का इमोजी', 'सफेद काला टूटा दिल सिंबल', 'heart symbols copy paste'],
@@ -1011,6 +1019,7 @@ const TOOL_KEYWORDS_BY_LANG: Partial<Record<Language, Partial<Record<ToolSlug, s
     'random-birthday-generator': ['रैंडम बर्थडे जेनरेटर', 'जन्मतिथि और राशि पिकर', 'random birthday generator'],
     'random-celebrity-generator': ['रैंडम सेलिब्रिटी जेनरेटर', 'प्रसिद्ध व्यक्ति पिकर', 'random celebrity generator'],
     'horse-name-generator': ['हॉर्स नेम जेनरेटर', 'घोड़े और रेसहॉर्स के नाम', 'horse name generator'],
+    'height-comparison': ['हाइट कंपैरिजन टूल', 'लंबाई तुलना चार्ट', 'फीट इंच सेंटीमीटर हाइट चार्ट', 'height comparison'],
   },
   es: {
     'heart-symbols': ['simbolos de corazon copiar y pegar', 'corazones aesthetic', 'corazon negro blanco roto', 'heart symbols'],
@@ -1057,6 +1066,7 @@ const TOOL_KEYWORDS_BY_LANG: Partial<Record<Language, Partial<Record<ToolSlug, s
     'random-birthday-generator': ['generador de cumpleaños aleatorio', 'fecha de nacimiento al azar'],
     'random-celebrity-generator': ['generador de celebridades aleatorio', 'famosos al azar'],
     'horse-name-generator': ['generador de nombres de caballos', 'nombres de caballos y ponis'],
+    'height-comparison': ['comparador de estaturas online', 'comparar alturas pies y cm', 'height comparison'],
   },
   pt: {
     'heart-symbols': ['simbolos de coracao copiar e colar', 'coracoes aesthetic', 'coracao preto branco partido', 'heart symbols'],
@@ -1103,6 +1113,7 @@ const TOOL_KEYWORDS_BY_LANG: Partial<Record<Language, Partial<Record<ToolSlug, s
     'random-birthday-generator': ['gerador de aniversário aleatório', 'data de nascimento aleatória'],
     'random-celebrity-generator': ['gerador de celebridades aleatório', 'famosos aleatórios'],
     'horse-name-generator': ['gerador de nomes de cavalos', 'nomes para cavalos e pôneis'],
+    'height-comparison': ['comparador de altura online', 'comparar estaturas pes e cm', 'height comparison'],
   },
   id: {
     'heart-symbols': ['simbol hati salin dan tempel', 'simbol cinta estetik', 'hati hitam putih patah', 'heart symbols'],
@@ -1149,6 +1160,7 @@ const TOOL_KEYWORDS_BY_LANG: Partial<Record<Language, Partial<Record<ToolSlug, s
     'random-birthday-generator': ['generator tanggal lahir acak', 'tanggal lahir zodiak acak'],
     'random-celebrity-generator': ['generator selebriti acak', 'artis terkenal acak'],
     'horse-name-generator': ['generator nama kuda', 'nama kuda pacu dan poni'],
+    'height-comparison': ['perbandingan tinggi badan online', 'grafik selisih tinggi cm dan kaki', 'height comparison'],
   },
 };
 

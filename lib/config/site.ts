@@ -46,7 +46,8 @@ export type ToolSlug =
   | 'random-pokemon-generator'
   | 'random-birthday-generator'
   | 'random-celebrity-generator'
-  | 'horse-name-generator';
+  | 'horse-name-generator'
+  | 'height-comparison';
 
 export type StaticPageSlug =
   | 'about'
@@ -205,6 +206,13 @@ export const TOOLS_REGISTRY: ToolMeta[] = [
     iconName: 'Gauge',
     featured: true,
     samplePreview: '0–100 KM/H Sim',
+  },
+  {
+    slug: 'height-comparison',
+    category: 'utilities',
+    iconName: 'Ruler',
+    featured: true,
+    samplePreview: 'ft/in · cm · Visual Chart',
   },
   {
     slug: 'speaker-cleaner',

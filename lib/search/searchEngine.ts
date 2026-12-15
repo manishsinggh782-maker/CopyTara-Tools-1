@@ -154,6 +154,11 @@ const TOOL_TITLES: Record<ToolSlug, { title: string; subtitle: string; keywords:
     subtitle: 'Generate authentic horse and pony names across Thoroughbred racehorse, Western ranch, dressage, and fantasy styles',
     keywords: ['horse name generator', 'racehorse name generator', 'pony name ideas', 'western horse names', 'fantasy horse names'],
   },
+  'height-comparison': {
+    title: 'Height Comparison Chart & Visual Scale Tool (ft/in & cm)',
+    subtitle: 'Compare heights side-by-side visually in feet, inches & centimeters with silhouettes, couples presets, difference meter & PNG export',
+    keywords: ['height comparison', 'compare heights', 'height chart', 'feet to cm', 'tall comparison', 'couple height difference', 'visual height scale'],
+  },
 };
 
 const SYNONYMS: Record<string, string[]> = {
