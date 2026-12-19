@@ -2194,6 +2194,68 @@ const EN_CONTENT: Record<ToolSlug, ToolPageContent> = {
     ],
     relatedSlugs: ['case-converter', 'car-speed-test', 'teacher-worksheet-maker', 'greeting-card-maker'],
   },
+  'bold-text-generator': {
+    seoTitle: 'Bold Text Generator (Copy & Paste) – Italic, LinkedIn & IG',
+    seoDescription:
+      'Free bold & italic text generator to copy and paste on LinkedIn, Instagram, Facebook & WhatsApp. Includes Hindi, Urdu & Arabic bold modes, selective styling & PNG cards.',
+    h1: 'Bold & Italic Text Generator (Copy & Paste)',
+    shortDesc:
+      'Generate clean Unicode bold, italic, bold italic, and multi-script text (English, Hindi, Urdu & Arabic) with live LinkedIn & Instagram previews, selective word styling, rich HTML copy, and HD PNG export.',
+    about:
+      'Whether you want to make a LinkedIn hook stand out before the 210-character "See more" fold, style a clean Instagram bio, highlight a WhatsApp announcement, or create crisp bold headlines in Hindi, Urdu, or Arabic, the CopyTara Bold Text Generator gives you every working option in one fast, clutter-free workspace.\n\nUnlike basic Unicode converters or ad-heavy tools like older YayText clones, CopyTara combines 29+ instant copy-and-paste styles with genuine power features people come back for daily: a Selective Word Styler that lets you bold or italicize only highlighted words inside a full post, an integrated Italic Text Generator and Bold Italic font family, live previews for LinkedIn posts, Instagram bios (150-char counter), WhatsApp chats, and X/Twitter (280-char counter), plus one-click Undo and plain-text reset.\n\nMost competitors silently fail when you type Devanagari (Hindi), Urdu, or Arabic because the Unicode standard only provides mathematical bold letters for English (A–Z, a–z) and digits (0–9). CopyTara solves that honestly and practically: when our smart script detector spots Hindi, Urdu, or Arabic input, it unlocks working native options including WhatsApp/Telegram *bold* syntax, true font-weight:700 Rich HTML copy for Google Docs, Word, and Gmail, authentic Arabic/Urdu Kashida (ـ) elongation, editorial headline frames, and a watermark-free HD Bold Text PNG Card generator with full RTL rendering.',
+    howToUse: [
+      'Type or paste any text (English, Hindi, Urdu, or Arabic) into the main editor—or click a quick sample preset to test immediately.',
+      'To style just one word or hook instead of the whole post, highlight that phrase in the editor and click Bold Sans, Bold Serif, Italic, Bold Italic, Underline, or Strikethrough.',
+      'Filter the 29+ generated bold text font cards by Bold, Italic, Bold + Italic, Decorated, Hindi / Urdu / Arabic, or Platform Markup.',
+      'Switch the Live Platform Preview between LinkedIn (210-char fold indicator), Instagram Bio (150-char limit), WhatsApp, and X to verify readability before posting.',
+      'For Hindi, Urdu, or Arabic text where Unicode bold glyphs do not exist, copy the WhatsApp *bold* markup, press Rich Bold Copy for Docs/Word/Gmail, apply Kashida emphasis, or export a crisp PNG bold text image.',
+      'Click Copy on any card—or save your go-to fonts to browser Favorites for instant one-click reuse anytime.',
+    ],
+    features: [
+      '29+ copy-and-paste styles: Sans-Serif Bold, Serif Bold, Italic Text Generator, Bold Italic, Bold Cursive, Gothic Fraktur, Double-Struck, Underline, Strikethrough, and Dark Bubble badges',
+      'Selective Word-Level Styler: highlight any single phrase inside a LinkedIn post or caption to bold or italicize only those words while keeping the rest readable',
+      'True Hindi, Urdu & Arabic Bold Solutions: automatic script detection, native WhatsApp/Telegram *bold*, true Rich HTML bold copy (Docs/Word/Gmail), Kashida (ـ) elongation, and RTL-safe decorative frames',
+      'Live Social Previews: real-time LinkedIn feed preview with 210-character "See more" fold line, Instagram Bio preview with 150-char counter, WhatsApp chat bubble, and X/Twitter counter',
+      'HD Bold Text PNG Card Studio: download watermark-free, high-DPI text graphics supporting English, Hindi (Devanagari), Urdu & Arabic RTL fonts in Light, Dark, or Indigo themes',
+      'Fast, private, ad-light YayText alternative with local Favorites, Undo/Reset, Copy All, .txt export, and zero sign-up',
+    ],
+    benefits: [
+      'Boosts scroll-stopping readability on LinkedIn hooks, Instagram bios, Facebook captions, and YouTube comments without losing paragraph structure.',
+      'Eliminates confusion around Hindi, Urdu, and Arabic bold text by giving real working alternatives (WhatsApp markup, Rich HTML copy, Kashida, and PNG export) in one place.',
+      'Saves creators and marketers time by combining a bold text generator, italic text generator, fancy font previewer, and social mockup checker into a single screen.',
+      'Runs 100% client-side in your browser so drafts, business announcements, and personal messages never leave your device.',
+    ],
+    helpfulInfo:
+      'Tip for LinkedIn & Accessibility: Avoid converting an entire paragraph into Unicode bold text, because screen readers read mathematical bold letters individually and excessive styling hurts readability. Instead, highlight only your 4–8 word opening hook or key bullet labels using our Selective Word Styler. For Hindi (Devanagari), Urdu, and Arabic posts, use WhatsApp *bold* syntax, Rich HTML copy for emails/documents, Kashida (ـ) emphasis, or download an HD PNG bold card for Instagram Stories and LinkedIn carousels.',
+    faqs: [
+      {
+        question: 'How do I copy and paste bold text on LinkedIn and Instagram?',
+        answer:
+          'Type your headline or caption into the editor, choose Bold (Sans-Serif) or Bold (Serif), click Copy, and paste it directly into your LinkedIn post or Instagram bio. Use the Selective Word Styler to bold only your hook so the rest of the post remains crisp and easy to read.',
+      },
+      {
+        question: 'Why does Unicode bold text not change Hindi, Urdu, or Arabic letters?',
+        answer:
+          'The Unicode standard only defines mathematical bold and italic code points for English letters (A–Z, a–z) and digits (0–9). It does not include mathematical bold glyphs for Devanagari (Hindi), Urdu, or Arabic. CopyTara automatically detects those scripts and offers working solutions: native WhatsApp/Telegram *bold*, true Rich HTML bold copy for Google Docs/Word/Gmail, authentic Arabic/Urdu Kashida (ـ) emphasis, decorative headline frames, and HD PNG graphic export.',
+      },
+      {
+        question: 'Does this tool also work as an italic text generator and bold italic font maker?',
+        answer:
+          'Yes! Switch to the Italic or Bold + Italic tabs to generate Serif Italic, Sans-Serif Italic, Serif Bold Italic, Sans-Serif Bold Italic, Bold Cursive, and native WhatsApp/Markdown _italic_ syntax.',
+      },
+      {
+        question: 'How is CopyTara different from YayText or basic font generators?',
+        answer:
+          'CopyTara gives you instant YayText-style Unicode bold and italic fonts with zero clutter, plus selective word-by-word styling, live LinkedIn 210-char fold and Instagram 150-char bio previews, multi-script Hindi/Urdu/Arabic bold tools, Rich HTML copy, and an HD PNG text card exporter—all 100% free in your browser.',
+      },
+      {
+        question: 'Should I bold my entire LinkedIn post or only key phrases?',
+        answer:
+          'Only bold short hooks, section headers, or 2–5 key words. Full paragraphs in mathematical bold characters are harder to scan on mobile, break search indexing on some apps, and are less accessible for screen-reader users.',
+      },
+    ],
+    relatedSlugs: ['fancy-text', 'linkedin-x-formatter', 'instagram-bio-maker', 'case-converter'],
+  },
 };
 
 // Localized overrides for key headings & SEO metadata in Hindi, Spanish, Portuguese, and Indonesian
@@ -2444,6 +2506,12 @@ const LOCALIZED_META: Partial<
       h1: 'विजुअल हाइट कंपैरिजन चार्ट',
       shortDesc: 'फीट/इंच और सेमी स्केल पर 8 लोगों या वस्तुओं की लंबाई का सटीक अंतर देखें और PNG चार्ट डाउनलोड करें।',
     },
+    'bold-text-generator': {
+      seoTitle: 'बोल्ड टेक्स्ट जेनरेटर (Copy & Paste) – हिंदी, उर्दू, अरबी व इटैलिक',
+      seoDescription: 'मुफ्त बोल्ड और इटैलिक टेक्स्ट जेनरेटर। LinkedIn, Instagram और WhatsApp के लिए कॉपी-पेस्ट करें—हिंदी बोल्ड PNG, *WhatsApp बोल्ड* और Rich HTML सपोर्ट सहित।',
+      h1: 'बोल्ड और इटैलिक टेक्स्ट जेनरेटर (Copy & Paste)',
+      shortDesc: 'इंग्लिश Unicode बोल्ड/इटैलिक, हिंदी *WhatsApp बोल्ड*, Rich HTML कॉपी और HD PNG कार्ड तुरंत बनाएं।',
+    },
   },
   es: {
     'heart-symbols': {
@@ -2685,6 +2753,12 @@ const LOCALIZED_META: Partial<
       seoDescription: 'Compara alturas lado a lado en cm y pies/pulgadas con siluetas proporcionadas y descarga el gráfico PNG gratis.',
       h1: 'Comparador Visual de Alturas',
       shortDesc: 'Compara la estatura de hasta 8 personas u objetos en pies, pulgadas y centímetros al instante.',
+    },
+    'bold-text-generator': {
+      seoTitle: 'Generador de Texto en Negrita y Cursiva (Copiar y Pegar) – CopyTara',
+      seoDescription: 'Genera texto en negrita, cursiva y negrita cursiva para copiar y pegar en LinkedIn, Instagram, WhatsApp y Docs. Gratis y con vista previa.',
+      h1: 'Generador de Texto en Negrita y Cursiva',
+      shortDesc: 'Convierte texto a negrita Unicode, cursiva, formato WhatsApp *negrita* y tarjetas PNG para LinkedIn e Instagram.',
     },
   },
   pt: {
@@ -2928,6 +3002,12 @@ const LOCALIZED_META: Partial<
       h1: 'Comparador Visual de Alturas',
       shortDesc: 'Compare a altura de até 8 pessoas ou objetos em pés, polegadas e centímetros em segundos.',
     },
+    'bold-text-generator': {
+      seoTitle: 'Gerador de Texto em Negrito e Itálico (Copiar e Colar) – CopyTara',
+      seoDescription: 'Crie texto em negrito, itálico e negrito itálico para copiar e colar no LinkedIn, Instagram e WhatsApp com prévia ao vivo.',
+      h1: 'Gerador de Texto em Negrito e Itálico',
+      shortDesc: 'Transforme frases em negrito Unicode, itálico, *negrito* para WhatsApp e imagens PNG em HD.',
+    },
   },
   id: {
     'heart-symbols': {
@@ -3170,6 +3250,12 @@ const LOCALIZED_META: Partial<
       h1: 'Grafik Perbandingan Tinggi Badan',
       shortDesc: 'Lihat selisih tinggi badan pasangan, keluarga, atau karakter secara visual dalam cm dan ft/in.',
     },
+    'bold-text-generator': {
+      seoTitle: 'Generator Teks Tebal & Miring (Salin & Tempel) – CopyTara',
+      seoDescription: 'Buat teks tebal, miring, dan tebal miring gratis untuk LinkedIn, Instagram, dan WhatsApp lengkap dengan pratinjau langsung dan PNG.',
+      h1: 'Generator Teks Tebal & Miring',
+      shortDesc: 'Ubah teks ke Unicode bold/italic, *bold* WhatsApp, HTML Rich Copy, dan gambar PNG HD gratis.',
+    },
   },
   it: {
     'heart-symbols': {
@@ -3389,6 +3475,12 @@ const LOCALIZED_META: Partial<
       seoDescription: 'Confronta le altezze di più persone o oggetti fianco a fianco in cm e piedi/pollici e scarica il grafico PNG.',
       h1: 'Grafico di Confronto Altezza',
       shortDesc: 'Visualizza la differenza di statura fino a 8 persone con scala doppia in cm e ft/in.',
+    },
+    'bold-text-generator': {
+      seoTitle: 'Generatore di Testo in Grassetto e Corsivo (Copia e Incolla)',
+      seoDescription: 'Genera testo in grassetto, corsivo e grassetto corsivo per LinkedIn, Instagram e WhatsApp con anteprima live e download PNG.',
+      h1: 'Generatore di Testo in Grassetto e Corsivo',
+      shortDesc: 'Crea testo grassetto Unicode, corsivo, *grassetto* WhatsApp e grafica PNG HD in un clic.',
     },
   },
   ru: {
@@ -3610,6 +3702,12 @@ const LOCALIZED_META: Partial<
       h1: 'Визуальное сравнение роста',
       shortDesc: 'Сравните рост до 8 человек или предметов одновременно в см и футах.',
     },
+    'bold-text-generator': {
+      seoTitle: 'Генератор жирного текста и курсива (Копировать) – CopyTara',
+      seoDescription: 'Создавайте жирный, курсивный и жирный курсивный текст для LinkedIn, Instagram и WhatsApp с живым превью и экспортом в PNG.',
+      h1: 'Генератор жирного текста и курсива',
+      shortDesc: 'Unicode жирный и курсив, форматирование WhatsApp *жирный*, HTML-копирование и HD PNG.',
+    },
   },
   ar: {
     'heart-symbols': {
@@ -3829,6 +3927,12 @@ const LOCALIZED_META: Partial<
       seoDescription: 'قارن الأطوال جنباً إلى جنب بالسنتيمتر والقدم والبوصة مع مجسمات دقيقة وتحميل صورة PNG مجاناً.',
       h1: 'مخطط مقارنة الطول المرئي',
       shortDesc: 'قارن طول حتى 8 أشخاص أو عناصر بدقة بالسنتيمتر والقدم والبوصة مع حفظ الرسم البياني.',
+    },
+    'bold-text-generator': {
+      seoTitle: 'مولد الخط العريض والمائل (عربي، أردو، إنجليزي) للنسخ – CopyTara',
+      seoDescription: 'اصنع نص عريض ومائل للنسخ واللصق في لينكدإن وإنستغرام وواتساب مع كشيدة عربية، نسخ HTML حقيقي وصور PNG عالية الدقة.',
+      h1: 'مولد النص العريض والمائل (Arabic & English)',
+      shortDesc: 'خط عريض ومائل Unicode، تطويل الكشيدة العربية، تنسيق *واتساب* العريض وتصدير صور PNG.',
     },
   },
   ja: {
@@ -4050,6 +4154,12 @@ const LOCALIZED_META: Partial<
       h1: 'ビジュアル身長比較チャート',
       shortDesc: '家族やカップル、キャラクターの身長差を正確なスケールで並べて比較。',
     },
+    'bold-text-generator': {
+      seoTitle: '太字・斜体テキスト変換ジェネレーター（コピペ無料）– CopyTara',
+      seoDescription: 'LinkedIn、Instagram、X、WhatsAppで使える太字・斜体・太字斜体テキストを一括変換してワンクリックコピー。PNG保存にも対応。',
+      h1: '太字・斜体テキスト変換ジェネレーター',
+      shortDesc: 'Unicode太字/斜体、選択部分のみの強調、SNSプレビュー、HD PNG画像出力に対応。',
+    },
   },
   zh: {
     'heart-symbols': {
@@ -4269,6 +4379,12 @@ const LOCALIZED_META: Partial<
       seoDescription: '并排可视化对比最多8个人或物体的身高，同时支持厘米和英尺英寸转换与高清PNG导出。',
       h1: '可视化身高对比图表',
       shortDesc: '实时对比情侣、家人或角色身高差异，支持双单位标尺与PNG保存。',
+    },
+    'bold-text-generator': {
+      seoTitle: '加粗与斜体文字生成器（一键复制粘贴）– CopyTara',
+      seoDescription: '免费生成适用于领英、Instagram 和 WhatsApp 的 Unicode 加粗、斜体与粗斜体文字，支持局部加粗与高清 PNG 导出。',
+      h1: '加粗与斜体文字生成器',
+      shortDesc: '支持 Unicode 加粗/斜体、局部划词加粗、社交平台预览及高清 PNG 图片保存。',
     },
   },
   fr: {
@@ -4490,6 +4606,12 @@ const LOCALIZED_META: Partial<
       h1: 'Comparateur Visuel de Taille',
       shortDesc: 'Visualisez les écarts de taille en cm et pieds/pouces avec silhouettes et export PNG.',
     },
+    'bold-text-generator': {
+      seoTitle: 'Générateur de Texte en Gras et Italique (Copier-Coller)',
+      seoDescription: 'Créez du texte en gras, italique et gras italique à copier-coller sur LinkedIn, Instagram et WhatsApp avec aperçu en direct.',
+      h1: 'Générateur de Texte en Gras et Italique',
+      shortDesc: 'Transformez vos phrases en gras Unicode, italique, *gras* WhatsApp et cartes PNG HD.',
+    },
   },
   de: {
     'heart-symbols': {
@@ -4709,6 +4831,12 @@ const LOCALIZED_META: Partial<
       seoDescription: 'Vergleichen Sie Körpergrößen bis zu 8 Personen nebeneinander in cm und Fuß/Zoll mit PNG-Export.',
       h1: 'Visueller Größenvergleich',
       shortDesc: 'Größenunterschiede exakt in Zentimetern sowie Fuß und Zoll vergleichen.',
+    },
+    'bold-text-generator': {
+      seoTitle: 'Fett & Kursiv Text Generator (Kopieren & Einfügen) – CopyTara',
+      seoDescription: 'Erstellen Sie kostenlosen fetten und kursiven Unicode-Text für LinkedIn, Instagram und WhatsApp mit Live-Vorschau und PNG-Export.',
+      h1: 'Fett & Kursiv Text Generator',
+      shortDesc: 'Unicode-Fettschrift, Kursiv, selektives Hervorheben, WhatsApp *Fett* und HD-PNG-Grafiken.',
     },
   },
 };

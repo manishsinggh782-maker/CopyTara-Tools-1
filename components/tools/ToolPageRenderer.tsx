@@ -40,6 +40,7 @@ import {
   RandomCelebrityTool,
 } from './RandomPickersSuite';
 import { HeightComparisonTool } from './HeightComparisonTool';
+import { BoldTextGeneratorTool } from './BoldTextGeneratorTool';
 
 interface ToolPageRendererProps {
   slug: ToolSlug;
@@ -136,6 +137,8 @@ export function ToolPageRenderer({
         return <HorseNameTool />;
       case 'height-comparison':
         return <HeightComparisonTool lang={lang} />;
+      case 'bold-text-generator':
+        return <BoldTextGeneratorTool lang={lang} />;
     }
   };
 

@@ -159,6 +159,26 @@ const TOOL_TITLES: Record<ToolSlug, { title: string; subtitle: string; keywords:
     subtitle: 'Compare heights side-by-side visually in feet, inches & centimeters with silhouettes, couples presets, difference meter & PNG export',
     keywords: ['height comparison', 'compare heights', 'height chart', 'feet to cm', 'tall comparison', 'couple height difference', 'visual height scale'],
   },
+  'bold-text-generator': {
+    title: 'Bold & Italic Text Generator (Copy & Paste) – LinkedIn, IG, Hindi/Urdu/Arabic',
+    subtitle: 'Convert text into Unicode bold, italic, bold italic, cursive, WhatsApp *bold*, rich HTML bold & HD PNG graphics for LinkedIn, Instagram, Hindi, Urdu & Arabic',
+    keywords: [
+      'bold text generator',
+      'bold text generator copy and paste',
+      'italic text generator',
+      'bold text font',
+      'bold text',
+      'hindi bold text generator',
+      'urdu bold text generator',
+      'arabic bold text generator',
+      'bold text generator linkedin',
+      'bold text generator instagram',
+      'fancy text generator',
+      'font generator',
+      'text generator',
+      'yaytext alternative',
+    ],
+  },
 };
 
 const SYNONYMS: Record<string, string[]> = {
@@ -290,6 +310,12 @@ const SYNONYMS: Record<string, string[]> = {
   birthday: ['random birthday generator', 'zodiac date'],
   celebrity: ['random celebrity generator', 'famous person'],
   horse: ['horse name generator', 'pony racehorse'],
+  bold: ['bold text generator', 'italic text generator', 'bold font', 'linkedin bold'],
+  italic: ['italic text generator', 'bold text generator'],
+  yaytext: ['bold text generator', 'fancy text generator', 'linkedin formatter'],
+  urdu: ['urdu bold text generator', 'bold text generator'],
+  arabic: ['arabic bold text generator', 'bold text generator'],
+  kashida: ['arabic bold text generator', 'urdu bold text generator'],
 };
 
 let cachedIndex: SearchResultItem[] | null = null;

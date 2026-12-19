@@ -47,7 +47,8 @@ export type ToolSlug =
   | 'random-birthday-generator'
   | 'random-celebrity-generator'
   | 'horse-name-generator'
-  | 'height-comparison';
+  | 'height-comparison'
+  | 'bold-text-generator';
 
 export type StaticPageSlug =
   | 'about'
@@ -108,6 +109,13 @@ export const TOOLS_REGISTRY: ToolMeta[] = [
     iconName: 'Type',
     featured: true,
     samplePreview: '𝓒𝓸𝓹𝔂 𝐓𝐞𝐱𝐭 𝔖𝔱𝔶𝔩𝔢',
+  },
+  {
+    slug: 'bold-text-generator',
+    category: 'text',
+    iconName: 'Bold',
+    featured: true,
+    samplePreview: '𝐁𝐨𝐥𝐝 · 𝐼𝑡𝑎𝑙𝑖𝑐 · हिं/اردو/عربي',
   },
   {
     slug: 'case-converter',

@@ -973,6 +973,22 @@ const TOOL_KEYWORDS_BY_LANG: Partial<Record<Language, Partial<Record<ToolSlug, s
       'feet and inches to cm height chart',
       'tall comparison tool free',
     ],
+    'bold-text-generator': [
+      'bold text generator',
+      'bold text generator copy and paste',
+      'italic text generator',
+      'hindi bold text generator',
+      'urdu bold text generator',
+      'arabic bold text generator',
+      'bold text generator linkedin',
+      'bold text generator instagram',
+      'bold text font',
+      'bold text',
+      'text generator',
+      'font generator',
+      'fancy text generator',
+      'yaytext alternative',
+    ],
   },
   hi: {
     'heart-symbols': ['हार्ट सिंबल कॉपी पेस्ट', 'दिल का इमोजी', 'सफेद काला टूटा दिल सिंबल', 'heart symbols copy paste'],
@@ -1020,6 +1036,16 @@ const TOOL_KEYWORDS_BY_LANG: Partial<Record<Language, Partial<Record<ToolSlug, s
     'random-celebrity-generator': ['रैंडम सेलिब्रिटी जेनरेटर', 'प्रसिद्ध व्यक्ति पिकर', 'random celebrity generator'],
     'horse-name-generator': ['हॉर्स नेम जेनरेटर', 'घोड़े और रेसहॉर्स के नाम', 'horse name generator'],
     'height-comparison': ['हाइट कंपैरिजन टूल', 'लंबाई तुलना चार्ट', 'फीट इंच सेंटीमीटर हाइट चार्ट', 'height comparison'],
+    'bold-text-generator': [
+      'बोल्ड टेक्स्ट जेनरेटर',
+      'hindi bold text generator',
+      'bold text generator copy and paste',
+      'italic text generator',
+      'urdu bold text generator',
+      'bold text generator instagram',
+      'bold text generator linkedin',
+      'फैंसी टेक्स्ट जेनरेटर हिंदी',
+    ],
   },
   es: {
     'heart-symbols': ['simbolos de corazon copiar y pegar', 'corazones aesthetic', 'corazon negro blanco roto', 'heart symbols'],
@@ -1067,6 +1093,13 @@ const TOOL_KEYWORDS_BY_LANG: Partial<Record<Language, Partial<Record<ToolSlug, s
     'random-celebrity-generator': ['generador de celebridades aleatorio', 'famosos al azar'],
     'horse-name-generator': ['generador de nombres de caballos', 'nombres de caballos y ponis'],
     'height-comparison': ['comparador de estaturas online', 'comparar alturas pies y cm', 'height comparison'],
+    'bold-text-generator': [
+      'generador de texto en negrita',
+      'bold text generator copy and paste',
+      'generador de texto en cursiva',
+      'texto en negrita para linkedin e instagram',
+      'generador de fuentes y letras bonitas',
+    ],
   },
   pt: {
     'heart-symbols': ['simbolos de coracao copiar e colar', 'coracoes aesthetic', 'coracao preto branco partido', 'heart symbols'],
@@ -1114,6 +1147,12 @@ const TOOL_KEYWORDS_BY_LANG: Partial<Record<Language, Partial<Record<ToolSlug, s
     'random-celebrity-generator': ['gerador de celebridades aleatório', 'famosos aleatórios'],
     'horse-name-generator': ['gerador de nomes de cavalos', 'nomes para cavalos e pôneis'],
     'height-comparison': ['comparador de altura online', 'comparar estaturas pes e cm', 'height comparison'],
+    'bold-text-generator': [
+      'gerador de texto em negrito copiar e colar',
+      'gerador de texto em italico',
+      'texto em negrito linkedin instagram',
+      'gerador de fontes e letras estilosas',
+    ],
   },
   id: {
     'heart-symbols': ['simbol hati salin dan tempel', 'simbol cinta estetik', 'hati hitam putih patah', 'heart symbols'],
@@ -1161,6 +1200,13 @@ const TOOL_KEYWORDS_BY_LANG: Partial<Record<Language, Partial<Record<ToolSlug, s
     'random-celebrity-generator': ['generator selebriti acak', 'artis terkenal acak'],
     'horse-name-generator': ['generator nama kuda', 'nama kuda pacu dan poni'],
     'height-comparison': ['perbandingan tinggi badan online', 'grafik selisih tinggi cm dan kaki', 'height comparison'],
+    'bold-text-generator': [
+      'generator teks tebal salin tempel',
+      'generator teks miring italic',
+      'teks tebal untuk linkedin dan instagram',
+      'bold text generator copy and paste',
+      'generator font keren unicode',
+    ],
   },
 };
 
